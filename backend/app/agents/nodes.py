@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional
 
 from langchain_core.messages import HumanMessage, SystemMessage
+from langgraph.store.base import BaseStore
 from langgraph.types import interrupt
 
 from app.agents.prompts import (
@@ -170,8 +171,8 @@ def _deterministic_intake_parse(raw: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
-def intake_request(state: MarketScoutState) -> Dict[str, Any]:
-    """Node 1: Parse and normalize the initial hiring request (LLM + deterministic fallback)."""
+def intake_request(state: MarketScoutState, *, store: Optional[BaseStore] = None) -> Dict[str, Any]:
+    """Node 1: Parse and normalize the initial hiring request (LLM + deterministic fallback + LangGraph Store memory)."""
     raw = state.get("raw_request") or {}
     parsed = _deterministic_intake_parse(raw)
 
@@ -212,14 +213,34 @@ def intake_request(state: MarketScoutState) -> Dict[str, Any]:
         elif err:
             logger.info("Using deterministic intake parser (%s)", err)
 
-    # Resolve currency from explicit input, preference, or country
+    # Read/persist long-term user preferences via LangGraph Store (cross-run memory)
+    stored_prefs: Dict[str, Any] = {}
+    if store is not None:
+        try:
+            item = store.get(("user", "preferences"), "defaults")
+            if item and isinstance(item.value, dict):
+                stored_prefs = dict(item.value)
+        except Exception as exc:
+            logger.warning("Failed reading LangGraph Store: %s", exc)
+
+    # Resolve currency from explicit input, LangGraph Store preference, or country
     settings = get_settings()
     country = infer_country_code(parsed["location"], fallback=settings.adzuna_default_country)
     resolved_currency = (
         parsed["currency"]
         or clean_whitespace(str(state.get("currency") or "")).upper()
+        or clean_whitespace(str(stored_prefs.get("default_currency") or "")).upper()
         or COUNTRY_DEFAULT_CURRENCY.get(country, "USD")
     )
+    resolved_work_mode = parsed["work_mode"] or state.get("work_mode") or stored_prefs.get("default_work_mode") or None
+
+    if store is not None and parsed["currency"]:
+        try:
+            updated_prefs = dict(stored_prefs)
+            updated_prefs["default_currency"] = parsed["currency"]
+            store.put(("user", "preferences"), "defaults", updated_prefs)
+        except Exception as exc:
+            logger.warning("Failed updating LangGraph Store: %s", exc)
 
     notes = list(state.get("run_notes") or [])
     notes.append(
@@ -232,7 +253,7 @@ def intake_request(state: MarketScoutState) -> Dict[str, Any]:
         "seniority": parsed["seniority"],
         "min_experience": parsed["min_experience"],
         "max_experience": parsed["max_experience"],
-        "work_mode": parsed["work_mode"] or state.get("work_mode"),
+        "work_mode": resolved_work_mode,
         "employment_type": parsed["employment_type"] or "Full-time",
         "currency": resolved_currency,
         "salary_period": clean_whitespace(str(raw.get("salary_period") or "annual")).lower(),

@@ -179,7 +179,7 @@ Two complete sample runs are included under `samples/`:
 - `samples/clear_request/` — Clear request (`Data Analyst, Bangalore`): goes straight through without pause (`questions.json` is empty `[]`, `brief.json`, `brief.md`).
 - `samples/ambiguous_request/` — Ambiguous request (`Engineer, Texas`): triggers HITL clarification pause (`questions.json`), resumes with answers, and produces `brief.json` and `brief.md`.
 
-> Note: Sample runs in `samples/` were generated using deterministic offline test fixtures (`source: Adzuna (Offline Sample Fixture)`) combined with live Gemini brief synthesis because `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` are not committed or provisioned in this environment. To regenerate using live Adzuna postings, configure your Adzuna credentials in `backend/.env` and run `python scripts/generate_samples.py --live`.
+> Note: Both sample runs in `samples/` were generated end-to-end using live Jooble REST API postings (`greenhouse`, `workday`, `ashby`, `lever`, etc.) and live Groq (`openai/gpt-oss-120b`) synthesis (`python scripts/generate_samples.py --live`). You can also regenerate offline fixture samples with `python scripts/generate_samples.py`.
 
 ---
 

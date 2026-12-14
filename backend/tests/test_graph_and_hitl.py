@@ -328,3 +328,49 @@ def test_groq_provider_instantiation(monkeypatch):
         assert model.model_name == "openai/gpt-oss-120b"
     finally:
         get_settings.cache_clear()
+
+
+def test_langgraph_store_remembers_currency_across_runs(monkeypatch):
+    from langgraph.store.memory import InMemoryStore
+
+    mock_posts = make_mock_postings(16)
+    monkeypatch.setattr(
+        "app.agents.nodes.search_jobs",
+        type("T", (), {"invoke": staticmethod(lambda _args: {"postings": mock_posts, "total_available": 16})})(),
+    )
+
+    shared_store = InMemoryStore()
+    graph = build_market_scout_graph(checkpointer=MemorySaver(), store=shared_store)
+
+    # Run 1 specifies currency='EUR' explicitly -> stored in LangGraph Store
+    res1 = graph.invoke(
+        {
+            "request_id": "req-s1",
+            "thread_id": "thr_store_1",
+            "raw_request": {
+                "job_title": "Senior React Developer",
+                "location": "Remote",
+                "min_experience": 3,
+                "currency": "EUR",
+            },
+            "require_plan_approval": False,
+        },
+        config={"configurable": {"thread_id": "thr_store_1"}},
+    )
+    assert res1["currency"] == "EUR"
+
+    # Run 2 omits currency -> recalls 'EUR' from LangGraph Store
+    res2 = graph.invoke(
+        {
+            "request_id": "req-s2",
+            "thread_id": "thr_store_2",
+            "raw_request": {
+                "job_title": "Senior React Developer",
+                "location": "Remote",
+                "min_experience": 3,
+            },
+            "require_plan_approval": False,
+        },
+        config={"configurable": {"thread_id": "thr_store_2"}},
+    )
+    assert res2["currency"] == "EUR"

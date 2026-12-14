@@ -1,111 +1,114 @@
 # Talent Market Brief: Senior Backend Software Engineer — Austin, Texas
 
-- **Generated At:** 2026-12-14T08:52:30.297417+00:00
+- **Generated At:** 2026-12-14T09:08:55.455542+00:00
 - **Experience Scope:** Senior (5-8 years) · 5-8 years
 - **Work Mode:** Flexible / Not specified
-- **Data Source:** Adzuna Jobs API
-- **Postings Analysed:** 16 unique postings (32 fetched)
+- **Data Source:** Jooble (app.grapphen.com), Jooble (applicantpro.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (breezy.hr), Jooble (findrole.ai), Jooble (jobs.lever.co), Jooble (jobsbylevel.com), Jooble (myworkdayjobs.com), Jooble (neuralroles.com), Jooble (rippling.com), Jooble (snaprecruit.com)
+- **Postings Analysed:** 26 unique postings (30 fetched)
 - **Overall Confidence:** HIGH
 
 ## Executive Summary
 
-In Austin, Texas, there are 16 senior backend software engineer postings from 16 unique employers, reflecting a competitive hiring outlook. Median annual compensation is $185,250, with a middle‑50% range of $175,125–$205,500 (salary disclosed in 75% of the sample, n=12). The title split is even between "Senior Backend Software Engineer" and "Staff Software Engineer (Platform)" (each 50% of postings).
+Austin shows a strong demand for Senior Backend Software Engineers with 26 active postings from 24 unique employers, yielding a favourable hiring outlook and HIGH confidence. Compensation data (34.6% disclosure, n=9) indicates a middle‑50% salary band of USD 140,000 – USD 180,000, with a median of USD 156,000. Java is the most frequently required skill (11.5% of postings), while Go, Python, React and emerging LLM expertise appear in 7.7% of roles.
 
 ## Hiring Outlook
 
-**Competitive** (Confidence: MEDIUM)
+**Favourable** (Confidence: HIGH)
 
-16 distinct employers are competing across 16 active postings (6 posted in the last 7 days), making pay transparency and differentiated JD positioning critical.
+Healthy market depth (26 openings across 24 employers) with clear compensation benchmarks (34.6% disclosed) supports predictable recruiting.
 
 ## Hiring Demand & Volume
 
-- **Relevant Unique Postings:** 16
-- **Unique Hiring Employers:** 16
-- **Posted in Last 7 Days:** 6
-- **Posted in Last 30 Days:** 16
-- **Demand Confidence:** MEDIUM
+- **Relevant Unique Postings:** 26
+- **Unique Hiring Employers:** 24
+- **Posted in Last 7 Days:** 7
+- **Posted in Last 30 Days:** 20
+- **Demand Confidence:** HIGH
 
 ### Top Hiring Companies
 
 | Company | Postings | Share |
 | --- | ---: | ---: |
-| Indeed | 1 | 6.2% |
-| Oracle | 1 | 6.2% |
-| Atlassian | 1 | 6.2% |
-| Visa | 1 | 6.2% |
-| CrowdStrike | 1 | 6.2% |
-| Dell Technologies | 1 | 6.2% |
-| IBM | 1 | 6.2% |
-| Toast | 1 | 6.2% |
-| Shopify | 1 | 6.2% |
-| Stripe | 1 | 6.2% |
+| TeamViewer Germany GmbH | 2 | 7.7% |
+| Apple Inc | 2 | 7.7% |
+| qrypt | 1 | 3.8% |
+| Delan Associates, Inc | 1 | 3.8% |
+| Vay | 1 | 3.8% |
+| hophr | 1 | 3.8% |
+| Virtasant | 1 | 3.8% |
+| Halcyon | 1 | 3.8% |
+| CrowdStrike, Inc. | 1 | 3.8% |
+| TekWissen LLC | 1 | 3.8% |
 
 ## Compensation Benchmarks
 
 - **Currency / Period:** USD (annual)
-- **Salary Disclosure Rate:** 75.0% (12 of 16 postings)
-- **Minimum:** USD 165,000
-- **25th Percentile:** USD 175,125
-- **Median (50th):** USD 185,250
-- **75th Percentile:** USD 205,500
-- **Maximum:** USD 219,000
-- **Middle 50% Range:** USD 175,125 – USD 205,500
+- **Salary Disclosure Rate:** 34.6% (9 of 26 postings)
+- **Minimum:** USD 20,800
+- **25th Percentile:** USD 140,000
+- **Median (50th):** USD 156,000
+- **75th Percentile:** USD 180,000
+- **Maximum:** USD 237,500
+- **Middle 50% Range:** USD 140,000 – USD 180,000
 - **Compensation Confidence:** MEDIUM
+
+### Compensation Normalization Assumptions
+
+- Normalized hourly compensation to annual using standard work-year multipliers (2,080 hrs/yr, 260 days/yr, 12 mos/yr).
 
 ## Skills Intelligence
 
-- **Postings With Extracted Skills:** 16 / 16
-- **Skills Confidence:** MEDIUM
+- **Postings With Extracted Skills:** 9 / 26
+- **Skills Confidence:** LOW
 
 | Skill | Postings | % of Postings | Classification |
 | --- | ---: | ---: | --- |
-| AWS | 16 | 100.0% | Required |
-| Docker | 16 | 100.0% | General |
-| Apache Kafka | 8 | 50.0% | Preferred |
-| CI/CD | 8 | 50.0% | Preferred |
-| Java | 8 | 50.0% | Required |
-| Kubernetes | 8 | 50.0% | Required |
-| Microservices | 8 | 50.0% | Required |
-| PostgreSQL | 8 | 50.0% | Required |
-| Python | 8 | 50.0% | Required |
-| Redis | 8 | 50.0% | Preferred |
-| REST APIs | 8 | 50.0% | Required |
-| Spring Boot | 8 | 50.0% | Required |
-| SQL | 8 | 50.0% | Required |
-| Terraform | 8 | 50.0% | Preferred |
+| Java | 3 | 11.5% | Required |
+| Go | 2 | 7.7% | Required |
+| LLMs | 2 | 7.7% | General |
+| Python | 2 | 7.7% | Required |
+| React | 2 | 7.7% | Required |
+| Redux | 2 | 7.7% | General |
+| .NET | 1 | 3.8% | General |
+| Machine Learning | 1 | 3.8% | Required |
+| Microservices | 1 | 3.8% | General |
+| PostgreSQL | 1 | 3.8% | General |
+| SQL | 1 | 3.8% | General |
+| TypeScript | 1 | 3.8% | General |
 
 ## Key Evidence-Backed Insights
 
-### High Concentration of Demand in Austin [MEDIUM]
-All 16 postings are located in Austin (100% share) and come from 16 distinct employers, indicating a geographically focused but diverse talent pool.
+### Robust Local Market [HIGH]
+All 26 postings are located in Austin, TX, representing 100% of the market share, and 24 distinct employers are hiring, suggesting a broad set of opportunities and low concentration risk.
 
-### Competitive Compensation Landscape [MEDIUM]
-Median salary is $185,250; the 25th–75th percentile band is $175,125–$205,500. Salary data is disclosed for 75% of the sample (12 observations), but confidence is medium.
-*Caveat:* Salary confidence is MEDIUM; sample size is modest (12).
+### Compensation Landscape [MEDIUM]
+The observed salary range spans USD 20,800 – USD 237,500, with the interquartile range (25th‑75th percentile) at USD 140k‑180k and a median of USD 156k.
+*Caveat:* Salary data is based on a modest sample (9 salaries, 34.6% disclosure) and carries MEDIUM confidence.
 
-### Core Technical Skill Set [MEDIUM]
-AWS is required in 100% of postings. Docker appears in all postings (50% required, 50% preferred). Required skills in 50% of postings include Java, Kubernetes, Microservices, PostgreSQL, Python, Spring Boot, REST APIs, and SQL. Preferred skills include Apache Kafka, CI/CD, Redis, and Terraform.
+### Skill Priorities & Emerging Trends [LOW]
+Java is required in 3 postings (11.5%). Go, Python, and React each appear in 2 postings (7.7%). LLMs and Machine Learning are mentioned, indicating early adoption of AI‑native backend work.
+*Caveat:* Skill extraction confidence is LOW; counts reflect only the 9 postings with skill data.
 
-### Steady Posting Trend Over Two Weeks [MEDIUM]
-Daily posting counts have remained between 1 and 2 over the past 12 days, suggesting a stable but ongoing demand rather than a short‑term hiring surge.
+### Employer Concentration [HIGH]
+Apple Inc. and TeamViewer Germany GmbH each account for 7.7% of postings, making them key targets for talent pipelines.
 
 ## Recruiting Recommendations
 
 - **Suggested Job Title:** Senior Backend Software Engineer
-- **Suggested Salary Band:** USD 175,125 – USD 205,500 (25th–75th percentile)
-- **Priority Skills to Highlight:** AWS, Docker, Apache Kafka, CI/CD, Java, Kubernetes
+- **Suggested Salary Band:** USD 140,000 – USD 180,000 (middle 50% range)
+- **Priority Skills to Highlight:** Java, Go, LLMs, Python, React, Redux
 
 ### Job Description Improvements
-- Explicitly list AWS as a required skill and Docker as required or preferred to match market expectations.
-- Include Java, Kubernetes, Microservices, PostgreSQL, Python, Spring Boot, and REST APIs as required competencies.
-- Add preferred skills such as Apache Kafka, CI/CD, Redis, and Terraform to attract broader candidate sets.
-- Provide a salary range reflecting the middle‑50% band (USD 175,125 – USD 205,500) to improve transparency.
+- Highlight required expertise in Java and include Go, Python, and React as strong pluses.
+- Mention experience with microservices, PostgreSQL/SQL, and cloud‑native architectures.
+- Add AI/ML awareness (e.g., LLMs, Machine Learning) as a differentiator for forward‑looking teams.
+- Specify the competitive salary range USD 140k – USD 180k to attract candidates given market expectations.
 
 ### Hiring Strategy
-- Prioritize candidates with AWS and Docker expertise, as they are universal requirements.
-- Target talent pools proficient in Java, Kubernetes, and microservices to meet the 50% required skill threshold.
-- Offer compensation at the upper quartile ($205k+) to stay competitive given the median $185k and 75% salary disclosure.
-- Leverage the 16 distinct employers as benchmark companies for talent mapping and passive outreach.
+- Prioritize outreach to candidates currently at Apple, TeamViewer, and other top‑posting firms.
+- Leverage the broad employer base by casting a wide net across the 24 unique Austin employers.
+- Target Java‑centric talent while also sourcing for Go and Python developers to meet emerging skill demand.
+- Promote the AI‑native aspect (LLMs, ML) to capture candidates interested in cutting‑edge backend work.
 
 ## Methodology & Limitations
 
@@ -119,10 +122,10 @@ Daily posting counts have remained between 1 and 2 over the past 12 days, sugges
 
 ## Run Notes & Audit Trail
 
-- **Total Fetched:** 32
-- **Unique Relevant Postings:** 16
-- **Duplicates Removed:** 16
-- **Irrelevant Filtered:** 0
+- **Total Fetched:** 30
+- **Unique Relevant Postings:** 26
+- **Duplicates Removed:** 0
+- **Irrelevant Filtered:** 4
 
 ### Search Attempts
-- Attempt 0: queries=['Senior Backend Engineer', 'Backend Software Engineer'], location='Austin, Texas', fetched=32, unique_after_dedup=16 (Initial targeted search based on user criteria)
+- Attempt 0: queries=['Senior Backend Engineer'], location='Austin, Texas', fetched=30, unique_after_dedup=26 (Initial targeted search based on user criteria)

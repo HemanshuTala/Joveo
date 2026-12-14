@@ -1,105 +1,110 @@
 # Talent Market Brief: Data Analyst — Bangalore, India
 
-- **Generated At:** 2026-12-14T08:52:24.168971+00:00
+- **Generated At:** 2026-12-14T09:08:45.921724+00:00
 - **Experience Scope:** 2-4 years
 - **Work Mode:** Hybrid
-- **Data Source:** Adzuna Jobs API
-- **Postings Analysed:** 16 unique postings (32 fetched)
-- **Overall Confidence:** HIGH
+- **Data Source:** Jooble (arandatech.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (careers-inc.nttdata.com), Jooble (ceipal.com), Jooble (dutechsystems.com), Jooble (myworkdayjobs.com), Jooble (paylocity.com)
+- **Postings Analysed:** 20 unique postings (47 fetched)
+- **Overall Confidence:** MEDIUM
 
 ## Executive Summary
 
-The Bangalore market shows a favourable outlook for Data Analyst roles, with 16 active postings from 16 distinct employers—all located in Bangalore. Compensation clusters in the middle 50% range of INR 14.62 L to INR 19.00 L (median INR 15.5 L), and 68.8% of postings disclose salary. Python and SQL are required in 100% of jobs, while cloud and orchestration skills (AWS, GCP, Airflow, dbt, Snowflake) appear in half of the listings.
+The Bangalore market shows 20 Data Analyst postings from 14 distinct employers, with 16 posted in the last 30 days and a competitive hiring outlook. Compensation data is sparse—only 5% of listings disclose salary, yielding a single observed median of INR 155.08 L (low confidence). Azure skills appear in 15% of postings, while AWS and Kubernetes are required or preferred in 5‑10% of roles, indicating a cloud‑focused demand.
 
 ## Hiring Outlook
 
-**Favourable** (Confidence: MEDIUM)
+**Competitive** (Confidence: HIGH)
 
-Healthy market depth (16 openings across 16 employers) with clear compensation benchmarks (68.8% disclosed) supports predictable recruiting.
+Moderate market activity (20 unique postings across 14 employers) requires competitive compensation alignment and clear core skill requirements.
 
 ## Hiring Demand & Volume
 
-- **Relevant Unique Postings:** 16
-- **Unique Hiring Employers:** 16
-- **Posted in Last 7 Days:** 6
+- **Relevant Unique Postings:** 20
+- **Unique Hiring Employers:** 14
+- **Posted in Last 7 Days:** 2
 - **Posted in Last 30 Days:** 16
-- **Demand Confidence:** MEDIUM
+- **Demand Confidence:** HIGH
 
 ### Top Hiring Companies
 
 | Company | Postings | Share |
 | --- | ---: | ---: |
-| Flipkart | 1 | 6.2% |
-| Swiggy | 1 | 6.2% |
-| Razorpay | 1 | 6.2% |
-| Target India | 1 | 6.2% |
-| Walmart Global Tech | 1 | 6.2% |
-| PhonePe | 1 | 6.2% |
-| CRED | 1 | 6.2% |
-| Meesho | 1 | 6.2% |
-| Myntra | 1 | 6.2% |
-| Zomato | 1 | 6.2% |
+| Rocket Software Development India Pvt. Ltd. | 3 | 15.0% |
+| NTT DATA, Inc. | 2 | 10.0% |
+| Big Sky Global | 2 | 10.0% |
+| Netspend-Careers-Page | 2 | 10.0% |
+| Aranda Tech Solutions | 1 | 5.0% |
+| Modus Create | 1 | 5.0% |
+| Entrupy | 1 | 5.0% |
+| Inizio | 1 | 5.0% |
+| Anthropic | 1 | 5.0% |
+| The Economist Group | 1 | 5.0% |
 
 ## Compensation Benchmarks
 
 - **Currency / Period:** INR (annual)
-- **Salary Disclosure Rate:** 68.8% (11 of 16 postings)
-- **Minimum:** INR 13.75L (INR 1,375,000)
-- **25th Percentile:** INR 14.62L (INR 1,462,500)
-- **Median (50th):** INR 15.50L (INR 1,550,000)
-- **75th Percentile:** INR 19.00L (INR 1,900,000)
-- **Maximum:** INR 20.75L (INR 2,075,000)
-- **Middle 50% Range:** INR 14.62L – INR 19.00L
-- **Compensation Confidence:** MEDIUM
+- **Salary Disclosure Rate:** 5.0% (1 of 20 postings)
+- **Minimum:** INR 155.08L (INR 15,508,475)
+- **25th Percentile:** INR 155.08L (INR 15,508,475)
+- **Median (50th):** INR 155.08L (INR 15,508,475)
+- **75th Percentile:** INR 155.08L (INR 15,508,475)
+- **Maximum:** INR 155.08L (INR 15,508,475)
+- **Middle 50% Range:** INR 155.08L – INR 155.08L
+- **Compensation Confidence:** LOW
+
+### Compensation Normalization Assumptions
+
+- Converted USD to INR using static reference FX rates (1 USD = 84.75 INR).
 
 ## Skills Intelligence
 
-- **Postings With Extracted Skills:** 16 / 16
+- **Postings With Extracted Skills:** 8 / 20
 - **Skills Confidence:** MEDIUM
 
 | Skill | Postings | % of Postings | Classification |
 | --- | ---: | ---: | --- |
-| Python | 16 | 100.0% | Required |
-| SQL | 16 | 100.0% | Required |
-| Airflow | 8 | 50.0% | Preferred |
-| AWS | 8 | 50.0% | Preferred |
-| dbt | 8 | 50.0% | Preferred |
-| GCP | 8 | 50.0% | Preferred |
-| PostgreSQL | 8 | 50.0% | Required |
-| Snowflake | 8 | 50.0% | Preferred |
+| Azure | 3 | 15.0% | General |
+| Java | 2 | 10.0% | General |
+| Kubernetes | 2 | 10.0% | Preferred |
+| LLMs | 2 | 10.0% | General |
+| Microservices | 2 | 10.0% | General |
+| Apache Kafka | 1 | 5.0% | Preferred |
+| AWS | 1 | 5.0% | Required |
+| Linux | 1 | 5.0% | General |
+| Python | 1 | 5.0% | General |
 
 ## Key Evidence-Backed Insights
 
-### Robust, diversified demand [MEDIUM]
-All 16 postings are from unique employers, indicating a broad hiring base; top companies each hold a 6.2% share, showing no single dominant buyer.
+### Steady demand across diverse employers [HIGH]
+20 total postings and 14 unique employers signal a healthy but not saturated market; 16 postings (80%) were added in the past month, with 2 new postings in the last week.
 
-### Compensation transparency and range [MEDIUM]
-Salary is disclosed in 68.8% of postings (sample size 11), with a median of INR 15.5 L and a middle‑50% band of INR 14.62 L–19.00 L, providing a clear benchmark for offers.
-*Caveat:* Salary data derives from a modest sample (n=11) and carries MEDIUM confidence.
+### Compensation data is limited and low confidence [LOW]
+Only 5% of listings disclose salary, resulting in a single sample (median INR 155.08 L) and a LOW confidence rating, so salary benchmarks should be treated cautiously.
+*Caveat:* Salary disclosure is 5% with sample size 1; platform confidence is LOW.
 
-### Skill set focus [MEDIUM]
-Python and SQL are universally required (100%). Cloud platforms (AWS, GCP) and modern data‑pipeline tools (Airflow, dbt, Snowflake) are preferred in 50% of jobs, signalling a shift toward cloud‑native analytics.
+### Cloud and container skills drive interest [MEDIUM]
+Azure appears in 15% of postings, AWS is required in 5%, and Kubernetes is preferred in 10%, highlighting a strong preference for cloud‑native expertise.
 
-### Steady posting cadence [MEDIUM]
-Postings have been evenly distributed over the past two weeks (1–2 per day), suggesting a consistent hiring pipeline rather than a short‑term surge.
+### Posting activity is accelerating [HIGH]
+The recent spike—4 postings on 2026‑11‑16 and 3 on 2026‑12‑07—suggests growing hiring momentum in the last two weeks.
 
 ## Recruiting Recommendations
 
 - **Suggested Job Title:** Data Analyst
-- **Suggested Salary Band:** INR 14.62 L – INR 19.00 L (middle 50% range)
-- **Priority Skills to Highlight:** Python, SQL, Airflow, AWS, dbt, GCP
+- **Suggested Salary Band:** Observed median INR 155.08 L (single disclosed figure); insufficient data for a reliable band – recommend using market‑adjusted range based on comparable roles.
+- **Priority Skills to Highlight:** Azure, Java, Kubernetes, LLMs, Microservices, Apache Kafka
 
 ### Job Description Improvements
-- Highlight mandatory Python and SQL proficiency at the top of the requirements section.
-- Add preferred cloud and data‑pipeline skills (AWS, GCP, Airflow, dbt, Snowflake) to attract candidates with modern stack experience.
-- Include the salary range (INR 14.6L–19.0L) to improve transparency and candidate response rates.
-- Specify Bangalore as the exclusive location to align with the 100% location concentration.
+- Add explicit required/desired cloud skills: Azure (required), AWS (preferred), and Kubernetes (preferred).
+- Include language around modern data pipelines (e.g., microservices, Apache Kafka) to align with emerging skill demand.
+- Mention opportunities for working with LLMs and AI/ML projects, reflecting the 10% posting share for LLMs.
+- Provide a transparent salary range or a statement about competitive compensation, acknowledging limited market data.
 
 ### Hiring Strategy
-- Target the 16 unique employers directly via LinkedIn and talent pools; prioritize outreach to the top‑listed firms (Flipkart, Swiggy, Razorpay, etc.) where competition may be higher.
-- Build sourcing pipelines around Python‑SQL expertise first, then layer cloud (AWS/GCP) and orchestration (Airflow, dbt, Snowflake) as differentiators.
-- Leverage the disclosed salary band (INR 14.6L–19.0L) in employer branding to attract candidates and set realistic expectations.
-- Monitor daily posting volume to time outreach when new roles appear, maintaining a proactive cadence.
+- Prioritize outreach to the top three employers (Rocket Software, NTT DATA, Big Sky Global) who together account for 35% of postings.
+- Emphasize cloud competency (Azure, AWS) and containerization (Kubernetes) in sourcing criteria to match the most frequent skill signals.
+- Leverage the recent posting surge by engaging passive candidates within 2‑3 weeks of the observed trend to capture early interest.
+- Given the competitive outlook, offer flexible compensation packages and highlight non‑salary benefits, as salary benchmarks are uncertain.
 
 ## Methodology & Limitations
 
@@ -109,14 +114,16 @@ Postings have been evenly distributed over the past two weeks (1–2 per day), s
 - **Skills Extraction:** Canonical regex/synonym dictionary counting each skill at most once per unique posting and classifying Required vs Preferred via section cues.
 
 ### Limitations
+- Only 5.0% of postings disclosed salary figures (1/20).
 - Job board postings reflect advertised openings rather than passive candidate supply.
 
 ## Run Notes & Audit Trail
 
-- **Total Fetched:** 32
-- **Unique Relevant Postings:** 16
-- **Duplicates Removed:** 16
-- **Irrelevant Filtered:** 0
+- **Total Fetched:** 47
+- **Unique Relevant Postings:** 20
+- **Duplicates Removed:** 8
+- **Irrelevant Filtered:** 19
 
 ### Search Attempts
-- Attempt 0: queries=['Data Analyst', 'SQL Data Analyst'], location='Bangalore, India', fetched=32, unique_after_dedup=16 (Initial targeted search based on user criteria)
+- Attempt 0: queries=['Data Analyst'], location='Bangalore, India', fetched=12, unique_after_dedup=8 (Initial targeted search based on user criteria)
+- Attempt 1: queries=['Business Analyst', 'Data Engineer'], location='Bangalore, India', fetched=35, unique_after_dedup=20 (Sample below target (8 < 15); broadening job titles and recency window.)
