@@ -669,9 +669,9 @@ def fetch_job_postings(state: MarketScoutState) -> Dict[str, Any]:
         loc = str(call_args.get("location") or plan.get("location") or "")
         locations_used.append(loc)
 
-        # Fetch page 1 (and page 2 if total_available > 25 and attempt == 0)
+        # Fetch page 1 (and page 2 only when needed to reach target postings)
         for page_num in (1, 2):
-            if page_num == 2 and attempt > 0:
+            if page_num == 2 and (attempt > 0 or len(newly_fetched) >= 15):
                 break
             invoke_args = dict(call_args)
             invoke_args["page"] = page_num

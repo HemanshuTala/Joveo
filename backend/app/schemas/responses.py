@@ -96,6 +96,7 @@ class HealthResponse(BaseModel):
     llm_provider: str
     llm_model: str
     adzuna_configured: bool
+    jooble_configured: bool = False
     jobs_configured: bool = True
     jobs_provider: str = "Free Public APIs (Jobicy + Remotive + Arbeitnow)"
     cache_backend: str

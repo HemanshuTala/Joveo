@@ -6,6 +6,7 @@ import pytest
 from app.services.adzuna_service import AdzunaJobProvider, get_job_provider, normalize_adzuna_record
 from app.services.deduplication_service import deduplicate_and_filter_postings
 from app.services.free_jobs_service import FreePublicJobsProvider, parse_salary_string
+from app.services.jooble_service import JoobleJobProvider, normalize_jooble_record
 from app.services.job_provider import (
     JobProviderAuthError,
     JobProviderRateLimitError,
@@ -205,10 +206,62 @@ def test_free_public_jobs_provider_and_salary_parser(monkeypatch):
     from app.config import get_settings
 
     monkeypatch.setenv("JOB_PROVIDER", "auto")
+    monkeypatch.setenv("JOOBLE_API_KEY", "")
     monkeypatch.setenv("ADZUNA_APP_ID", "")
     monkeypatch.setenv("ADZUNA_APP_KEY", "")
     get_settings.cache_clear()
     try:
         assert isinstance(get_job_provider(), FreePublicJobsProvider)
+    finally:
+        get_settings.cache_clear()
+
+
+def test_jooble_provider_normalization_and_selection(monkeypatch):
+    raw = {
+        "id": 123456,
+        "title": "<b>Senior</b> React Developer",
+        "company": "Acme India",
+        "location": "Bangalore, India",
+        "snippet": "&nbsp;Looking for <b>React</b> &amp; TypeScript.",
+        "salary": "INR 25L - 35L",
+        "source": "naukri.com",
+        "type": "Full-time",
+        "link": "https://jooble.org/jdp/123456?utm_source=api",
+        "updated": "2026-12-10T09:00:00",
+    }
+    norm = normalize_jooble_record(raw)
+    assert norm is not None
+    assert norm["title"] == "Senior React Developer"
+    assert norm["salary_min"] == 2500000.0
+    assert norm["salary_max"] == 3500000.0
+    assert norm["salary_currency"] == "INR"
+    assert norm["source"] == "Jooble (naukri.com)"
+    assert norm["canonical_url"] == "https://jooble.org/jdp/123456"
+
+    def jooble_handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, json={"totalCount": 1, "jobs": [raw]})
+
+    client = httpx.Client(transport=httpx.MockTransport(jooble_handler))
+    jp = JoobleJobProvider(api_key="test-jooble-key", http_client=client)
+    res = jp.search_jobs(query="Senior React Developer", location="Bangalore", country="in")
+    assert res.total_available == 1
+    assert len(res.postings) == 1
+
+    # Auth error
+    client_403 = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(403)))
+    jp_bad = JoobleJobProvider(api_key="bad-key", http_client=client_403)
+    with pytest.raises(JobProviderAuthError):
+        jp_bad.search_jobs(query="UniqueJoobleAuthQuery", location="India")
+
+    # Auto selection chooses Jooble when JOOBLE_API_KEY is set and Adzuna is unset
+    from app.config import get_settings
+
+    monkeypatch.setenv("JOB_PROVIDER", "auto")
+    monkeypatch.setenv("JOOBLE_API_KEY", "dummy-jooble-key")
+    monkeypatch.setenv("ADZUNA_APP_ID", "")
+    monkeypatch.setenv("ADZUNA_APP_KEY", "")
+    get_settings.cache_clear()
+    try:
+        assert isinstance(get_job_provider(), JoobleJobProvider)
     finally:
         get_settings.cache_clear()

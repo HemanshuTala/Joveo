@@ -30,7 +30,9 @@ export function ApiStatusPage() {
           ok: Boolean(data.jobs_configured ?? data.adzuna_configured),
           detail: data.adzuna_configured
             ? "Adzuna Jobs API credentials configured"
-            : `Active: ${data.jobs_provider || "Free Public APIs (Jobicy + Remotive + Arbeitnow)"} — zero API key required`,
+            : data.jooble_configured
+              ? "Jooble REST API key configured (global + local city search)"
+              : `Active: ${data.jobs_provider || "Free Public APIs (Jobicy + Remotive + Arbeitnow)"} — zero API key required`,
           icon: Globe,
         },
         {

@@ -354,11 +354,15 @@ class AdzunaJobProvider(JobProvider):
 
 
 def get_job_provider() -> JobProvider:
-    """Factory returning the active JobProvider adapter (Adzuna or free public APIs)."""
+    """Factory returning the active JobProvider adapter (Adzuna, Jooble, or free public APIs)."""
     settings = get_settings()
     mode = settings.job_provider.lower()
     if mode == "adzuna" or (mode == "auto" and settings.has_adzuna_credentials):
         return AdzunaJobProvider()
+    if mode == "jooble" or (mode == "auto" and settings.has_jooble_credentials):
+        from app.services.jooble_service import JoobleJobProvider
+
+        return JoobleJobProvider()
     from app.services.free_jobs_service import FreePublicJobsProvider
 
     return FreePublicJobsProvider()

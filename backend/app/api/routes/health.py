@@ -42,6 +42,7 @@ def health_check(db: Session = Depends(get_db)) -> HealthResponse:
         llm_provider=settings.llm_provider,
         llm_model=active_model,
         adzuna_configured=settings.has_adzuna_credentials,
+        jooble_configured=settings.has_jooble_credentials,
         jobs_configured=settings.jobs_configured,
         jobs_provider=settings.active_jobs_provider_name,
         cache_backend=cache.backend_name,

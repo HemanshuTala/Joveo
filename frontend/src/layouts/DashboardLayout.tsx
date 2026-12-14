@@ -183,9 +183,11 @@ export function DashboardLayout({ children, currentTitle }: DashboardLayoutProps
                 {apiConnected
                   ? health?.adzuna_configured
                     ? "API & Adzuna Live"
-                    : health?.jobs_configured
-                      ? "API & Free Jobs Live"
-                      : "Backend Ready"
+                    : health?.jooble_configured
+                      ? "API & Jooble Live"
+                      : health?.jobs_configured
+                        ? "API & Free Jobs Live"
+                        : "Backend Ready"
                   : "Backend Disconnected"}
               </Badge>
             </Link>

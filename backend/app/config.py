@@ -39,11 +39,14 @@ class Settings(BaseSettings):
     openai_api_key: Optional[str] = Field(default=None, validation_alias="OPENAI_API_KEY")
     openai_model: str = "gpt-4o-mini"
 
-    # Jobs API Provider ("auto", "free", or "adzuna")
-    # "auto" uses Adzuna if credentials are set, otherwise free public APIs (Jobicy + Remotive + Arbeitnow)
+    # Jobs API Provider ("auto", "jooble", "free", or "adzuna")
+    # "auto" uses Adzuna if set, else Jooble if JOOBLE_API_KEY is set, else free public APIs (Jobicy + Remotive + Arbeitnow)
     job_provider: str = "auto"
 
-    # Adzuna API (optional when using free public jobs APIs)
+    # Jooble REST API (free registration at https://jooble.org/api/about)
+    jooble_api_key: Optional[str] = Field(default=None, validation_alias="JOOBLE_API_KEY")
+
+    # Adzuna API (optional)
     adzuna_app_id: Optional[str] = Field(default=None, validation_alias="ADZUNA_APP_ID")
     adzuna_app_key: Optional[str] = Field(default=None, validation_alias="ADZUNA_APP_KEY")
     adzuna_default_country: str = "in"
@@ -82,16 +85,25 @@ class Settings(BaseSettings):
         return bool(self.adzuna_app_id and self.adzuna_app_key)
 
     @property
+    def has_jooble_credentials(self) -> bool:
+        return bool(self.jooble_api_key)
+
+    @property
     def active_jobs_provider_name(self) -> str:
         mode = self.job_provider.lower()
         if mode == "adzuna" or (mode == "auto" and self.has_adzuna_credentials):
             return "Adzuna Jobs API"
+        if mode == "jooble" or (mode == "auto" and self.has_jooble_credentials):
+            return "Jooble Jobs API"
         return "Free Public APIs (Jobicy + Remotive + Arbeitnow)"
 
     @property
     def jobs_configured(self) -> bool:
-        if self.job_provider.lower() == "adzuna":
+        mode = self.job_provider.lower()
+        if mode == "adzuna":
             return self.has_adzuna_credentials
+        if mode == "jooble":
+            return self.has_jooble_credentials
         return True
 
 
