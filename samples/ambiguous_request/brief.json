@@ -1,0 +1,1202 @@
+{
+  "request_id": "sample-ambig-001",
+  "thread_id": "sample_ambig_eng_tx",
+  "role": "Senior Backend Software Engineer",
+  "location": "Austin, Texas",
+  "experience_summary": "Senior (5-8 years) \u00b7 5-8 years",
+  "work_mode": null,
+  "data_source": "Adzuna Jobs API",
+  "generated_at": "2026-12-14T08:43:49.649343+00:00",
+  "summary": "The Austin, Texas market features a competitive hiring outlook for Senior Backend Software Engineers with 16 active postings from unique employers and a solid salary disclosure rate of 75.0%. Compensation spans a middle 50% range of USD 175,125 to USD 205,500, with AWS and Docker universal across all roles.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_explanation": "16 distinct employers are competing across 16 active postings (6 posted in the last 7 days), making pay transparency and differentiated JD positioning critical.",
+  "hiring_outlook_confidence": "MEDIUM",
+  "demand": {
+    "total_postings": 16,
+    "recent_7d_count": 6,
+    "recent_30d_count": 16,
+    "dated_postings_count": 16,
+    "unique_employers_count": 16,
+    "top_companies": [
+      {
+        "company": "Indeed",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Oracle",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Atlassian",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Visa",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "CrowdStrike",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Dell Technologies",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "IBM",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Toast",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Shopify",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Stripe",
+        "count": 1,
+        "share_pct": 6.2
+      }
+    ],
+    "title_distribution": [
+      {
+        "title": "Senior Backend Software Engineer",
+        "count": 8,
+        "share_pct": 50.0
+      },
+      {
+        "title": "Staff Software Engineer (Platform)",
+        "count": 8,
+        "share_pct": 50.0
+      }
+    ],
+    "location_distribution": [
+      {
+        "location": "Austin, Texas",
+        "count": 16,
+        "share_pct": 100.0
+      }
+    ],
+    "posting_trend": [
+      {
+        "date": "2026-12-01",
+        "count": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "count": 2
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1
+      }
+    ],
+    "confidence": "MEDIUM"
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "minimum_salary": 165000.0,
+    "percentile_25": 175125.0,
+    "median_salary": 185250.0,
+    "percentile_75": 205500.0,
+    "maximum_salary": 219000.0,
+    "middle_50_range": "USD 175,125 \u2013 USD 205,500",
+    "salary_disclosure_percentage": 75.0,
+    "sample_size": 12,
+    "salary_distribution": [
+      {
+        "range": "USD 165,000 - USD 175,800",
+        "count": 3,
+        "low": 165000.0,
+        "high": 175800.0
+      },
+      {
+        "range": "USD 175,800 - USD 186,600",
+        "count": 3,
+        "low": 175800.0,
+        "high": 186600.0
+      },
+      {
+        "range": "USD 186,600 - USD 197,400",
+        "count": 2,
+        "low": 186600.0,
+        "high": 197400.0
+      },
+      {
+        "range": "USD 197,400 - USD 208,200",
+        "count": 2,
+        "low": 197400.0,
+        "high": 208200.0
+      },
+      {
+        "range": "USD 208,200 - USD 219,000",
+        "count": 2,
+        "low": 208200.0,
+        "high": 219000.0
+      }
+    ],
+    "assumptions": [],
+    "confidence": "MEDIUM"
+  },
+  "skills": {
+    "top_skills": [
+      {
+        "skill": "AWS",
+        "posting_count": 16,
+        "percentage": 100.0,
+        "classification": "Required",
+        "required_count": 16,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Docker",
+        "posting_count": 16,
+        "percentage": 100.0,
+        "classification": "General",
+        "required_count": 8,
+        "preferred_count": 8
+      },
+      {
+        "skill": "Apache Kafka",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "CI/CD",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "Java",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Kubernetes",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Microservices",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "PostgreSQL",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Python",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Redis",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "REST APIs",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Spring Boot",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Terraform",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      }
+    ],
+    "total_postings_with_skills": 16,
+    "unique_skills_detected": 14,
+    "confidence": "MEDIUM"
+  },
+  "insights": [
+    {
+      "title": "High Employer Diversity and Market Demand",
+      "description": "The market for Senior Backend Software Engineers in Austin, Texas shows active posting velocity with 16 total postings across 16 unique employers, including major tech firms like Oracle, Dell Technologies, IBM, and Stripe.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
+      "postings_count": 16,
+      "supporting_evidence": [],
+      "caveat": null
+    },
+    {
+      "title": "Transparent Compensation Framework",
+      "description": "The middle 50% salary range spans from USD 175,125 to USD 205,500, with a median salary of USD 185,250 and a strong salary disclosure percentage of 75.0% across 12 sampled postings.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Derived from 12 disclosed salaries (75.0% of postings).",
+      "postings_count": 12,
+      "supporting_evidence": [],
+      "caveat": null
+    },
+    {
+      "title": "Universal Technical Skill Requirements",
+      "description": "AWS and Docker appear across 100% of postings, indicating universal infrastructure expectations. Additionally, Java, Kubernetes, Microservices, PostgreSQL, Python, REST APIs, Spring Boot, and SQL are required in 50% of the roles.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Extracted from 16 postings with technical requirements.",
+      "postings_count": 16,
+      "supporting_evidence": [],
+      "caveat": null
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Backend Software Engineer",
+    "salary_band": "USD 175,125 \u2013 USD 205,500",
+    "priority_skills": [
+      "AWS",
+      "Docker",
+      "Apache Kafka",
+      "CI/CD",
+      "Java",
+      "Kubernetes"
+    ],
+    "job_description_suggestions": [
+      "Explicitly mention mandatory AWS and Docker proficiencies as they appear in 100% of job postings.",
+      "Include the salary range (USD 175,125 to USD 205,500) to match market transparency expectations and capture top candidate interest.",
+      "Clearly delineate between required stack items (such as Java, Kubernetes, Microservices, PostgreSQL, Python) and preferred skills (such as Apache Kafka, CI/CD, Redis, Terraform).",
+      "Balance title requirements between 'Senior Backend Software Engineer' and 'Staff Software Engineer (Platform)', which split the current 16 total postings evenly."
+    ],
+    "hiring_strategy": [
+      "Target active employers in Austin, Texas like Indeed, Oracle, Atlassian, Visa, CrowdStrike, Dell Technologies, IBM, Toast, Shopify, and Stripe for competitive sourcing.",
+      "Design compensation packages aligned with the observed middle 50% range of USD 175,125 to USD 205,500 to remain competitive.",
+      "Prioritize sourcing candidates with 100% required competencies in AWS and Docker, alongside Java, Kubernetes, and Microservices experience.",
+      "Leverage the 75.0% salary disclosure rate to attract top-tier engineering talent by transparently listing salary tiers in job postings."
+    ]
+  },
+  "confidence": "HIGH",
+  "confidence_breakdown": {
+    "overall": "HIGH",
+    "numeric_score": 9,
+    "max_score": 10,
+    "thresholds": {
+      "HIGH": "Score >= 7/10 and >= 15 unique postings",
+      "MEDIUM": "Score 4-6/10 or >= 8 unique postings",
+      "LOW": "Score <= 3/10 or < 5 unique postings"
+    },
+    "factors": {
+      "sample_size_points": "2/3 (16 unique postings)",
+      "employer_diversity_points": "2/2 (16 unique employers)",
+      "salary_completeness_points": "2/2 (12 disclosed, 75.0%)",
+      "skill_coverage_points": "2/2 (100.0% postings)",
+      "recency_metadata_points": "1/1 (100.0% dated)"
+    },
+    "search_retries_used": 0
+  },
+  "limitations": [
+    "Job board postings reflect advertised openings rather than passive candidate supply."
+  ],
+  "methodology": {
+    "collection": "Live job postings retrieved via Adzuna Jobs API through a replaceable provider adapter and LangChain @tool interface.",
+    "deduplication": "Multi-stage deduplication across external IDs, canonicalized URLs, normalized (company, title, location) tuples, and description Jaccard similarity (>= 0.80).",
+    "salary_normalization": "Disclosed salaries converted to USD (annual) using standard work-year multipliers (2,080 hrs/yr, 260 days/yr, 12 mos/yr); missing values excluded.",
+    "skills_extraction": "Canonical regex/synonym dictionary counting each skill at most once per unique posting and classifying Required vs Preferred via section cues."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_received": {
+      "q_role": "Senior Backend Software Engineer",
+      "q_location": "Austin, Texas",
+      "q_experience": "Senior (5-8 years)"
+    },
+    "search_attempts": [
+      {
+        "attempt": 0,
+        "queries": [
+          "Senior Backend Engineer",
+          "Backend Software Engineer"
+        ],
+        "location": "Austin, Texas",
+        "country": "us",
+        "reason": "Initial targeted search based on user criteria",
+        "fetched_count": 32,
+        "unique_after_dedup": 16,
+        "broadening_strategy": null
+      }
+    ],
+    "total_fetched": 32,
+    "unique_postings": 16,
+    "deduplication": {
+      "total_fetched": 32,
+      "unique_postings": 16,
+      "duplicates_removed": 16,
+      "irrelevant_filtered": 0,
+      "duplicate_reasons": {
+        "external_id": 16,
+        "canonical_url": 0,
+        "company_title_location": 0,
+        "description_similarity": 0
+      }
+    },
+    "assumptions": [],
+    "errors": [],
+    "warnings": [],
+    "batch_processing_used": false,
+    "batches_processed": 0
+  },
+  "evidence_count": 16,
+  "evidence": [
+    {
+      "posting_id": "sample-tx-1",
+      "external_id": "ext-tx-1",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "Indeed",
+      "normalized_company": "indeed",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 157000.0,
+      "salary_max": 200000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 157000.0,
+      "normalized_salary_max": 200000.0,
+      "normalized_salary_mid": 178500.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-02T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-1",
+      "canonical_url": "https://example.com/jobs/sample-tx-1",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-2",
+      "external_id": "ext-tx-2",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Oracle",
+      "normalized_company": "oracle",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": 169000.0,
+      "salary_max": 215000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 169000.0,
+      "normalized_salary_max": 215000.0,
+      "normalized_salary_mid": 192000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-03T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-2",
+      "canonical_url": "https://example.com/jobs/sample-tx-2",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-3",
+      "external_id": "ext-tx-3",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "Atlassian",
+      "normalized_company": "atlassian",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 181000.0,
+      "salary_max": 230000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 181000.0,
+      "normalized_salary_max": 230000.0,
+      "normalized_salary_mid": 205500.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-04T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-3",
+      "canonical_url": "https://example.com/jobs/sample-tx-3",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-4",
+      "external_id": "ext-tx-4",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Visa",
+      "normalized_company": "visa",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-05T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-4",
+      "canonical_url": "https://example.com/jobs/sample-tx-4",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-5",
+      "external_id": "ext-tx-5",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "CrowdStrike",
+      "normalized_company": "crowdstrike",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 145000.0,
+      "salary_max": 185000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 145000.0,
+      "normalized_salary_max": 185000.0,
+      "normalized_salary_mid": 165000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-06T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-5",
+      "canonical_url": "https://example.com/jobs/sample-tx-5",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-6",
+      "external_id": "ext-tx-6",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Dell Technologies",
+      "normalized_company": "dell technologies",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": 157000.0,
+      "salary_max": 200000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 157000.0,
+      "normalized_salary_max": 200000.0,
+      "normalized_salary_mid": 178500.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-07T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-6",
+      "canonical_url": "https://example.com/jobs/sample-tx-6",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-7",
+      "external_id": "ext-tx-7",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "IBM",
+      "normalized_company": "ibm",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 169000.0,
+      "salary_max": 215000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 169000.0,
+      "normalized_salary_max": 215000.0,
+      "normalized_salary_mid": 192000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-08T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-7",
+      "canonical_url": "https://example.com/jobs/sample-tx-7",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-8",
+      "external_id": "ext-tx-8",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Toast",
+      "normalized_company": "toast",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-09T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-8",
+      "canonical_url": "https://example.com/jobs/sample-tx-8",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-9",
+      "external_id": "ext-tx-9",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "Shopify",
+      "normalized_company": "shopify",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 193000.0,
+      "salary_max": 245000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 193000.0,
+      "normalized_salary_max": 245000.0,
+      "normalized_salary_mid": 219000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-10T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-9",
+      "canonical_url": "https://example.com/jobs/sample-tx-9",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-10",
+      "external_id": "ext-tx-10",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Stripe",
+      "normalized_company": "stripe",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": 145000.0,
+      "salary_max": 185000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 145000.0,
+      "normalized_salary_max": 185000.0,
+      "normalized_salary_mid": 165000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-11T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-10",
+      "canonical_url": "https://example.com/jobs/sample-tx-10",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-11",
+      "external_id": "ext-tx-11",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "Cloudflare",
+      "normalized_company": "cloudflare",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 157000.0,
+      "salary_max": 200000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 157000.0,
+      "normalized_salary_max": 200000.0,
+      "normalized_salary_mid": 178500.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-12T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-11",
+      "canonical_url": "https://example.com/jobs/sample-tx-11",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-12",
+      "external_id": "ext-tx-12",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Datadog",
+      "normalized_company": "datadog",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-01T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-12",
+      "canonical_url": "https://example.com/jobs/sample-tx-12",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-13",
+      "external_id": "ext-tx-13",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "DoorDash",
+      "normalized_company": "doordash",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 181000.0,
+      "salary_max": 230000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 181000.0,
+      "normalized_salary_max": 230000.0,
+      "normalized_salary_mid": 205500.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-02T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-13",
+      "canonical_url": "https://example.com/jobs/sample-tx-13",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-14",
+      "external_id": "ext-tx-14",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "HubSpot",
+      "normalized_company": "hubspot",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": 193000.0,
+      "salary_max": 245000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 193000.0,
+      "normalized_salary_max": 245000.0,
+      "normalized_salary_mid": 219000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-03T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-14",
+      "canonical_url": "https://example.com/jobs/sample-tx-14",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-15",
+      "external_id": "ext-tx-15",
+      "title": "Senior Backend Software Engineer",
+      "normalized_title": "senior backend software engineer",
+      "company": "Twilio",
+      "normalized_company": "twilio",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Must have: Java, Spring Boot, SQL, AWS, Distributed Systems, REST APIs. Nice to have: Redis, Docker.",
+      "salary_min": 145000.0,
+      "salary_max": 185000.0,
+      "salary_currency": "USD",
+      "salary_period": "annual",
+      "normalized_salary_min": 145000.0,
+      "normalized_salary_max": 185000.0,
+      "normalized_salary_mid": 165000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-04T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-15",
+      "canonical_url": "https://example.com/jobs/sample-tx-15",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Docker",
+        "Java",
+        "REST APIs",
+        "Redis",
+        "SQL",
+        "Spring Boot"
+      ],
+      "required_skills": [
+        "AWS",
+        "Java",
+        "REST APIs",
+        "SQL",
+        "Spring Boot"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Redis"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-tx-16",
+      "external_id": "ext-tx-16",
+      "title": "Staff Software Engineer (Platform)",
+      "normalized_title": "staff software engineer platform",
+      "company": "Snowflake",
+      "normalized_company": "snowflake",
+      "location": "Austin, Texas",
+      "normalized_location": "austin texas",
+      "description": "Required: Python, Go, PostgreSQL, AWS, Docker, Kubernetes, Microservices. Preferred: Apache Kafka, Terraform, CI/CD.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-05T14:00:00Z",
+      "url": "https://example.com/jobs/sample-tx-16",
+      "canonical_url": "https://example.com/jobs/sample-tx-16",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "Engineering Jobs",
+      "extracted_skills": [
+        "AWS",
+        "Apache Kafka",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python"
+      ],
+      "preferred_skills": [
+        "Apache Kafka",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 1.0
+    }
+  ]
+}

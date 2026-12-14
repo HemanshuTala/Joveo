@@ -1,0 +1,1063 @@
+{
+  "request_id": "sample-clear-001",
+  "thread_id": "sample_clear_da_blr",
+  "role": "Data Analyst",
+  "location": "Bangalore, India",
+  "experience_summary": "2-4 years",
+  "work_mode": "Hybrid",
+  "data_source": "Adzuna Jobs API",
+  "generated_at": "2026-12-14T08:43:45.646544+00:00",
+  "summary": "The Bangalore market shows a favourable hiring outlook for Data Analysts with 16 total postings from 16 unique employers over the last 30 days. The role offers a median salary of INR 15.50L (based on a sample size of 11 with 68.8% disclosure), with Python and SQL required across 100% of postings.",
+  "hiring_outlook": "Favourable",
+  "hiring_outlook_explanation": "Healthy market depth (16 openings across 16 employers) with clear compensation benchmarks (68.8% disclosed) supports predictable recruiting.",
+  "hiring_outlook_confidence": "MEDIUM",
+  "demand": {
+    "total_postings": 16,
+    "recent_7d_count": 6,
+    "recent_30d_count": 16,
+    "dated_postings_count": 16,
+    "unique_employers_count": 16,
+    "top_companies": [
+      {
+        "company": "Flipkart",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Swiggy",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Razorpay",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Target India",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Walmart Global Tech",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "PhonePe",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "CRED",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Meesho",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Myntra",
+        "count": 1,
+        "share_pct": 6.2
+      },
+      {
+        "company": "Zomato",
+        "count": 1,
+        "share_pct": 6.2
+      }
+    ],
+    "title_distribution": [
+      {
+        "title": "Data Analyst",
+        "count": 11,
+        "share_pct": 68.8
+      },
+      {
+        "title": "Senior Business Data Analyst",
+        "count": 5,
+        "share_pct": 31.2
+      }
+    ],
+    "location_distribution": [
+      {
+        "location": "Bangalore, Karnataka",
+        "count": 16,
+        "share_pct": 100.0
+      }
+    ],
+    "posting_trend": [
+      {
+        "date": "2026-12-01",
+        "count": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "count": 2
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1
+      }
+    ],
+    "confidence": "MEDIUM"
+  },
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "minimum_salary": 1375000.0,
+    "percentile_25": 1462500.0,
+    "median_salary": 1550000.0,
+    "percentile_75": 1900000.0,
+    "maximum_salary": 2075000.0,
+    "middle_50_range": "INR 14.62L \u2013 INR 19.00L",
+    "salary_disclosure_percentage": 68.8,
+    "sample_size": 11,
+    "salary_distribution": [
+      {
+        "range": "INR 13.75L - INR 15.15L",
+        "count": 3,
+        "low": 1375000.0,
+        "high": 1515000.0
+      },
+      {
+        "range": "INR 15.15L - INR 16.55L",
+        "count": 3,
+        "low": 1515000.0,
+        "high": 1655000.0
+      },
+      {
+        "range": "INR 16.55L - INR 17.95L",
+        "count": 0,
+        "low": 1655000.0,
+        "high": 1795000.0
+      },
+      {
+        "range": "INR 17.95L - INR 19.35L",
+        "count": 3,
+        "low": 1795000.0,
+        "high": 1935000.0
+      },
+      {
+        "range": "INR 19.35L - INR 20.75L",
+        "count": 2,
+        "low": 1935000.0,
+        "high": 2075000.0
+      }
+    ],
+    "assumptions": [],
+    "confidence": "MEDIUM"
+  },
+  "skills": {
+    "top_skills": [
+      {
+        "skill": "Python",
+        "posting_count": 16,
+        "percentage": 100.0,
+        "classification": "Required",
+        "required_count": 16,
+        "preferred_count": 0
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 16,
+        "percentage": 100.0,
+        "classification": "Required",
+        "required_count": 16,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Airflow",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "AWS",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "dbt",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "GCP",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      },
+      {
+        "skill": "PostgreSQL",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Required",
+        "required_count": 8,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Snowflake",
+        "posting_count": 8,
+        "percentage": 50.0,
+        "classification": "Preferred",
+        "required_count": 0,
+        "preferred_count": 8
+      }
+    ],
+    "total_postings_with_skills": 16,
+    "unique_skills_detected": 8,
+    "confidence": "MEDIUM"
+  },
+  "insights": [
+    {
+      "title": "High Employer Concentration and Recent Activity",
+      "description": "Demand is driven by 16 unique employers with 16 total postings in the last 30 days (including 6 in the last 7 days), featuring major companies such as Flipkart, Swiggy, Razorpay, Target India, Walmart Global Tech, PhonePe, CRED, Meesho, Myntra, and Zomato.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
+      "postings_count": 16,
+      "supporting_evidence": [],
+      "caveat": null
+    },
+    {
+      "title": "Universal Technical Requirements",
+      "description": "Python and SQL are universally required across all 16 job postings (100% requirement rate).",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
+      "postings_count": 16,
+      "supporting_evidence": [],
+      "caveat": null
+    },
+    {
+      "title": "Market Compensation Structure",
+      "description": "Compensation data is based on a sample size of 11 postings with a 68.8% disclosure rate, showing a median salary of INR 15.50L and a middle 50% range between INR 14.62L and INR 19.00L.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Derived from 11 disclosed salaries (68.8% of postings).",
+      "postings_count": 11,
+      "supporting_evidence": [],
+      "caveat": null
+    },
+    {
+      "title": "Title Distribution Breakdown",
+      "description": "Job titles are split between Data Analyst (68.8%) and Senior Business Data Analyst (31.2%).",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
+      "postings_count": 16,
+      "supporting_evidence": [],
+      "caveat": null
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 14.62L \u2013 INR 19.00L (Middle 50% Range)",
+    "priority_skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "AWS",
+      "dbt",
+      "GCP"
+    ],
+    "job_description_suggestions": [
+      "Explicitly list Python and SQL as mandatory core competencies in the requirements section.",
+      "Highlight preferred experience with modern data stack tools such as Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake.",
+      "Include the salary band (middle 50% range of INR 14.62L \u2013 INR 19.00L) to improve applicant conversion given the 68.8% market disclosure rate.",
+      "Clearly differentiate expectations between standard Data Analyst duties and Senior Business Data Analyst responsibilities."
+    ],
+    "hiring_strategy": [
+      "Target candidates with a strong background in e-commerce, fintech, and consumer tech sectors mirroring top employers like Flipkart, Swiggy, and Razorpay.",
+      "Source professionals possessing mandatory competencies in Python and SQL to match the 100% requirement rate.",
+      "Leverage secondary tools like Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake (each at 50% preference/requirement) to screen for senior or specialized profiles.",
+      "Emphasize competitive compensation in outreach, highlighting the median salary of INR 15.50L and middle 50% range of INR 14.62L \u2013 INR 19.00L."
+    ]
+  },
+  "confidence": "HIGH",
+  "confidence_breakdown": {
+    "overall": "HIGH",
+    "numeric_score": 9,
+    "max_score": 10,
+    "thresholds": {
+      "HIGH": "Score >= 7/10 and >= 15 unique postings",
+      "MEDIUM": "Score 4-6/10 or >= 8 unique postings",
+      "LOW": "Score <= 3/10 or < 5 unique postings"
+    },
+    "factors": {
+      "sample_size_points": "2/3 (16 unique postings)",
+      "employer_diversity_points": "2/2 (16 unique employers)",
+      "salary_completeness_points": "2/2 (11 disclosed, 68.8%)",
+      "skill_coverage_points": "2/2 (100.0% postings)",
+      "recency_metadata_points": "1/1 (100.0% dated)"
+    },
+    "search_retries_used": 0
+  },
+  "limitations": [
+    "Job board postings reflect advertised openings rather than passive candidate supply."
+  ],
+  "methodology": {
+    "collection": "Live job postings retrieved via Adzuna Jobs API through a replaceable provider adapter and LangChain @tool interface.",
+    "deduplication": "Multi-stage deduplication across external IDs, canonicalized URLs, normalized (company, title, location) tuples, and description Jaccard similarity (>= 0.80).",
+    "salary_normalization": "Disclosed salaries converted to INR (annual) using standard work-year multipliers (2,080 hrs/yr, 260 days/yr, 12 mos/yr); missing values excluded.",
+    "skills_extraction": "Canonical regex/synonym dictionary counting each skill at most once per unique posting and classifying Required vs Preferred via section cues."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_received": {},
+    "search_attempts": [
+      {
+        "attempt": 0,
+        "queries": [
+          "Data Analyst",
+          "Python SQL Analyst"
+        ],
+        "location": "Bangalore, India",
+        "country": "in",
+        "reason": "Initial targeted search based on user criteria",
+        "fetched_count": 32,
+        "unique_after_dedup": 16,
+        "broadening_strategy": null
+      }
+    ],
+    "total_fetched": 32,
+    "unique_postings": 16,
+    "deduplication": {
+      "total_fetched": 32,
+      "unique_postings": 16,
+      "duplicates_removed": 16,
+      "irrelevant_filtered": 0,
+      "duplicate_reasons": {
+        "external_id": 16,
+        "canonical_url": 0,
+        "company_title_location": 0,
+        "description_similarity": 0
+      }
+    },
+    "assumptions": [],
+    "errors": [],
+    "warnings": [],
+    "batch_processing_used": false,
+    "batches_processed": 0
+  },
+  "evidence_count": 16,
+  "evidence": [
+    {
+      "posting_id": "sample-da-1",
+      "external_id": "ext-da-1",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Flipkart",
+      "normalized_company": "flipkart",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": 1050000.0,
+      "salary_max": 1700000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1050000.0,
+      "normalized_salary_max": 1700000.0,
+      "normalized_salary_mid": 1375000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-02T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-1",
+      "canonical_url": "https://example.com/jobs/sample-da-1",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-2",
+      "external_id": "ext-da-2",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Swiggy",
+      "normalized_company": "swiggy",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1200000.0,
+      "salary_max": 1900000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1200000.0,
+      "normalized_salary_max": 1900000.0,
+      "normalized_salary_mid": 1550000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-03T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-2",
+      "canonical_url": "https://example.com/jobs/sample-da-2",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-3",
+      "external_id": "ext-da-3",
+      "title": "Senior Business Data Analyst",
+      "normalized_title": "senior business data analyst",
+      "company": "Razorpay",
+      "normalized_company": "razorpay",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-04T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-3",
+      "canonical_url": "https://example.com/jobs/sample-da-3",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-4",
+      "external_id": "ext-da-4",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Target India",
+      "normalized_company": "target india",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1500000.0,
+      "salary_max": 2300000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1500000.0,
+      "normalized_salary_max": 2300000.0,
+      "normalized_salary_mid": 1900000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-05T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-4",
+      "canonical_url": "https://example.com/jobs/sample-da-4",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-5",
+      "external_id": "ext-da-5",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Walmart Global Tech",
+      "normalized_company": "walmart global tech",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": 1650000.0,
+      "salary_max": 2500000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1650000.0,
+      "normalized_salary_max": 2500000.0,
+      "normalized_salary_mid": 2075000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-06T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-5",
+      "canonical_url": "https://example.com/jobs/sample-da-5",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-6",
+      "external_id": "ext-da-6",
+      "title": "Senior Business Data Analyst",
+      "normalized_title": "senior business data analyst",
+      "company": "PhonePe",
+      "normalized_company": "phonepe",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-07T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-6",
+      "canonical_url": "https://example.com/jobs/sample-da-6",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-7",
+      "external_id": "ext-da-7",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "CRED",
+      "normalized_company": "cred",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": 1050000.0,
+      "salary_max": 1700000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1050000.0,
+      "normalized_salary_max": 1700000.0,
+      "normalized_salary_mid": 1375000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-08T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-7",
+      "canonical_url": "https://example.com/jobs/sample-da-7",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-8",
+      "external_id": "ext-da-8",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Meesho",
+      "normalized_company": "meesho",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1200000.0,
+      "salary_max": 1900000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1200000.0,
+      "normalized_salary_max": 1900000.0,
+      "normalized_salary_mid": 1550000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-09T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-8",
+      "canonical_url": "https://example.com/jobs/sample-da-8",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-9",
+      "external_id": "ext-da-9",
+      "title": "Senior Business Data Analyst",
+      "normalized_title": "senior business data analyst",
+      "company": "Myntra",
+      "normalized_company": "myntra",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-10T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-9",
+      "canonical_url": "https://example.com/jobs/sample-da-9",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-10",
+      "external_id": "ext-da-10",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Zomato",
+      "normalized_company": "zomato",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1500000.0,
+      "salary_max": 2300000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1500000.0,
+      "normalized_salary_max": 2300000.0,
+      "normalized_salary_mid": 1900000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-11T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-10",
+      "canonical_url": "https://example.com/jobs/sample-da-10",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-11",
+      "external_id": "ext-da-11",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "JPMorgan Chase",
+      "normalized_company": "jpmorgan chase",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": 1650000.0,
+      "salary_max": 2500000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1650000.0,
+      "normalized_salary_max": 2500000.0,
+      "normalized_salary_mid": 2075000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-12T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-11",
+      "canonical_url": "https://example.com/jobs/sample-da-11",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-12",
+      "external_id": "ext-da-12",
+      "title": "Senior Business Data Analyst",
+      "normalized_title": "senior business data analyst",
+      "company": "Goldman Sachs",
+      "normalized_company": "goldman sachs",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-01T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-12",
+      "canonical_url": "https://example.com/jobs/sample-da-12",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-13",
+      "external_id": "ext-da-13",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Amazon",
+      "normalized_company": "amazon",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": 1050000.0,
+      "salary_max": 1700000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1050000.0,
+      "normalized_salary_max": 1700000.0,
+      "normalized_salary_mid": 1375000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-02T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-13",
+      "canonical_url": "https://example.com/jobs/sample-da-13",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-14",
+      "external_id": "ext-da-14",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Uber",
+      "normalized_company": "uber",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1200000.0,
+      "salary_max": 1900000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1200000.0,
+      "normalized_salary_max": 1900000.0,
+      "normalized_salary_mid": 1550000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-03T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-14",
+      "canonical_url": "https://example.com/jobs/sample-da-14",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-15",
+      "external_id": "ext-da-15",
+      "title": "Senior Business Data Analyst",
+      "normalized_title": "senior business data analyst",
+      "company": "Freshworks",
+      "normalized_company": "freshworks",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Must have: SQL, Python, Looker, Statistics, A/B Testing. Nice to have: Airflow, GCP.",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-04T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-15",
+      "canonical_url": "https://example.com/jobs/sample-da-15",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "Airflow",
+        "GCP",
+        "Python",
+        "SQL"
+      ],
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Airflow",
+        "GCP"
+      ],
+      "relevance_score": 1.0
+    },
+    {
+      "posting_id": "sample-da-16",
+      "external_id": "ext-da-16",
+      "title": "Data Analyst",
+      "normalized_title": "data analyst",
+      "company": "Paytm",
+      "normalized_company": "paytm",
+      "location": "Bangalore, Karnataka",
+      "normalized_location": "bangalore karnataka",
+      "description": "Required: SQL, Python, Tableau, Excel, PostgreSQL, Data Modeling. Preferred: Power BI, dbt, Snowflake, AWS.",
+      "salary_min": 1500000.0,
+      "salary_max": 2300000.0,
+      "salary_currency": "INR",
+      "salary_period": "annual",
+      "normalized_salary_min": 1500000.0,
+      "normalized_salary_max": 2300000.0,
+      "normalized_salary_mid": 1900000.0,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-05T09:30:00Z",
+      "url": "https://example.com/jobs/sample-da-16",
+      "canonical_url": "https://example.com/jobs/sample-da-16",
+      "source": "Adzuna (Offline Sample Fixture)",
+      "contract_type": "permanent / full_time",
+      "category": "IT & Analytics Jobs",
+      "extracted_skills": [
+        "AWS",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Snowflake",
+        "dbt"
+      ],
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Snowflake",
+        "dbt"
+      ],
+      "relevance_score": 1.0
+    }
+  ]
+}

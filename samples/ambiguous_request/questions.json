@@ -1,0 +1,52 @@
+{
+  "initial_request": {
+    "job_title": "Engineer",
+    "location": "Texas"
+  },
+  "questions_asked": [
+    {
+      "id": "q_role",
+      "field": "role",
+      "question": "Which specific job role or technical specialization would you like to scout (e.g., Senior React Developer, Python Backend Engineer, Data Scientist)?",
+      "options": [
+        "Senior React Developer",
+        "Backend Python Engineer",
+        "Full Stack Engineer",
+        "DevOps Engineer"
+      ],
+      "required": true,
+      "placeholder": "e.g., Senior React Developer"
+    },
+    {
+      "id": "q_location",
+      "field": "location",
+      "question": "'Texas' is a broad state/country. Would you like to focus on a specific city hub or search across all of Texas?",
+      "options": [
+        "All of Texas",
+        "Austin, TX",
+        "Dallas, TX",
+        "Bangalore, India"
+      ],
+      "required": false,
+      "placeholder": "e.g., Austin, TX or All of Texas"
+    },
+    {
+      "id": "q_experience",
+      "field": "seniority",
+      "question": "What target seniority or years-of-experience range are you hiring for?",
+      "options": [
+        "Junior (0-2 years)",
+        "Mid-level (2-5 years)",
+        "Senior (5-8 years)",
+        "Lead / Staff (8+ years)"
+      ],
+      "required": false,
+      "placeholder": "e.g., 3-5 years / Senior"
+    }
+  ],
+  "answers_submitted": {
+    "q_role": "Senior Backend Software Engineer",
+    "q_location": "Austin, Texas",
+    "q_experience": "Senior (5-8 years)"
+  }
+}
