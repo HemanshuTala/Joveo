@@ -6,8 +6,8 @@
   "experience_summary": "2-4 years",
   "work_mode": "Hybrid",
   "data_source": "Adzuna Jobs API",
-  "generated_at": "2026-12-14T08:43:45.646544+00:00",
-  "summary": "The Bangalore market shows a favourable hiring outlook for Data Analysts with 16 total postings from 16 unique employers over the last 30 days. The role offers a median salary of INR 15.50L (based on a sample size of 11 with 68.8% disclosure), with Python and SQL required across 100% of postings.",
+  "generated_at": "2026-12-14T08:52:24.168971+00:00",
+  "summary": "The Bangalore market shows a favourable outlook for Data Analyst roles, with 16 active postings from 16 distinct employers\u2014all located in Bangalore. Compensation clusters in the middle 50% range of INR 14.62\u202fL to INR 19.00\u202fL (median INR 15.5\u202fL), and 68.8% of postings disclose salary. Python and SQL are required in 100% of jobs, while cloud and orchestration skills (AWS, GCP, Airflow, dbt, Snowflake) appear in half of the listings.",
   "hiring_outlook": "Favourable",
   "hiring_outlook_explanation": "Healthy market depth (16 openings across 16 employers) with clear compensation benchmarks (68.8% disclosed) supports predictable recruiting.",
   "hiring_outlook_confidence": "MEDIUM",
@@ -259,45 +259,57 @@
   },
   "insights": [
     {
-      "title": "High Employer Concentration and Recent Activity",
-      "description": "Demand is driven by 16 unique employers with 16 total postings in the last 30 days (including 6 in the last 7 days), featuring major companies such as Flipkart, Swiggy, Razorpay, Target India, Walmart Global Tech, PhonePe, CRED, Meesho, Myntra, and Zomato.",
+      "title": "Robust, diversified demand",
+      "description": "All 16 postings are from unique employers, indicating a broad hiring base; top companies each hold a 6.2% share, showing no single dominant buyer.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
       "postings_count": 16,
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "unique_employers_count: 16",
+        "top_companies each count: 1, share_pct: 6.2%"
+      ],
       "caveat": null
     },
     {
-      "title": "Universal Technical Requirements",
-      "description": "Python and SQL are universally required across all 16 job postings (100% requirement rate).",
-      "confidence": "MEDIUM",
-      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
-      "postings_count": 16,
-      "supporting_evidence": [],
-      "caveat": null
-    },
-    {
-      "title": "Market Compensation Structure",
-      "description": "Compensation data is based on a sample size of 11 postings with a 68.8% disclosure rate, showing a median salary of INR 15.50L and a middle 50% range between INR 14.62L and INR 19.00L.",
+      "title": "Compensation transparency and range",
+      "description": "Salary is disclosed in 68.8% of postings (sample size 11), with a median of INR 15.5\u202fL and a middle\u201150% band of INR 14.62\u202fL\u201319.00\u202fL, providing a clear benchmark for offers.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Derived from 11 disclosed salaries (68.8% of postings).",
       "postings_count": 11,
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "salary_disclosure_percentage: 68.8",
+        "median_salary: 1550000",
+        "middle_50_range: INR 14.62L \u2013 INR 19.00L"
+      ],
+      "caveat": "Salary data derives from a modest sample (n=11) and carries MEDIUM confidence."
+    },
+    {
+      "title": "Skill set focus",
+      "description": "Python and SQL are universally required (100%). Cloud platforms (AWS, GCP) and modern data\u2011pipeline tools (Airflow, dbt, Snowflake) are preferred in 50% of jobs, signalling a shift toward cloud\u2011native analytics.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Extracted from 16 postings with technical requirements.",
+      "postings_count": 16,
+      "supporting_evidence": [
+        "Python, SQL required_count: 16",
+        "Airflow, AWS, dbt, GCP, Snowflake preferred_count: 8 (50%)"
+      ],
       "caveat": null
     },
     {
-      "title": "Title Distribution Breakdown",
-      "description": "Job titles are split between Data Analyst (68.8%) and Senior Business Data Analyst (31.2%).",
+      "title": "Steady posting cadence",
+      "description": "Postings have been evenly distributed over the past two weeks (1\u20132 per day), suggesting a consistent hiring pipeline rather than a short\u2011term surge.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
       "postings_count": 16,
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "posting_trend daily counts ranging 1\u20132"
+      ],
       "caveat": null
     }
   ],
   "recommendations": {
     "suggested_job_title": "Data Analyst",
-    "salary_band": "INR 14.62L \u2013 INR 19.00L (Middle 50% Range)",
+    "salary_band": "INR 14.62\u202fL \u2013 INR 19.00\u202fL (middle 50% range)",
     "priority_skills": [
       "Python",
       "SQL",
@@ -307,16 +319,16 @@
       "GCP"
     ],
     "job_description_suggestions": [
-      "Explicitly list Python and SQL as mandatory core competencies in the requirements section.",
-      "Highlight preferred experience with modern data stack tools such as Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake.",
-      "Include the salary band (middle 50% range of INR 14.62L \u2013 INR 19.00L) to improve applicant conversion given the 68.8% market disclosure rate.",
-      "Clearly differentiate expectations between standard Data Analyst duties and Senior Business Data Analyst responsibilities."
+      "Highlight mandatory Python and SQL proficiency at the top of the requirements section.",
+      "Add preferred cloud and data\u2011pipeline skills (AWS, GCP, Airflow, dbt, Snowflake) to attract candidates with modern stack experience.",
+      "Include the salary range (INR 14.6L\u201319.0L) to improve transparency and candidate response rates.",
+      "Specify Bangalore as the exclusive location to align with the 100% location concentration."
     ],
     "hiring_strategy": [
-      "Target candidates with a strong background in e-commerce, fintech, and consumer tech sectors mirroring top employers like Flipkart, Swiggy, and Razorpay.",
-      "Source professionals possessing mandatory competencies in Python and SQL to match the 100% requirement rate.",
-      "Leverage secondary tools like Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake (each at 50% preference/requirement) to screen for senior or specialized profiles.",
-      "Emphasize competitive compensation in outreach, highlighting the median salary of INR 15.50L and middle 50% range of INR 14.62L \u2013 INR 19.00L."
+      "Target the 16 unique employers directly via LinkedIn and talent pools; prioritize outreach to the top\u2011listed firms (Flipkart, Swiggy, Razorpay, etc.) where competition may be higher.",
+      "Build sourcing pipelines around Python\u2011SQL expertise first, then layer cloud (AWS/GCP) and orchestration (Airflow, dbt, Snowflake) as differentiators.",
+      "Leverage the disclosed salary band (INR 14.6L\u201319.0L) in employer branding to attract candidates and set realistic expectations.",
+      "Monitor daily posting volume to time outreach when new roles appear, maintaining a proactive cadence."
     ]
   },
   "confidence": "HIGH",
@@ -355,7 +367,7 @@
         "attempt": 0,
         "queries": [
           "Data Analyst",
-          "Python SQL Analyst"
+          "SQL Data Analyst"
         ],
         "location": "Bangalore, India",
         "country": "in",

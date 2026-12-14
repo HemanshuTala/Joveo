@@ -311,3 +311,20 @@ def test_llm_malformed_output_retry_and_fallback(monkeypatch):
     parsed, err = invoke_structured_with_retry(IntakeExtraction, ["hello"], max_attempts=2)
     assert parsed is None
     assert err is not None and "attempt 2/2" in err
+
+
+def test_groq_provider_instantiation(monkeypatch):
+    from app.config import get_settings
+    from app.services.llm_service import get_chat_model
+
+    monkeypatch.setenv("LLM_PROVIDER", "groq")
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_test_dummy_key")
+    monkeypatch.setenv("GROQ_MODEL", "openai/gpt-oss-120b")
+    get_settings.cache_clear()
+    try:
+        model = get_chat_model()
+        assert model is not None
+        assert model.__class__.__name__ == "ChatGroq"
+        assert model.model_name == "openai/gpt-oss-120b"
+    finally:
+        get_settings.cache_clear()

@@ -25,11 +25,13 @@ def health_check(db: Session = Depends(get_db)) -> HealthResponse:
         db_ok = False
 
     cache = get_cache_service()
-    active_model = (
-        settings.openai_model
-        if settings.llm_provider.lower() == "openai"
-        else settings.llm_model
-    )
+    provider = settings.llm_provider.lower()
+    if provider == "groq":
+        active_model = settings.groq_model
+    elif provider == "openai":
+        active_model = settings.openai_model
+    else:
+        active_model = settings.llm_model
 
     return HealthResponse(
         status="ok" if db_ok else "degraded",

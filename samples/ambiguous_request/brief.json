@@ -6,8 +6,8 @@
   "experience_summary": "Senior (5-8 years) \u00b7 5-8 years",
   "work_mode": null,
   "data_source": "Adzuna Jobs API",
-  "generated_at": "2026-12-14T08:43:49.649343+00:00",
-  "summary": "The Austin, Texas market features a competitive hiring outlook for Senior Backend Software Engineers with 16 active postings from unique employers and a solid salary disclosure rate of 75.0%. Compensation spans a middle 50% range of USD 175,125 to USD 205,500, with AWS and Docker universal across all roles.",
+  "generated_at": "2026-12-14T08:52:30.297417+00:00",
+  "summary": "In Austin, Texas, there are 16 senior backend software engineer postings from 16 unique employers, reflecting a competitive hiring outlook. Median annual compensation is $185,250, with a middle\u201150% range of $175,125\u2013$205,500 (salary disclosed in 75% of the sample, n=12). The title split is even between \"Senior Backend Software Engineer\" and \"Staff Software Engineer (Platform)\" (each 50% of postings).",
   "hiring_outlook": "Competitive",
   "hiring_outlook_explanation": "16 distinct employers are competing across 16 active postings (6 posted in the last 7 days), making pay transparency and differentiated JD positioning critical.",
   "hiring_outlook_confidence": "MEDIUM",
@@ -307,36 +307,66 @@
   },
   "insights": [
     {
-      "title": "High Employer Diversity and Market Demand",
-      "description": "The market for Senior Backend Software Engineers in Austin, Texas shows active posting velocity with 16 total postings across 16 unique employers, including major tech firms like Oracle, Dell Technologies, IBM, and Stripe.",
+      "title": "High Concentration of Demand in Austin",
+      "description": "All 16 postings are located in Austin (100% share) and come from 16 distinct employers, indicating a geographically focused but diverse talent pool.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
       "postings_count": 16,
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "total_postings: 16",
+        "unique_employers_count: 16",
+        "location_distribution: Austin, Texas \u2013 100%"
+      ],
       "caveat": null
     },
     {
-      "title": "Transparent Compensation Framework",
-      "description": "The middle 50% salary range spans from USD 175,125 to USD 205,500, with a median salary of USD 185,250 and a strong salary disclosure percentage of 75.0% across 12 sampled postings.",
+      "title": "Competitive Compensation Landscape",
+      "description": "Median salary is $185,250; the 25th\u201375th percentile band is $175,125\u2013$205,500. Salary data is disclosed for 75% of the sample (12 observations), but confidence is medium.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Derived from 12 disclosed salaries (75.0% of postings).",
       "postings_count": 12,
-      "supporting_evidence": [],
-      "caveat": null
+      "supporting_evidence": [
+        "median_salary: 185250.0",
+        "middle_50_range: USD 175,125 \u2013 USD 205,500",
+        "salary_disclosure_percentage: 75.0",
+        "sample_size: 12"
+      ],
+      "caveat": "Salary confidence is MEDIUM; sample size is modest (12)."
     },
     {
-      "title": "Universal Technical Skill Requirements",
-      "description": "AWS and Docker appear across 100% of postings, indicating universal infrastructure expectations. Additionally, Java, Kubernetes, Microservices, PostgreSQL, Python, REST APIs, Spring Boot, and SQL are required in 50% of the roles.",
+      "title": "Core Technical Skill Set",
+      "description": "AWS is required in 100% of postings. Docker appears in all postings (50% required, 50% preferred). Required skills in 50% of postings include Java, Kubernetes, Microservices, PostgreSQL, Python, Spring Boot, REST APIs, and SQL. Preferred skills include Apache Kafka, CI/CD, Redis, and Terraform.",
       "confidence": "MEDIUM",
       "confidence_rationale": "Extracted from 16 postings with technical requirements.",
       "postings_count": 16,
-      "supporting_evidence": [],
+      "supporting_evidence": [
+        "AWS required_count: 16 (100%)",
+        "Docker required_count: 8, preferred_count: 8 (100% presence)",
+        "Java required_count: 8 (50%)",
+        "Kubernetes required_count: 8 (50%)",
+        "Microservices required_count: 8 (50%)",
+        "PostgreSQL required_count: 8 (50%)",
+        "Python required_count: 8 (50%)",
+        "Spring Boot required_count: 8 (50%)",
+        "REST APIs required_count: 8 (50%)"
+      ],
+      "caveat": null
+    },
+    {
+      "title": "Steady Posting Trend Over Two Weeks",
+      "description": "Daily posting counts have remained between 1 and 2 over the past 12 days, suggesting a stable but ongoing demand rather than a short\u2011term hiring surge.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 16 unique postings and 16 employers.",
+      "postings_count": 16,
+      "supporting_evidence": [
+        "posting_trend counts ranging 1\u20112 per day from 2026-12-01 to 2026-12-12"
+      ],
       "caveat": null
     }
   ],
   "recommendations": {
     "suggested_job_title": "Senior Backend Software Engineer",
-    "salary_band": "USD 175,125 \u2013 USD 205,500",
+    "salary_band": "USD 175,125 \u2013 USD 205,500 (25th\u201375th percentile)",
     "priority_skills": [
       "AWS",
       "Docker",
@@ -346,16 +376,16 @@
       "Kubernetes"
     ],
     "job_description_suggestions": [
-      "Explicitly mention mandatory AWS and Docker proficiencies as they appear in 100% of job postings.",
-      "Include the salary range (USD 175,125 to USD 205,500) to match market transparency expectations and capture top candidate interest.",
-      "Clearly delineate between required stack items (such as Java, Kubernetes, Microservices, PostgreSQL, Python) and preferred skills (such as Apache Kafka, CI/CD, Redis, Terraform).",
-      "Balance title requirements between 'Senior Backend Software Engineer' and 'Staff Software Engineer (Platform)', which split the current 16 total postings evenly."
+      "Explicitly list AWS as a required skill and Docker as required or preferred to match market expectations.",
+      "Include Java, Kubernetes, Microservices, PostgreSQL, Python, Spring Boot, and REST APIs as required competencies.",
+      "Add preferred skills such as Apache Kafka, CI/CD, Redis, and Terraform to attract broader candidate sets.",
+      "Provide a salary range reflecting the middle\u201150% band (USD 175,125 \u2013 USD 205,500) to improve transparency."
     ],
     "hiring_strategy": [
-      "Target active employers in Austin, Texas like Indeed, Oracle, Atlassian, Visa, CrowdStrike, Dell Technologies, IBM, Toast, Shopify, and Stripe for competitive sourcing.",
-      "Design compensation packages aligned with the observed middle 50% range of USD 175,125 to USD 205,500 to remain competitive.",
-      "Prioritize sourcing candidates with 100% required competencies in AWS and Docker, alongside Java, Kubernetes, and Microservices experience.",
-      "Leverage the 75.0% salary disclosure rate to attract top-tier engineering talent by transparently listing salary tiers in job postings."
+      "Prioritize candidates with AWS and Docker expertise, as they are universal requirements.",
+      "Target talent pools proficient in Java, Kubernetes, and microservices to meet the 50% required skill threshold.",
+      "Offer compensation at the upper quartile ($205k+) to stay competitive given the median $185k and 75% salary disclosure.",
+      "Leverage the 16 distinct employers as benchmark companies for talent mapping and passive outreach."
     ]
   },
   "confidence": "HIGH",

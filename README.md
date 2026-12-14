@@ -61,7 +61,7 @@ Defined in `backend/app/agents/state.py`:
 ## Technology Stack
 
 - **Backend**: Python, FastAPI, LangChain, LangGraph, Pydantic v2, SQLAlchemy 2.0, ReportLab
-- **AI**: Google Gemini (`langchain-google-genai`) or OpenAI (`langchain-openai`), structured output & tool binding
+- **AI**: Groq (`langchain-groq`), Google Gemini (`langchain-google-genai`), or OpenAI (`langchain-openai`), structured output & tool binding
 - **Job Data**: Adzuna Jobs API via replaceable `JobProvider` adapter
 - **Persistence & Caching**: SQLite (zero-config local) or PostgreSQL, LangGraph `MemorySaver` (or `PostgresSaver`), `InMemoryStore`, optional Redis cache
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Recharts, TanStack Query, React Router, Axios, Lucide Icons
@@ -74,7 +74,7 @@ Defined in `backend/app/agents/state.py`:
 - Python 3.11+ (tested on Python 3.13)
 - Node.js 20+ & npm
 - Free [Adzuna Developer API credentials](https://developer.adzuna.com/) (`ADZUNA_APP_ID`, `ADZUNA_APP_KEY`)
-- Gemini API key (`GEMINI_API_KEY`) or OpenAI API key (`OPENAI_API_KEY`)
+- Groq API key (`GROQ_API_KEY`), Gemini API key (`GEMINI_API_KEY`), or OpenAI API key (`OPENAI_API_KEY`)
 
 ### 2. Backend Setup
 
@@ -123,8 +123,10 @@ docker compose up --build
 | --- | --- | --- |
 | `DATABASE_URL` | SQLAlchemy DB URI (SQLite or PostgreSQL) | `sqlite:///./talent_scout.db` |
 | `CHECKPOINTER_TYPE` | `memory` or `postgres` | `memory` |
-| `LLM_PROVIDER` | `gemini` or `openai` | `gemini` |
-| `LLM_MODEL` | Gemini model ID | `gemini-3.5-flash-lite` |
+| `LLM_PROVIDER` | `groq`, `gemini`, or `openai` | `groq` |
+| `GROQ_API_KEY` | Groq API key (when `LLM_PROVIDER=groq`) | — |
+| `GROQ_MODEL` | Groq model ID | `openai/gpt-oss-120b` |
+| `LLM_MODEL` | Gemini model ID (when `LLM_PROVIDER=gemini`) | `gemini-3.5-flash-lite` |
 | `GEMINI_API_KEY` | Google Gemini API key | — |
 | `OPENAI_API_KEY` | OpenAI API key (if `LLM_PROVIDER=openai`) | — |
 | `ADZUNA_APP_ID` | Adzuna Jobs API App ID | — |

@@ -13,16 +13,20 @@ if str(BACKEND_ROOT) not in sys.path:
     sys.path.insert(0, str(BACKEND_ROOT))
 
 # Use isolated test SQLite DB and disable live external LLM calls during deterministic unit/graph tests
-os.environ.setdefault("DATABASE_URL", "sqlite:///./test_talent_scout.db")
+os.environ["DATABASE_URL"] = "sqlite:///./test_talent_scout.db"
+os.environ["LLM_PROVIDER"] = "gemini"
 os.environ["GEMINI_API_KEY"] = ""
 os.environ["GOOGLE_API_KEY"] = ""
+os.environ["GROQ_API_KEY"] = ""
 os.environ["OPENAI_API_KEY"] = ""
 
 
 @pytest.fixture(autouse=True)
 def clean_test_db():
+    from app.config import get_settings
     from app.database.session import Base, engine
 
+    get_settings.cache_clear()
     Base.metadata.drop_all(bind=engine)
     Base.metadata.create_all(bind=engine)
     yield

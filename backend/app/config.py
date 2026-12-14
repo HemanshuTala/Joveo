@@ -28,12 +28,14 @@ class Settings(BaseSettings):
     checkpointer_type: str = "memory"
     checkpointer_postgres_uri: Optional[str] = None
 
-    # LLM Provider
+    # LLM Provider ("gemini", "groq", or "openai")
     llm_provider: str = "gemini"
     llm_model: str = "gemini-3.5-flash-lite"
     llm_temperature: float = 0.1
     gemini_api_key: Optional[str] = Field(default=None, validation_alias="GEMINI_API_KEY")
     google_api_key: Optional[str] = Field(default=None, validation_alias="GOOGLE_API_KEY")
+    groq_api_key: Optional[str] = Field(default=None, validation_alias="GROQ_API_KEY")
+    groq_model: str = "openai/gpt-oss-120b"
     openai_api_key: Optional[str] = Field(default=None, validation_alias="OPENAI_API_KEY")
     openai_model: str = "gpt-4o-mini"
 
@@ -64,7 +66,10 @@ class Settings(BaseSettings):
 
     @property
     def has_llm_credentials(self) -> bool:
-        if self.llm_provider.lower() == "openai":
+        provider = self.llm_provider.lower()
+        if provider == "groq":
+            return bool(self.groq_api_key)
+        if provider == "openai":
             return bool(self.openai_api_key)
         return bool(self.effective_gemini_key)
 

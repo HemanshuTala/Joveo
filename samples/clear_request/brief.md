@@ -1,6 +1,6 @@
 # Talent Market Brief: Data Analyst — Bangalore, India
 
-- **Generated At:** 2026-12-14T08:43:45.646544+00:00
+- **Generated At:** 2026-12-14T08:52:24.168971+00:00
 - **Experience Scope:** 2-4 years
 - **Work Mode:** Hybrid
 - **Data Source:** Adzuna Jobs API
@@ -9,7 +9,7 @@
 
 ## Executive Summary
 
-The Bangalore market shows a favourable hiring outlook for Data Analysts with 16 total postings from 16 unique employers over the last 30 days. The role offers a median salary of INR 15.50L (based on a sample size of 11 with 68.8% disclosure), with Python and SQL required across 100% of postings.
+The Bangalore market shows a favourable outlook for Data Analyst roles, with 16 active postings from 16 distinct employers—all located in Bangalore. Compensation clusters in the middle 50% range of INR 14.62 L to INR 19.00 L (median INR 15.5 L), and 68.8% of postings disclose salary. Python and SQL are required in 100% of jobs, while cloud and orchestration skills (AWS, GCP, Airflow, dbt, Snowflake) appear in half of the listings.
 
 ## Hiring Outlook
 
@@ -70,35 +70,36 @@ Healthy market depth (16 openings across 16 employers) with clear compensation b
 
 ## Key Evidence-Backed Insights
 
-### High Employer Concentration and Recent Activity [MEDIUM]
-Demand is driven by 16 unique employers with 16 total postings in the last 30 days (including 6 in the last 7 days), featuring major companies such as Flipkart, Swiggy, Razorpay, Target India, Walmart Global Tech, PhonePe, CRED, Meesho, Myntra, and Zomato.
+### Robust, diversified demand [MEDIUM]
+All 16 postings are from unique employers, indicating a broad hiring base; top companies each hold a 6.2% share, showing no single dominant buyer.
 
-### Universal Technical Requirements [MEDIUM]
-Python and SQL are universally required across all 16 job postings (100% requirement rate).
+### Compensation transparency and range [MEDIUM]
+Salary is disclosed in 68.8% of postings (sample size 11), with a median of INR 15.5 L and a middle‑50% band of INR 14.62 L–19.00 L, providing a clear benchmark for offers.
+*Caveat:* Salary data derives from a modest sample (n=11) and carries MEDIUM confidence.
 
-### Market Compensation Structure [MEDIUM]
-Compensation data is based on a sample size of 11 postings with a 68.8% disclosure rate, showing a median salary of INR 15.50L and a middle 50% range between INR 14.62L and INR 19.00L.
+### Skill set focus [MEDIUM]
+Python and SQL are universally required (100%). Cloud platforms (AWS, GCP) and modern data‑pipeline tools (Airflow, dbt, Snowflake) are preferred in 50% of jobs, signalling a shift toward cloud‑native analytics.
 
-### Title Distribution Breakdown [MEDIUM]
-Job titles are split between Data Analyst (68.8%) and Senior Business Data Analyst (31.2%).
+### Steady posting cadence [MEDIUM]
+Postings have been evenly distributed over the past two weeks (1–2 per day), suggesting a consistent hiring pipeline rather than a short‑term surge.
 
 ## Recruiting Recommendations
 
 - **Suggested Job Title:** Data Analyst
-- **Suggested Salary Band:** INR 14.62L – INR 19.00L (Middle 50% Range)
+- **Suggested Salary Band:** INR 14.62 L – INR 19.00 L (middle 50% range)
 - **Priority Skills to Highlight:** Python, SQL, Airflow, AWS, dbt, GCP
 
 ### Job Description Improvements
-- Explicitly list Python and SQL as mandatory core competencies in the requirements section.
-- Highlight preferred experience with modern data stack tools such as Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake.
-- Include the salary band (middle 50% range of INR 14.62L – INR 19.00L) to improve applicant conversion given the 68.8% market disclosure rate.
-- Clearly differentiate expectations between standard Data Analyst duties and Senior Business Data Analyst responsibilities.
+- Highlight mandatory Python and SQL proficiency at the top of the requirements section.
+- Add preferred cloud and data‑pipeline skills (AWS, GCP, Airflow, dbt, Snowflake) to attract candidates with modern stack experience.
+- Include the salary range (INR 14.6L–19.0L) to improve transparency and candidate response rates.
+- Specify Bangalore as the exclusive location to align with the 100% location concentration.
 
 ### Hiring Strategy
-- Target candidates with a strong background in e-commerce, fintech, and consumer tech sectors mirroring top employers like Flipkart, Swiggy, and Razorpay.
-- Source professionals possessing mandatory competencies in Python and SQL to match the 100% requirement rate.
-- Leverage secondary tools like Airflow, AWS, dbt, GCP, PostgreSQL, and Snowflake (each at 50% preference/requirement) to screen for senior or specialized profiles.
-- Emphasize competitive compensation in outreach, highlighting the median salary of INR 15.50L and middle 50% range of INR 14.62L – INR 19.00L.
+- Target the 16 unique employers directly via LinkedIn and talent pools; prioritize outreach to the top‑listed firms (Flipkart, Swiggy, Razorpay, etc.) where competition may be higher.
+- Build sourcing pipelines around Python‑SQL expertise first, then layer cloud (AWS/GCP) and orchestration (Airflow, dbt, Snowflake) as differentiators.
+- Leverage the disclosed salary band (INR 14.6L–19.0L) in employer branding to attract candidates and set realistic expectations.
+- Monitor daily posting volume to time outreach when new roles appear, maintaining a proactive cadence.
 
 ## Methodology & Limitations
 
@@ -118,4 +119,4 @@ Job titles are split between Data Analyst (68.8%) and Senior Business Data Analy
 - **Irrelevant Filtered:** 0
 
 ### Search Attempts
-- Attempt 0: queries=['Data Analyst', 'Python SQL Analyst'], location='Bangalore, India', fetched=32, unique_after_dedup=16 (Initial targeted search based on user criteria)
+- Attempt 0: queries=['Data Analyst', 'SQL Data Analyst'], location='Bangalore, India', fetched=32, unique_after_dedup=16 (Initial targeted search based on user criteria)
