@@ -5,363 +5,163 @@
   "location": "Bangalore, India",
   "experience_summary": "2-4 years",
   "work_mode": "Hybrid",
-  "data_source": "Jooble (arandatech.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (careers-inc.nttdata.com), Jooble (ceipal.com), Jooble (dutechsystems.com), Jooble (myworkdayjobs.com), Jooble (paylocity.com)",
-  "generated_at": "2026-12-14T09:08:45.921724+00:00",
-  "summary": "The Bangalore market shows 20 Data Analyst postings from 14 distinct employers, with 16 posted in the last 30 days and a competitive hiring outlook. Compensation data is sparse\u2014only 5% of listings disclose salary, yielding a single observed median of INR\u202f155.08\u202fL (low confidence). Azure skills appear in 15% of postings, while AWS and Kubernetes are required or preferred in 5\u201110% of roles, indicating a cloud\u2011focused demand.",
-  "hiring_outlook": "Competitive",
-  "hiring_outlook_explanation": "Moderate market activity (20 unique postings across 14 employers) requires competitive compensation alignment and clear core skill requirements.",
-  "hiring_outlook_confidence": "HIGH",
+  "data_source": "Jooble (arandatech.com), Jooble (boards.greenhouse.io)",
+  "generated_at": "2026-12-14T09:15:21.265489+00:00",
+  "summary": "In Bangalore, India, only three Data Analyst\u2011related postings were identified, each from a distinct employer (33.3% share per company). The hiring outlook is flagged as hard to fill, and confidence in the data is low across demand, compensation, and skills dimensions.",
+  "hiring_outlook": "Hard to fill",
+  "hiring_outlook_explanation": "Only 3 relevant unique postings were found even after 2 broadening attempts; market supply/activity appears thin or niche, so targeted sourcing is advised.",
+  "hiring_outlook_confidence": "LOW",
   "demand": {
-    "total_postings": 20,
-    "recent_7d_count": 2,
-    "recent_30d_count": 16,
-    "dated_postings_count": 20,
-    "unique_employers_count": 14,
+    "total_postings": 3,
+    "recent_7d_count": 0,
+    "recent_30d_count": 3,
+    "dated_postings_count": 3,
+    "unique_employers_count": 3,
     "top_companies": [
-      {
-        "company": "Rocket Software Development India Pvt. Ltd.",
-        "count": 3,
-        "share_pct": 15.0
-      },
-      {
-        "company": "NTT DATA, Inc.",
-        "count": 2,
-        "share_pct": 10.0
-      },
-      {
-        "company": "Big Sky Global",
-        "count": 2,
-        "share_pct": 10.0
-      },
-      {
-        "company": "Netspend-Careers-Page",
-        "count": 2,
-        "share_pct": 10.0
-      },
       {
         "company": "Aranda Tech Solutions",
         "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       },
       {
         "company": "Modus Create",
         "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "company": "Entrupy",
-        "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       },
       {
         "company": "Inizio",
         "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "company": "Anthropic",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "company": "The Economist Group",
-        "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       }
     ],
     "title_distribution": [
       {
-        "title": "Business Intelligence Senior Specialist",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
         "title": "Business Analyst",
         "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       },
       {
         "title": "Data Engineer \u2014 Forward Deployed",
         "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "Senior ML Research Engineer, Computer Vision",
-        "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       },
       {
         "title": "Compensation Analyst, People Services",
         "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "Regional Research Economist, Economic Research",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "The Economist Talent Network",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "ERP Specialist Advisor",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "Project Manager - IT Infrastructure & Endpoint Programs",
-        "count": 1,
-        "share_pct": 5.0
-      },
-      {
-        "title": "Manager, AI Ops & Platform Engineering",
-        "count": 1,
-        "share_pct": 5.0
+        "share_pct": 33.3
       }
     ],
     "location_distribution": [
       {
         "location": "India",
-        "count": 20,
+        "count": 3,
         "share_pct": 100.0
       }
     ],
     "posting_trend": [
       {
-        "date": "2026-07-07",
-        "count": 1
-      },
-      {
-        "date": "2026-09-15",
-        "count": 1
-      },
-      {
-        "date": "2026-10-26",
-        "count": 1
-      },
-      {
-        "date": "2026-11-13",
-        "count": 1
-      },
-      {
         "date": "2026-11-16",
-        "count": 4
-      },
-      {
-        "date": "2026-11-18",
-        "count": 1
+        "count": 2
       },
       {
         "date": "2026-11-25",
-        "count": 2
-      },
-      {
-        "date": "2026-12-02",
-        "count": 1
-      },
-      {
-        "date": "2026-12-04",
-        "count": 1
-      },
-      {
-        "date": "2026-12-05",
-        "count": 2
-      },
-      {
-        "date": "2026-12-07",
-        "count": 3
-      },
-      {
-        "date": "2026-12-10",
-        "count": 1
-      },
-      {
-        "date": "2026-12-11",
         "count": 1
       }
     ],
-    "confidence": "HIGH"
+    "confidence": "LOW"
   },
   "compensation": {
     "currency": "INR",
     "period": "annual",
-    "minimum_salary": 15508474.58,
-    "percentile_25": 15508474.58,
-    "median_salary": 15508474.58,
-    "percentile_75": 15508474.58,
-    "maximum_salary": 15508474.58,
-    "middle_50_range": "INR 155.08L \u2013 INR 155.08L",
-    "salary_disclosure_percentage": 5.0,
-    "sample_size": 1,
+    "minimum_salary": null,
+    "percentile_25": null,
+    "median_salary": null,
+    "percentile_75": null,
+    "maximum_salary": null,
+    "middle_50_range": null,
+    "salary_disclosure_percentage": 0.0,
+    "sample_size": 0,
     "salary_distribution": [],
     "assumptions": [
-      "Converted USD to INR using static reference FX rates (1 USD = 84.75 INR)."
+      "No postings in this sample disclosed valid compensation data; salary benchmarks are omitted rather than fabricated."
     ],
     "confidence": "LOW"
   },
   "skills": {
-    "top_skills": [
-      {
-        "skill": "Azure",
-        "posting_count": 3,
-        "percentage": 15.0,
-        "classification": "General",
-        "required_count": 1,
-        "preferred_count": 1
-      },
-      {
-        "skill": "Java",
-        "posting_count": 2,
-        "percentage": 10.0,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Kubernetes",
-        "posting_count": 2,
-        "percentage": 10.0,
-        "classification": "Preferred",
-        "required_count": 0,
-        "preferred_count": 1
-      },
-      {
-        "skill": "LLMs",
-        "posting_count": 2,
-        "percentage": 10.0,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Microservices",
-        "posting_count": 2,
-        "percentage": 10.0,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Apache Kafka",
-        "posting_count": 1,
-        "percentage": 5.0,
-        "classification": "Preferred",
-        "required_count": 0,
-        "preferred_count": 1
-      },
-      {
-        "skill": "AWS",
-        "posting_count": 1,
-        "percentage": 5.0,
-        "classification": "Required",
-        "required_count": 1,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Linux",
-        "posting_count": 1,
-        "percentage": 5.0,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Python",
-        "posting_count": 1,
-        "percentage": 5.0,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      }
-    ],
-    "total_postings_with_skills": 8,
-    "unique_skills_detected": 9,
-    "confidence": "MEDIUM"
+    "top_skills": [],
+    "total_postings_with_skills": 0,
+    "unique_skills_detected": 0,
+    "confidence": "LOW"
   },
   "insights": [
     {
-      "title": "Steady demand across diverse employers",
-      "description": "20 total postings and 14 unique employers signal a healthy but not saturated market; 16 postings (80%) were added in the past month, with 2 new postings in the last week.",
-      "confidence": "HIGH",
-      "confidence_rationale": "Computed across 20 unique postings and 14 employers.",
-      "postings_count": 20,
-      "supporting_evidence": [
-        "total_postings: 20",
-        "unique_employers_count: 14",
-        "recent_30d_count: 16",
-        "recent_7d_count: 2"
-      ],
-      "caveat": null
-    },
-    {
-      "title": "Compensation data is limited and low confidence",
-      "description": "Only 5% of listings disclose salary, resulting in a single sample (median INR\u202f155.08\u202fL) and a LOW confidence rating, so salary benchmarks should be treated cautiously.",
+      "title": "Sparse market activity",
+      "description": "Only three total postings were recorded in the last 30 days, indicating limited demand for Data Analyst roles in this region.",
       "confidence": "LOW",
-      "confidence_rationale": "Derived from 1 disclosed salaries (5.0% of postings).",
-      "postings_count": 1,
+      "confidence_rationale": "Computed across 3 unique postings and 3 employers.",
+      "postings_count": 3,
       "supporting_evidence": [
-        "salary_disclosure_percentage: 5.0",
-        "sample_size: 1",
-        "median_salary: 15508474.58",
-        "confidence: LOW"
+        "total_postings: 3",
+        "recent_30d_count: 3"
       ],
-      "caveat": "Salary disclosure is 5% with sample size 1; platform confidence is LOW."
+      "caveat": "Low confidence due to small sample size."
     },
     {
-      "title": "Cloud and container skills drive interest",
-      "description": "Azure appears in 15% of postings, AWS is required in 5%, and Kubernetes is preferred in 10%, highlighting a strong preference for cloud\u2011native expertise.",
-      "confidence": "MEDIUM",
-      "confidence_rationale": "Extracted from 8 postings with technical requirements.",
-      "postings_count": 8,
+      "title": "Highly fragmented employer base",
+      "description": "Each posting originates from a different company (Aranda Tech Solutions, Modus Create, Inizio), each holding a 33.3% share of the market.",
+      "confidence": "LOW",
+      "confidence_rationale": "Computed across 3 unique postings and 3 employers.",
+      "postings_count": 3,
       "supporting_evidence": [
-        "Azure posting_count: 3, percentage: 15.0",
-        "AWS posting_count: 1, required_count: 1",
-        "Kubernetes posting_count: 2, classification: Preferred"
+        "unique_employers_count: 3",
+        "top_companies share_pct: 33.3%"
       ],
       "caveat": null
     },
     {
-      "title": "Posting activity is accelerating",
-      "description": "The recent spike\u20144 postings on 2026\u201111\u201116 and 3 on 2026\u201112\u201107\u2014suggests growing hiring momentum in the last two weeks.",
-      "confidence": "HIGH",
-      "confidence_rationale": "Computed across 20 unique postings and 14 employers.",
-      "postings_count": 20,
+      "title": "No salary transparency",
+      "description": "Zero percent of the sampled postings disclosed compensation, so reliable salary benchmarks cannot be provided.",
+      "confidence": "LOW",
+      "confidence_rationale": "Derived from 0 disclosed salaries (0.0% of postings).",
+      "postings_count": 0,
       "supporting_evidence": [
-        "posting_trend entries for 2026-11-16 (count 4) and 2026-12-07 (count 3)"
+        "salary_disclosure_percentage: 0.0",
+        "sample_size: 0"
       ],
-      "caveat": null
+      "caveat": "Salary disclosure percentage: 0.0%; sample_size: 0."
+    },
+    {
+      "title": "Undefined skill requirements",
+      "description": "The dataset contains no extracted skill information, limiting insight into the technical competencies employers seek.",
+      "confidence": "LOW",
+      "confidence_rationale": "Extracted from 0 postings with technical requirements.",
+      "postings_count": 0,
+      "supporting_evidence": [
+        "total_postings_with_skills: 0",
+        "unique_skills_detected: 0"
+      ],
+      "caveat": "total_postings_with_skills: 0; unique_skills_detected: 0."
     }
   ],
   "recommendations": {
     "suggested_job_title": "Data Analyst",
-    "salary_band": "Observed median INR\u202f155.08\u202fL (single disclosed figure); insufficient data for a reliable band \u2013 recommend using market\u2011adjusted range based on comparable roles.",
-    "priority_skills": [
-      "Azure",
-      "Java",
-      "Kubernetes",
-      "LLMs",
-      "Microservices",
-      "Apache Kafka"
-    ],
+    "salary_band": "Salary data undisclosed; cannot recommend a band without market benchmarks.",
+    "priority_skills": [],
     "job_description_suggestions": [
-      "Add explicit required/desired cloud skills: Azure (required), AWS (preferred), and Kubernetes (preferred).",
-      "Include language around modern data pipelines (e.g., microservices, Apache Kafka) to align with emerging skill demand.",
-      "Mention opportunities for working with LLMs and AI/ML projects, reflecting the 10% posting share for LLMs.",
-      "Provide a transparent salary range or a statement about competitive compensation, acknowledging limited market data."
+      "Add a clear, detailed compensation range to improve candidate response rates, especially given the current lack of market salary data.",
+      "Specify core analytical tools and programming languages (e.g., SQL, Python, Tableau) to attract candidates with the right technical fit.",
+      "Highlight growth opportunities or project types (e.g., business intelligence, data engineering) to differentiate the role in a fragmented employer landscape."
     ],
     "hiring_strategy": [
-      "Prioritize outreach to the top three employers (Rocket Software, NTT DATA, Big Sky Global) who together account for 35% of postings.",
-      "Emphasize cloud competency (Azure, AWS) and containerization (Kubernetes) in sourcing criteria to match the most frequent skill signals.",
-      "Leverage the recent posting surge by engaging passive candidates within 2\u20113 weeks of the observed trend to capture early interest.",
-      "Given the competitive outlook, offer flexible compensation packages and highlight non\u2011salary benefits, as salary benchmarks are uncertain."
+      "Broaden sourcing channels beyond traditional job boards (e.g., niche analytics communities, university alumni networks) to increase the limited candidate pool.",
+      "Engage with the three identified employers to understand their specific hiring challenges and potentially pool talent across them.",
+      "Consider offering sign\u2011on bonuses or flexible work arrangements to offset the hard\u2011to\u2011fill outlook."
     ]
   },
-  "confidence": "MEDIUM",
+  "confidence": "LOW",
   "confidence_breakdown": {
-    "overall": "MEDIUM",
-    "numeric_score": 6,
+    "overall": "LOW",
+    "numeric_score": 2,
     "max_score": 10,
     "thresholds": {
       "HIGH": "Score >= 7/10 and >= 15 unique postings",
@@ -369,16 +169,17 @@
       "LOW": "Score <= 3/10 or < 5 unique postings"
     },
     "factors": {
-      "sample_size_points": "2/3 (20 unique postings)",
-      "employer_diversity_points": "2/2 (14 unique employers)",
-      "salary_completeness_points": "0/2 (1 disclosed, 5.0%)",
-      "skill_coverage_points": "1/2 (40.0% postings)",
+      "sample_size_points": "0/3 (3 unique postings)",
+      "employer_diversity_points": "1/2 (3 unique employers)",
+      "salary_completeness_points": "0/2 (0 disclosed, 0.0%)",
+      "skill_coverage_points": "0/2 (0.0% postings)",
       "recency_metadata_points": "1/1 (100.0% dated)"
     },
-    "search_retries_used": 1
+    "search_retries_used": 2
   },
   "limitations": [
-    "Only 5.0% of postings disclosed salary figures (1/20).",
+    "Small sample size (3 unique postings); treat insights as directional.",
+    "Only 0.0% of postings disclosed salary figures (0/3).",
     "Job board postings reflect advertised openings rather than passive candidate supply."
   ],
   "methodology": {
@@ -400,76 +201,61 @@
         "country": "in",
         "reason": "Initial targeted search based on user criteria",
         "fetched_count": 12,
-        "unique_after_dedup": 8,
+        "unique_after_dedup": 3,
         "broadening_strategy": null
       },
       {
         "attempt": 1,
         "queries": [
           "Business Analyst",
-          "Data Engineer"
+          "Business Intelligence Analyst"
         ],
         "location": "Bangalore, India",
         "country": "in",
-        "reason": "Sample below target (8 < 15); broadening job titles and recency window.",
-        "fetched_count": 35,
-        "unique_after_dedup": 20,
+        "reason": "Sample below target (3 < 15); broadening job titles and recency window.",
+        "fetched_count": 15,
+        "unique_after_dedup": 3,
         "broadening_strategy": "Alternative titles & expanded 45-day posting window"
+      },
+      {
+        "attempt": 2,
+        "queries": [
+          "Data Analyst"
+        ],
+        "location": "Bangalore, India, Hyderabad, Pune",
+        "country": "in",
+        "reason": "Sample still below target (3 < 15); expanding to nearby hubs ['Hyderabad', 'Pune'].",
+        "fetched_count": 36,
+        "unique_after_dedup": 3,
+        "broadening_strategy": "Nearby hiring hubs & 60-day window"
       }
     ],
-    "total_fetched": 47,
-    "unique_postings": 20,
+    "total_fetched": 63,
+    "unique_postings": 3,
     "deduplication": {
-      "total_fetched": 47,
-      "unique_postings": 20,
-      "duplicates_removed": 8,
-      "irrelevant_filtered": 19,
+      "total_fetched": 63,
+      "unique_postings": 3,
+      "duplicates_removed": 13,
+      "irrelevant_filtered": 47,
       "duplicate_reasons": {
-        "external_id": 8,
+        "external_id": 13,
         "canonical_url": 0,
         "company_title_location": 0,
         "description_similarity": 0
       }
     },
     "assumptions": [
-      "Converted USD to INR using static reference FX rates (1 USD = 84.75 INR)."
+      "No postings in this sample disclosed valid compensation data; salary benchmarks are omitted rather than fabricated."
     ],
     "errors": [],
-    "warnings": [],
+    "warnings": [
+      "Limited sample size: only 3 relevant unique postings found after 2 broadening retries (target 15)."
+    ],
     "batch_processing_used": false,
     "batches_processed": 0
   },
-  "evidence_count": 20,
+  "evidence_count": 3,
   "evidence": [
-    {
-      "posting_id": "jooble--4018434577431163203",
-      "external_id": "jooble--4018434577431163203",
-      "title": "Business Intelligence Senior Specialist",
-      "normalized_title": "business intelligence senior specialist",
-      "company": "NTT DATA, Inc.",
-      "normalized_company": "ntt data",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...Req ID: 389196 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us. If you want to be part of an inclusive, adaptable, and forward-thinking organization, apply now. We are currently seeking a Business Intelligence...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-04T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-4018434577431163203",
-      "canonical_url": "https://jooble.org/jdp/-4018434577431163203",
-      "source": "Jooble (careers-inc.nttdata.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
     {
       "posting_id": "jooble--1130705704415311798",
       "external_id": "jooble--1130705704415311798",
@@ -529,35 +315,6 @@
       "relevance_score": 0.575
     },
     {
-      "posting_id": "jooble-6914715421968991203",
-      "external_id": "jooble-6914715421968991203",
-      "title": "Senior ML Research Engineer, Computer Vision",
-      "normalized_title": "senior machine learning research engineer computer vision",
-      "company": "Entrupy",
-      "normalized_company": "entrupy",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...documentation. Review and refine code, ensuring modularity, reliability, and adherence to industry standards. Analyse production data to identify opportunities for continuous improvement in algorithms and systems. Who you are: Education: Bachelor's or Master\u2019...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-16T05:14:30.1900000",
-      "url": "https://jooble.org/jdp/6914715421968991203",
-      "canonical_url": "https://jooble.org/jdp/6914715421968991203",
-      "source": "Jooble (boards.greenhouse.io)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
       "posting_id": "jooble--2381117813495634715",
       "external_id": "jooble--2381117813495634715",
       "title": "Compensation Analyst, People Services",
@@ -585,471 +342,6 @@
       "required_skills": [],
       "preferred_skills": [],
       "relevance_score": 0.9
-    },
-    {
-      "posting_id": "jooble--3951638493771997482",
-      "external_id": "jooble--3951638493771997482",
-      "title": "Regional Research Economist, Economic Research",
-      "normalized_title": "regional research economist economic research",
-      "company": "Anthropic",
-      "normalized_company": "anthropic",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...under varying AI-adoption scenarios Work cross-functionally with other technical teams to improve our measurement infrastructure and data collection Amplify external engagement through research publications, policy briefs, and presentations to diverse stakeholders...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-02T03:42:32.7470000",
-      "url": "https://jooble.org/jdp/-3951638493771997482",
-      "canonical_url": "https://jooble.org/jdp/-3951638493771997482",
-      "source": "Jooble (boards.greenhouse.io)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--8829729746541624734",
-      "external_id": "jooble--8829729746541624734",
-      "title": "The Economist Talent Network",
-      "normalized_title": "the economist talent network",
-      "company": "The Economist Group",
-      "normalized_company": "the economist group",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...Economist Group; including thought leadership, industry trends, and behind-the-scenes perspectives from our experts in journalism, data, business, and technology. Working Arrangements The majority of our roles operate on a hybrid working pattern, with 3+ days office...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-16T05:15:12.3200000",
-      "url": "https://jooble.org/jdp/-8829729746541624734",
-      "canonical_url": "https://jooble.org/jdp/-8829729746541624734",
-      "source": "Jooble (boards.greenhouse.io)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--3912766583499992467",
-      "external_id": "jooble--3912766583499992467",
-      "title": "ERP Specialist Advisor",
-      "normalized_title": "erp specialist advisor",
-      "company": "NTT DATA, Inc.",
-      "normalized_company": "ntt data",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...build, migrate, and support technical components required for the Fusion divestiture, including OTBI analyses, BI Publisher reports, data extracts, OIC integrations, APIs, automation scripts, conversion utilities, scheduling, monitoring, and cutover support. Key...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-05T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-3912766583499992467",
-      "canonical_url": "https://jooble.org/jdp/-3912766583499992467",
-      "source": "Jooble (careers-inc.nttdata.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--5393089780378002035",
-      "external_id": "jooble--5393089780378002035",
-      "title": "Project Manager - IT Infrastructure & Endpoint Programs",
-      "normalized_title": "project manager - it infrastructure endpoint programs",
-      "company": "Big Sky Global",
-      "normalized_company": "big sky global",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "100% Remote Pan India Position: Project Manager \u2013 IT Infrastructure & Endpoint Programs Role Overview: Looking for an experienced Project Manager \u2013 IT Infrastructure & Endpoint Programs to lead enterprise IT infrastructure, data centre migration, endpoint/UEM...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-05T06:27:08.1969538+00:00",
-      "url": "https://jooble.org/jdp/-5393089780378002035",
-      "canonical_url": "https://jooble.org/jdp/-5393089780378002035",
-      "source": "Jooble (arandatech.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--5636423362672855413",
-      "external_id": "jooble--5636423362672855413",
-      "title": "Manager, AI Ops & Platform Engineering",
-      "normalized_title": "manager artificial intelligence ops platform engineering",
-      "company": "Ensono",
-      "normalized_company": "ensono",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...Manager, AI Ops & Platform Engineering At Ensono, our Purpose is to be a relentless ally, disrupting the status quo and unleashing our... ...management experience. Experience supporting AIOps, AI/ML, or data- intensive platforms. Experience with Azure Kubernetes...",
-      "salary_min": 156000.0,
-      "salary_max": 210000.0,
-      "salary_currency": "USD",
-      "salary_period": "annual",
-      "normalized_salary_min": 13220338.98,
-      "normalized_salary_max": 17796610.17,
-      "normalized_salary_mid": 15508474.58,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-10T04:15:28.4530000",
-      "url": "https://jooble.org/jdp/-5636423362672855413",
-      "canonical_url": "https://jooble.org/jdp/-5636423362672855413",
-      "source": "Jooble (boards.greenhouse.io)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [
-        "Azure",
-        "Kubernetes"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--5226045949572952948",
-      "external_id": "jooble--5226045949572952948",
-      "title": "Agentic AI Engineer",
-      "normalized_title": "agentic artificial intelligence engineer",
-      "company": "Dutech Systems, inc",
-      "normalized_company": "dutech systems",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...GPTs, LLMs, RAG, Retrieval-Augmented Generation, Python, Prompt Engineering, AI Agents, Solution Design, Solution Architecture, API... ...business and customer requirements. Integrate AI models, APIs, data sources, and enterprise systems into production workflows. Evaluate...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-07T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-5226045949572952948",
-      "canonical_url": "https://jooble.org/jdp/-5226045949572952948",
-      "source": "Jooble (dutechsystems.com)",
-      "contract_type": "Temporary",
-      "category": null,
-      "extracted_skills": [
-        "LLMs",
-        "Python"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.475
-    },
-    {
-      "posting_id": "jooble--5516828758257247734",
-      "external_id": "jooble--5516828758257247734",
-      "title": "Lead Cloud Engineer (AWS/Azure)",
-      "normalized_title": "lead cloud engineer aws/azure",
-      "company": "Big Sky Global",
-      "normalized_company": "big sky global",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "100% Remote Pan India Position: Lead Cloud Engineer (AWS/Azure) Role Overview: We are looking for an experienced Senior Network Architect with strong expertise in Enterprise Networking, Data Centre Architecture, and Network Transformation. The candidate should...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-25T08:27:08.6730000",
-      "url": "https://jooble.org/jdp/-5516828758257247734",
-      "canonical_url": "https://jooble.org/jdp/-5516828758257247734",
-      "source": "Jooble (arandatech.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [
-        "AWS",
-        "Azure"
-      ],
-      "required_skills": [
-        "AWS",
-        "Azure"
-      ],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--8409770119242608387",
-      "external_id": "jooble--8409770119242608387",
-      "title": "MTP - Developer 1",
-      "normalized_title": "mtp - developer 1",
-      "company": "Acesoft Labs India Pvt",
-      "normalized_company": "acesoft labs india pvt",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...DockerPostgres Preferred Skills SonarQube Datadog Kafka Kubernetes Azure DevOps Additional Details ~ Planned Resource Unit : (55)IT_TRUCKS;(11)F/TC - Application Engineer - 3-6 Yrs;Full Stack Development;(Z2)3-6 Years...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-11T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-8409770119242608387",
-      "canonical_url": "https://jooble.org/jdp/-8409770119242608387",
-      "source": "Jooble (ceipal.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [
-        "Apache Kafka",
-        "Azure",
-        "Kubernetes"
-      ],
-      "required_skills": [],
-      "preferred_skills": [
-        "Apache Kafka",
-        "Azure",
-        "Kubernetes"
-      ],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--5091690900658179029",
-      "external_id": "jooble--5091690900658179029",
-      "title": "Sr. Software Engineer",
-      "normalized_title": "senior software engineer",
-      "company": "Netspend-Careers-Page",
-      "normalized_company": "netspend careers page",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...About the Role We are seeking a highly skilled Senior Software Engineer Java with a solid understanding of Core Java, microservices,... ...reliability and functionality of code. Work with databases and data structures to store, retrieve, and manipulate data. Implement...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-13T04:37:16.1530000",
-      "url": "https://jooble.org/jdp/-5091690900658179029",
-      "canonical_url": "https://jooble.org/jdp/-5091690900658179029",
-      "source": "Jooble (ashbyhq.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "Java",
-        "Microservices"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble-1687734673467603636",
-      "external_id": "jooble-1687734673467603636",
-      "title": "Software Engineer II",
-      "normalized_title": "software engineer ii",
-      "company": "Deep Sync",
-      "normalized_company": "deep sync",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...is the industry leader in deterministic identity and AI-powered data solutions. Leveraging our 35-year foundation of compiling direct... ...platforms and cloud providers. Position Overview: Software Engineer II joining our India engineering team to help design and build...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-10-26T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/1687734673467603636",
-      "canonical_url": "https://jooble.org/jdp/1687734673467603636",
-      "source": "Jooble (paylocity.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble-8096855624176711745",
-      "external_id": "jooble-8096855624176711745",
-      "title": "Principal Software Engineer - Vertica",
-      "normalized_title": "principal software engineer - vertica",
-      "company": "Rocket Software Development India Pvt. Ltd.",
-      "normalized_company": "rocket software development india",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...what they're doing! Job Description Summary: Principal Engineer / Architect, Cloud & AI Platforms A senior, hands-on technical... ...the go-to expert for cloud, microservices, web, networking, and data architecture. They write code, build proofs of concept quickly,...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-07T07:19:57.0400000",
-      "url": "https://jooble.org/jdp/8096855624176711745",
-      "canonical_url": "https://jooble.org/jdp/8096855624176711745",
-      "source": "Jooble (myworkdayjobs.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "Microservices"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--883721820641293106",
-      "external_id": "jooble--883721820641293106",
-      "title": "Software/Sr.Software Engineer - C++/Swift MacOS",
-      "normalized_title": "software/sr.software engineer - c++/swift macos",
-      "company": "Undisclosed Employer",
-      "normalized_company": "undisclosed employer",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...Digital Employee Experience, and Security & Compliance through common data, identity, administration, and automation services. Built on the... ...from you! The Opportunity As a Software/Sr. Software Engineer (macOS) on the DEEM at Omnissa : ~ Participate in design...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-07-07T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-883721820641293106",
-      "canonical_url": "https://jooble.org/jdp/-883721820641293106",
-      "source": "Jooble (myworkdayjobs.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--9177916706245956730",
-      "external_id": "jooble--9177916706245956730",
-      "title": "Senior Software Engineer (C++, Parser /Compiler Development)",
-      "normalized_title": "senior software engineer c++ parser /compiler development",
-      "company": "Rocket Software Development India Pvt. Ltd.",
-      "normalized_company": "rocket software development india",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...doing! Job Description Summary: Senior C/C++ Software Engineer (P4) with deep expertise in system\u2011level architecture, high\u2011performance... ...metadata extraction integrate with downstream systems (e.g., data lineage, analysis platforms, or databases) . Demonstrate...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-09-15T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-9177916706245956730",
-      "canonical_url": "https://jooble.org/jdp/-9177916706245956730",
-      "source": "Jooble (myworkdayjobs.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--1015055243993589172",
-      "external_id": "jooble--1015055243993589172",
-      "title": "Associate Lead Software Engineer",
-      "normalized_title": "associate lead software engineer",
-      "company": "Netspend-Careers-Page",
-      "normalized_company": "netspend careers page",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...development environment. Providing technical direction and engineering leadership for a team of engineers Recommends changes in development... .../fundamental & Advanced Java Concepts, JVM fundamentals, OOPs, Data Structure Concepts, Collections & Multithreading, Basic Unix...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-18T06:59:17.2870000",
-      "url": "https://jooble.org/jdp/-1015055243993589172",
-      "canonical_url": "https://jooble.org/jdp/-1015055243993589172",
-      "source": "Jooble (ashbyhq.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "Java",
-        "Linux"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble-8452452739188543151",
-      "external_id": "jooble-8452452739188543151",
-      "title": "Manager, Software Engineering - Vertica",
-      "normalized_title": "manager software engineering - vertica",
-      "company": "Rocket Software Development India Pvt. Ltd.",
-      "normalized_company": "rocket software development india",
-      "location": "India",
-      "normalized_location": "india",
-      "description": "...Generative AI: Hands-on exposure to applying AI/GenAI in products or engineering workflows, including awareness of governance, quality... ...columnar analytical databases, including performance, scalability and data- pipeline considerations. . Rocket Software Inc. is...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-07T07:19:57.0130000",
-      "url": "https://jooble.org/jdp/8452452739188543151",
-      "canonical_url": "https://jooble.org/jdp/8452452739188543151",
-      "source": "Jooble (myworkdayjobs.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "LLMs"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
     }
   ]
 }

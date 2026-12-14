@@ -5,134 +5,130 @@
   "location": "Austin, Texas",
   "experience_summary": "Senior (5-8 years) \u00b7 5-8 years",
   "work_mode": null,
-  "data_source": "Jooble (app.grapphen.com), Jooble (applicantpro.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (breezy.hr), Jooble (findrole.ai), Jooble (jobs.lever.co), Jooble (jobsbylevel.com), Jooble (myworkdayjobs.com), Jooble (neuralroles.com), Jooble (rippling.com), Jooble (snaprecruit.com)",
-  "generated_at": "2026-12-14T09:08:55.455542+00:00",
-  "summary": "Austin shows a strong demand for Senior Backend Software Engineers with 26 active postings from 24 unique employers, yielding a favourable hiring outlook and HIGH confidence. Compensation data (34.6% disclosure, n=9) indicates a middle\u201150% salary band of USD\u202f140,000\u202f\u2013\u202fUSD\u202f180,000, with a median of USD\u202f156,000. Java is the most frequently required skill (11.5% of postings), while Go, Python, React and emerging LLM expertise appear in 7.7% of roles.",
+  "data_source": "Jooble (applicantpro.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (breezy.hr), Jooble (findrole.ai), Jooble (jobs.lever.co), Jooble (jobsbylevel.com), Jooble (myworkdayjobs.com), Jooble (snaprecruit.com)",
+  "generated_at": "2026-12-14T09:15:36.502898+00:00",
+  "summary": "Austin shows a favourable hiring outlook for Senior Backend Software Engineers with 17 active postings (100% of listings) and a median salary of USD 140,960, though only 41.2% of roles disclosed compensation (sample size\u202f=\u202f7). The market is fragmented across 17 unique employers, and the most common title variant is \"Senior Backend Engineer\" (2 postings, 11.8%).",
   "hiring_outlook": "Favourable",
-  "hiring_outlook_explanation": "Healthy market depth (26 openings across 24 employers) with clear compensation benchmarks (34.6% disclosed) supports predictable recruiting.",
-  "hiring_outlook_confidence": "HIGH",
+  "hiring_outlook_explanation": "Healthy market depth (17 openings across 17 employers) with clear compensation benchmarks (41.2% disclosed) supports predictable recruiting.",
+  "hiring_outlook_confidence": "MEDIUM",
   "demand": {
-    "total_postings": 26,
-    "recent_7d_count": 7,
-    "recent_30d_count": 20,
-    "dated_postings_count": 26,
-    "unique_employers_count": 24,
+    "total_postings": 17,
+    "recent_7d_count": 4,
+    "recent_30d_count": 13,
+    "dated_postings_count": 17,
+    "unique_employers_count": 17,
     "top_companies": [
-      {
-        "company": "TeamViewer Germany GmbH",
-        "count": 2,
-        "share_pct": 7.7
-      },
-      {
-        "company": "Apple Inc",
-        "count": 2,
-        "share_pct": 7.7
-      },
       {
         "company": "qrypt",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "company": "Delan Associates, Inc",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "company": "Vay",
         "count": 1,
-        "share_pct": 3.8
-      },
-      {
-        "company": "hophr",
-        "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "company": "Virtasant",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "company": "hophr",
+        "count": 1,
+        "share_pct": 5.9
       },
       {
         "company": "Halcyon",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "company": "CrowdStrike, Inc.",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "company": "base-power",
+        "count": 1,
+        "share_pct": 5.9
       },
       {
         "company": "TekWissen LLC",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "company": "Procore",
+        "count": 1,
+        "share_pct": 5.9
       }
     ],
     "title_distribution": [
       {
         "title": "Senior Backend Engineer",
         "count": 2,
-        "share_pct": 7.7
-      },
-      {
-        "title": "Senior Full Stack Engineer",
-        "count": 2,
-        "share_pct": 7.7
+        "share_pct": 11.8
       },
       {
         "title": "Senior Backend Software Engineer (AI Native)",
         "count": 1,
-        "share_pct": 3.8
-      },
-      {
-        "title": "Senior Director, Physical Design & Backend Engineering (HPC)",
-        "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "title": "Senior Backend / Product Engineer - FinOps & AI Cost Intelligence Platform",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "title": "Senior Director, Physical Design & Backend Engineering (HPC)",
+        "count": 1,
+        "share_pct": 5.9
       },
       {
         "title": "Senior Backend Cloud Engineer",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "title": "Sr. Backend Engineer, AutoScaling & Balancing, NG-SIEM (Hybrid)",
         "count": 1,
-        "share_pct": 3.8
-      },
-      {
-        "title": "Senior Java Backend Developer",
-        "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
       },
       {
         "title": "Senior Software Engineer, Backend",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "title": "Senior Java Backend Developer",
+        "count": 1,
+        "share_pct": 5.9
       },
       {
         "title": "Senior Software Engineer, Backend (Golang)",
         "count": 1,
-        "share_pct": 3.8
+        "share_pct": 5.9
+      },
+      {
+        "title": "Labeling Backend Software Engineer",
+        "count": 1,
+        "share_pct": 5.9
       }
     ],
     "location_distribution": [
       {
         "location": "Austin, TX",
-        "count": 26,
+        "count": 17,
         "share_pct": 100.0
       }
     ],
     "posting_trend": [
-      {
-        "date": "2026-02-20",
-        "count": 1
-      },
       {
         "date": "2026-10-21",
         "count": 1
@@ -143,7 +139,7 @@
       },
       {
         "date": "2026-11-13",
-        "count": 3
+        "count": 2
       },
       {
         "date": "2026-11-19",
@@ -155,7 +151,7 @@
       },
       {
         "date": "2026-11-26",
-        "count": 3
+        "count": 1
       },
       {
         "date": "2026-11-30",
@@ -163,42 +159,34 @@
       },
       {
         "date": "2026-12-01",
-        "count": 5
+        "count": 4
       },
       {
         "date": "2026-12-03",
         "count": 1
       },
       {
-        "date": "2026-12-04",
-        "count": 1
-      },
-      {
         "date": "2026-12-09",
-        "count": 2
-      },
-      {
-        "date": "2026-12-10",
         "count": 1
       },
       {
         "date": "2026-12-12",
-        "count": 4
+        "count": 3
       }
     ],
-    "confidence": "HIGH"
+    "confidence": "MEDIUM"
   },
   "compensation": {
     "currency": "USD",
     "period": "annual",
     "minimum_salary": 20800.0,
-    "percentile_25": 140000.0,
-    "median_salary": 156000.0,
-    "percentile_75": 180000.0,
+    "percentile_25": 133138.4,
+    "median_salary": 140960.0,
+    "percentile_75": 175000.0,
     "maximum_salary": 237500.0,
-    "middle_50_range": "USD 140,000 \u2013 USD 180,000",
-    "salary_disclosure_percentage": 34.6,
-    "sample_size": 9,
+    "middle_50_range": "USD 133,138 \u2013 USD 175,000",
+    "salary_disclosure_percentage": 41.2,
+    "sample_size": 7,
     "salary_distribution": [
       {
         "range": "USD 20,800 - USD 64,140",
@@ -220,7 +208,7 @@
       },
       {
         "range": "USD 150,820 - USD 194,160",
-        "count": 4,
+        "count": 2,
         "low": 150820.0,
         "high": 194160.0
       },
@@ -239,81 +227,41 @@
   "skills": {
     "top_skills": [
       {
-        "skill": "Java",
-        "posting_count": 3,
-        "percentage": 11.5,
-        "classification": "Required",
-        "required_count": 3,
-        "preferred_count": 0
-      },
-      {
         "skill": "Go",
         "posting_count": 2,
-        "percentage": 7.7,
+        "percentage": 11.8,
         "classification": "Required",
         "required_count": 1,
         "preferred_count": 0
       },
       {
-        "skill": "LLMs",
-        "posting_count": 2,
-        "percentage": 7.7,
+        "skill": ".NET",
+        "posting_count": 1,
+        "percentage": 5.9,
+        "classification": "General",
+        "required_count": 0,
+        "preferred_count": 0
+      },
+      {
+        "skill": "Java",
+        "posting_count": 1,
+        "percentage": 5.9,
+        "classification": "Required",
+        "required_count": 1,
+        "preferred_count": 0
+      },
+      {
+        "skill": "PostgreSQL",
+        "posting_count": 1,
+        "percentage": 5.9,
         "classification": "General",
         "required_count": 0,
         "preferred_count": 0
       },
       {
         "skill": "Python",
-        "posting_count": 2,
-        "percentage": 7.7,
-        "classification": "Required",
-        "required_count": 1,
-        "preferred_count": 0
-      },
-      {
-        "skill": "React",
-        "posting_count": 2,
-        "percentage": 7.7,
-        "classification": "Required",
-        "required_count": 2,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Redux",
-        "posting_count": 2,
-        "percentage": 7.7,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": ".NET",
         "posting_count": 1,
-        "percentage": 3.8,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Machine Learning",
-        "posting_count": 1,
-        "percentage": 3.8,
-        "classification": "Required",
-        "required_count": 1,
-        "preferred_count": 0
-      },
-      {
-        "skill": "Microservices",
-        "posting_count": 1,
-        "percentage": 3.8,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "PostgreSQL",
-        "posting_count": 1,
-        "percentage": 3.8,
+        "percentage": 5.9,
         "classification": "General",
         "required_count": 0,
         "preferred_count": 0
@@ -321,105 +269,90 @@
       {
         "skill": "SQL",
         "posting_count": 1,
-        "percentage": 3.8,
-        "classification": "General",
-        "required_count": 0,
-        "preferred_count": 0
-      },
-      {
-        "skill": "TypeScript",
-        "posting_count": 1,
-        "percentage": 3.8,
+        "percentage": 5.9,
         "classification": "General",
         "required_count": 0,
         "preferred_count": 0
       }
     ],
-    "total_postings_with_skills": 9,
-    "unique_skills_detected": 12,
+    "total_postings_with_skills": 4,
+    "unique_skills_detected": 6,
     "confidence": "LOW"
   },
   "insights": [
     {
-      "title": "Robust Local Market",
-      "description": "All 26 postings are located in Austin, TX, representing 100% of the market share, and 24 distinct employers are hiring, suggesting a broad set of opportunities and low concentration risk.",
-      "confidence": "HIGH",
-      "confidence_rationale": "Computed across 26 unique postings and 24 employers.",
-      "postings_count": 26,
+      "title": "Demand Concentrated in Austin",
+      "description": "All 17 observed postings are located in Austin, TX, indicating a geographically concentrated talent pool and a 100% location share.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 17 unique postings and 17 employers.",
+      "postings_count": 17,
       "supporting_evidence": [
-        "location_distribution: Austin, TX 100%",
-        "unique_employers_count: 24"
+        "location_distribution count 17, share_pct 100.0"
+      ],
+      "caveat": null
+    },
+    {
+      "title": "Title Fragmentation",
+      "description": "Ten distinct title variants appear, with the leading title \"Senior Backend Engineer\" accounting for only 11.8% of postings, suggesting candidates may search under multiple titles.",
+      "confidence": "MEDIUM",
+      "confidence_rationale": "Computed across 17 unique postings and 17 employers.",
+      "postings_count": 17,
+      "supporting_evidence": [
+        "title_distribution shows 10 titles, top title count 2, share_pct 11.8"
       ],
       "caveat": null
     },
     {
       "title": "Compensation Landscape",
-      "description": "The observed salary range spans USD\u202f20,800\u202f\u2013\u202fUSD\u202f237,500, with the interquartile range (25th\u201175th percentile) at USD\u202f140k\u2011180k and a median of USD\u202f156k.",
+      "description": "The mid\u201150% salary band is USD\u202f133,138\u202f\u2013\u202fUSD\u202f175,000 (median USD\u202f140,960), but salary data comes from just 7 disclosed offers (41.2% disclosure), limiting precision.",
       "confidence": "MEDIUM",
-      "confidence_rationale": "Derived from 9 disclosed salaries (34.6% of postings).",
-      "postings_count": 9,
+      "confidence_rationale": "Derived from 7 disclosed salaries (41.2% of postings).",
+      "postings_count": 7,
       "supporting_evidence": [
-        "percentile_25: 140000.0",
-        "median_salary: 156000.0",
-        "percentile_75: 180000.0",
-        "minimum_salary: 20800.0",
-        "maximum_salary: 237500.0",
-        "sample_size: 9"
+        "percentile_25 133138.4, median 140960.0, percentile_75 175000.0, salary_disclosure_percentage 41.2, sample_size 7"
       ],
-      "caveat": "Salary data is based on a modest sample (9 salaries, 34.6% disclosure) and carries MEDIUM confidence."
+      "caveat": "Small sample size and <50% disclosure reduce confidence in exact pay expectations."
     },
     {
-      "title": "Skill Priorities & Emerging Trends",
-      "description": "Java is required in 3 postings (11.5%). Go, Python, and React each appear in 2 postings (7.7%). LLMs and Machine Learning are mentioned, indicating early adoption of AI\u2011native backend work.",
+      "title": "Skill Signals",
+      "description": "Go appears in 2 postings (11.8%) as a required skill, while Java, .NET, PostgreSQL, Python, and SQL each appear once, indicating a modest but diverse tech stack demand.",
       "confidence": "LOW",
-      "confidence_rationale": "Extracted from 9 postings with technical requirements.",
-      "postings_count": 9,
+      "confidence_rationale": "Extracted from 4 postings with technical requirements.",
+      "postings_count": 4,
       "supporting_evidence": [
-        "top_skills: Java 11.5%, Go 7.7%, Python 7.7%, React 7.7%",
-        "LLMs 7.7%, Machine Learning 3.8%"
+        "top_skills list with Go count 2, percentage 11.8"
       ],
-      "caveat": "Skill extraction confidence is LOW; counts reflect only the 9 postings with skill data."
-    },
-    {
-      "title": "Employer Concentration",
-      "description": "Apple Inc. and TeamViewer Germany GmbH each account for 7.7% of postings, making them key targets for talent pipelines.",
-      "confidence": "HIGH",
-      "confidence_rationale": "Computed across 26 unique postings and 24 employers.",
-      "postings_count": 26,
-      "supporting_evidence": [
-        "top_companies: Apple Inc 7.7%, TeamViewer Germany GmbH 7.7%"
-      ],
-      "caveat": null
+      "caveat": "Skill extraction confidence is low, so the signal may be incomplete."
     }
   ],
   "recommendations": {
-    "suggested_job_title": "Senior Backend Software Engineer",
-    "salary_band": "USD 140,000 \u2013 USD 180,000 (middle 50% range)",
+    "suggested_job_title": "Senior Backend Engineer",
+    "salary_band": "USD 133,138 \u2013 USD 175,000 (mid\u201150% range)",
     "priority_skills": [
-      "Java",
       "Go",
-      "LLMs",
+      ".NET",
+      "Java",
+      "PostgreSQL",
       "Python",
-      "React",
-      "Redux"
+      "SQL"
     ],
     "job_description_suggestions": [
-      "Highlight required expertise in Java and include Go, Python, and React as strong pluses.",
-      "Mention experience with microservices, PostgreSQL/SQL, and cloud\u2011native architectures.",
-      "Add AI/ML awareness (e.g., LLMs, Machine Learning) as a differentiator for forward\u2011looking teams.",
-      "Specify the competitive salary range USD\u202f140k\u202f\u2013\u202fUSD\u202f180k to attract candidates given market expectations."
+      "Add explicit Go proficiency requirements and highlight any other language stacks (Java, .NET, Python) to align with observed skill demand.",
+      "Standardize the job title to \"Senior Backend Engineer\" or include alternative titles in parentheses to improve discoverability.",
+      "Include a salary range reflecting the mid\u201150% band (USD\u202f133k\u2011175k) to increase candidate trust.",
+      "Mention Austin, TX as the primary location and any remote/hybrid flexibility to broaden appeal."
     ],
     "hiring_strategy": [
-      "Prioritize outreach to candidates currently at Apple, TeamViewer, and other top\u2011posting firms.",
-      "Leverage the broad employer base by casting a wide net across the 24 unique Austin employers.",
-      "Target Java\u2011centric talent while also sourcing for Go and Python developers to meet emerging skill demand.",
-      "Promote the AI\u2011native aspect (LLMs, ML) to capture candidates interested in cutting\u2011edge backend work."
+      "Broaden sourcing to include all title variants (e.g., Senior Backend Engineer, Senior Backend Cloud Engineer) to capture the fragmented market.",
+      "Prioritize candidates with Go experience, as it is the most frequently required skill.",
+      "Engage with the 17 unique employers directly (e.g., via talent pools or events) to tap into the localized talent pool.",
+      "Offer compensation packages within the USD\u202f133k\u2011175k range and be transparent about salary to attract candidates given the limited disclosure."
     ]
   },
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "confidence_breakdown": {
-    "overall": "HIGH",
-    "numeric_score": 8,
+    "overall": "MEDIUM",
+    "numeric_score": 6,
     "max_score": 10,
     "thresholds": {
       "HIGH": "Score >= 7/10 and >= 15 unique postings",
@@ -427,10 +360,10 @@
       "LOW": "Score <= 3/10 or < 5 unique postings"
     },
     "factors": {
-      "sample_size_points": "3/3 (26 unique postings)",
-      "employer_diversity_points": "2/2 (24 unique employers)",
-      "salary_completeness_points": "1/2 (9 disclosed, 34.6%)",
-      "skill_coverage_points": "1/2 (34.6% postings)",
+      "sample_size_points": "2/3 (17 unique postings)",
+      "employer_diversity_points": "2/2 (17 unique employers)",
+      "salary_completeness_points": "1/2 (7 disclosed, 41.2%)",
+      "skill_coverage_points": "0/2 (23.5% postings)",
       "recency_metadata_points": "1/1 (100.0% dated)"
     },
     "search_retries_used": 0
@@ -461,17 +394,17 @@
         "country": "us",
         "reason": "Initial targeted search based on user criteria",
         "fetched_count": 30,
-        "unique_after_dedup": 26,
+        "unique_after_dedup": 17,
         "broadening_strategy": null
       }
     ],
     "total_fetched": 30,
-    "unique_postings": 26,
+    "unique_postings": 17,
     "deduplication": {
       "total_fetched": 30,
-      "unique_postings": 26,
+      "unique_postings": 17,
       "duplicates_removed": 0,
-      "irrelevant_filtered": 4,
+      "irrelevant_filtered": 13,
       "duplicate_reasons": {
         "external_id": 0,
         "canonical_url": 0,
@@ -487,7 +420,7 @@
     "batch_processing_used": false,
     "batches_processed": 0
   },
-  "evidence_count": 26,
+  "evidence_count": 17,
   "evidence": [
     {
       "posting_id": "jooble-3004732144705079943",
@@ -577,35 +510,6 @@
       "relevance_score": 0.725
     },
     {
-      "posting_id": "jooble--8611666784339708509",
-      "external_id": "jooble--8611666784339708509",
-      "title": "Senior Director, Physical Design & Backend Engineering (HPC)",
-      "normalized_title": "senior director physical design backend engineering hpc",
-      "company": "hophr",
-      "normalized_company": "hophr",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...The Senior Director, Physical Design & Backend Engineering is accountable for end-to-end backend execution across HPC SoC and MCU programs, including implementation, signoff, and convergence from RTL to GDS. This role leads globally distributed engineering teams...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-19T10:03:21.8830000",
-      "url": "https://jooble.org/jdp/-8611666784339708509",
-      "canonical_url": "https://jooble.org/jdp/-8611666784339708509",
-      "source": "Jooble (jobs.lever.co)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.575
-    },
-    {
       "posting_id": "jooble--2003731594246486176",
       "external_id": "jooble--2003731594246486176",
       "title": "Senior Backend / Product Engineer - FinOps & AI Cost Intelligence Platform",
@@ -628,6 +532,35 @@
       "canonical_url": "https://jooble.org/jdp/-2003731594246486176",
       "source": "Jooble (jobsbylevel.com)",
       "contract_type": null,
+      "category": null,
+      "extracted_skills": [],
+      "required_skills": [],
+      "preferred_skills": [],
+      "relevance_score": 0.575
+    },
+    {
+      "posting_id": "jooble--8611666784339708509",
+      "external_id": "jooble--8611666784339708509",
+      "title": "Senior Director, Physical Design & Backend Engineering (HPC)",
+      "normalized_title": "senior director physical design backend engineering hpc",
+      "company": "hophr",
+      "normalized_company": "hophr",
+      "location": "Austin, TX",
+      "normalized_location": "austin tx",
+      "description": "...The Senior Director, Physical Design & Backend Engineering is accountable for end-to-end backend execution across HPC SoC and MCU programs, including implementation, signoff, and convergence from RTL to GDS. This role leads globally distributed engineering teams...",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-11-19T10:03:21.8830000",
+      "url": "https://jooble.org/jdp/-8611666784339708509",
+      "canonical_url": "https://jooble.org/jdp/-8611666784339708509",
+      "source": "Jooble (jobs.lever.co)",
+      "contract_type": "Full-time",
       "category": null,
       "extracted_skills": [],
       "required_skills": [],
@@ -693,6 +626,38 @@
       "relevance_score": 0.575
     },
     {
+      "posting_id": "jooble-7885787922278246852",
+      "external_id": "jooble-7885787922278246852",
+      "title": "Senior Software Engineer, Backend",
+      "normalized_title": "senior software engineer backend",
+      "company": "base-power",
+      "normalized_company": "base power",
+      "location": "Austin, TX",
+      "normalized_location": "austin tx",
+      "description": "...a resilient and abundant system. We are engineers, operators, and creatives solving some of... ...low-cost electricity at scale. As a senior, staff, or principal engineer on this team... ...: Work in Golang and Python across backend systems, APIs, and infrastructure, moving...",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "normalized_salary_min": null,
+      "normalized_salary_max": null,
+      "normalized_salary_mid": null,
+      "salary_is_predicted": false,
+      "created_at": "2026-12-09T04:58:41.5777366+00:00",
+      "url": "https://jooble.org/jdp/7885787922278246852",
+      "canonical_url": "https://jooble.org/jdp/7885787922278246852",
+      "source": "Jooble (ashbyhq.com)",
+      "contract_type": "Full-time",
+      "category": null,
+      "extracted_skills": [
+        "Go",
+        "Python"
+      ],
+      "required_skills": [],
+      "preferred_skills": [],
+      "relevance_score": 1.0
+    },
+    {
       "posting_id": "jooble--3732948634461462786",
       "external_id": "jooble--3732948634461462786",
       "title": "Senior Java Backend Developer",
@@ -724,38 +689,6 @@
       ],
       "preferred_skills": [],
       "relevance_score": 0.725
-    },
-    {
-      "posting_id": "jooble-7885787922278246852",
-      "external_id": "jooble-7885787922278246852",
-      "title": "Senior Software Engineer, Backend",
-      "normalized_title": "senior software engineer backend",
-      "company": "base-power",
-      "normalized_company": "base power",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...a resilient and abundant system. We are engineers, operators, and creatives solving some of... ...low-cost electricity at scale. As a senior, staff, or principal engineer on this team... ...: Work in Golang and Python across backend systems, APIs, and infrastructure, moving...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-09T04:58:41.5777366+00:00",
-      "url": "https://jooble.org/jdp/7885787922278246852",
-      "canonical_url": "https://jooble.org/jdp/7885787922278246852",
-      "source": "Jooble (ashbyhq.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "Go",
-        "Python"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 1.0
     },
     {
       "posting_id": "jooble--1941805197570659732",
@@ -908,196 +841,6 @@
       "relevance_score": 0.575
     },
     {
-      "posting_id": "jooble-1875409693104296953",
-      "external_id": "jooble-1875409693104296953",
-      "title": "Senior Fullstack AI Engineer (React, Java)",
-      "normalized_title": "senior full stack artificial intelligence engineer react java",
-      "company": "TeamViewer Germany GmbH",
-      "normalized_company": "teamviewer germany",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "You will build and maintain Java backend services and integrations for TeamViewer Tia, an AI assistant, and design scalable systems that... ...will also develop evaluation and testing frameworks and mentor engineers on AI-assisted development. Skills: Java, React, Redux,...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-26T07:19:06.7130000",
-      "url": "https://jooble.org/jdp/1875409693104296953",
-      "canonical_url": "https://jooble.org/jdp/1875409693104296953",
-      "source": "Jooble (neuralroles.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [
-        "Java",
-        "React",
-        "Redux"
-      ],
-      "required_skills": [
-        "Java",
-        "React"
-      ],
-      "preferred_skills": [],
-      "relevance_score": 0.475
-    },
-    {
-      "posting_id": "jooble--6097225211888897406",
-      "external_id": "jooble--6097225211888897406",
-      "title": "Senior Full Stack Engineer",
-      "normalized_title": "senior full stack engineer",
-      "company": "ShyftOff",
-      "normalized_company": "shyftoff",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...of our platform. To keep pace, we need a hands-on Full Stack Engineer who loves building scalable systems , shipping high-quality... ...customers. You'll work across the full stack \u2014 from architecting backend services to building intuitive front-end experiences \u2014 and...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-01T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/-6097225211888897406",
-      "canonical_url": "https://jooble.org/jdp/-6097225211888897406",
-      "source": "Jooble (breezy.hr)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble--5608925292250141392",
-      "external_id": "jooble--5608925292250141392",
-      "title": "Senior Fullstack AI Engineer (React, Python)",
-      "normalized_title": "senior full stack artificial intelligence engineer react python",
-      "company": "TeamViewer Germany GmbH",
-      "normalized_company": "teamviewer germany",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "You will build and maintain backend services, tool integrations, and APIs that enable AI agents across TeamViewer products, including evaluation frameworks and some frontend work. Skills: Python, TypeScript, React, Redux, AI agents, LLM tool integration, APIs, Cloud computing...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-26T07:19:06.7230000",
-      "url": "https://jooble.org/jdp/-5608925292250141392",
-      "canonical_url": "https://jooble.org/jdp/-5608925292250141392",
-      "source": "Jooble (neuralroles.com)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [
-        "LLMs",
-        "Python",
-        "React",
-        "Redux",
-        "TypeScript"
-      ],
-      "required_skills": [
-        "Python",
-        "React"
-      ],
-      "preferred_skills": [],
-      "relevance_score": 0.475
-    },
-    {
-      "posting_id": "jooble-4596448264734667071",
-      "external_id": "jooble-4596448264734667071",
-      "title": "Senior Full Stack Web Engineer, Retail & Marcom Engineering",
-      "normalized_title": "senior full stack web engineer retail marcom engineering",
-      "company": "Apple Inc",
-      "normalized_company": "apple",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...The Senior Full Stack Web Engineer, Retail & Marcom Engineering joins the Retail Engineering team to build systems connecting products with customers... ...high-performance, accessible web applications and the backend services that power them. Daily tasks include building...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-12T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/4596448264734667071",
-      "canonical_url": "https://jooble.org/jdp/4596448264734667071",
-      "source": "Jooble (findrole.ai)",
-      "contract_type": null,
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble-7920720756551797055",
-      "external_id": "jooble-7920720756551797055",
-      "title": "Senior Fullstack Engineer",
-      "normalized_title": "senior full stack engineer",
-      "company": "SpangleAI",
-      "normalized_company": "spangleai",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...The Role We are seeking exceptional Senior Fullstack Engineers with deep expertise in client-side development to build our next-generation... ...frontend systems. You will also contribute strategically to backend systems, including data modeling, infrastructure...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-02-20T00:00:00.0000000",
-      "url": "https://jooble.org/jdp/7920720756551797055",
-      "canonical_url": "https://jooble.org/jdp/7920720756551797055",
-      "source": "Jooble (rippling.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
-      "posting_id": "jooble-6948348071777195240",
-      "external_id": "jooble-6948348071777195240",
-      "title": "Senior Full Stack Engineer",
-      "normalized_title": "senior full stack engineer",
-      "company": "noda-ai",
-      "normalized_company": "noda ai",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "... Senior Full Stack Engineer \u2013 NODA AI Location: Austin, TX (Hybrid on-site, with up to 20% travel) Clearance Requirement: U.S. Citizen... ...commercial sectors. Our Full Stack Engineers build the backend services and operator interfaces that enable seamless mission...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-11-13T06:58:53.3200000",
-      "url": "https://jooble.org/jdp/6948348071777195240",
-      "canonical_url": "https://jooble.org/jdp/6948348071777195240",
-      "source": "Jooble (ashbyhq.com)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
       "posting_id": "jooble-750538654112381552",
       "external_id": "jooble-750538654112381552",
       "title": "Staff Backend Software Engineer, Platform Engineering",
@@ -1156,73 +899,6 @@
       "relevance_score": 0.575
     },
     {
-      "posting_id": "jooble--977187423839227042",
-      "external_id": "jooble--977187423839227042",
-      "title": "Senior Full Stack Java Engineer",
-      "normalized_title": "senior full stack java engineer",
-      "company": "Tektend LLC",
-      "normalized_company": "tektend",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "Tektend LLC is seeking a skilled and adaptable Senior Full Stack Java Engineer for a long-term hybrid contract role based in Austin, TX. In this position... ...applications, driving technical excellence across both backend microservices and modern frontend architectures.Key...",
-      "salary_min": 65.0,
-      "salary_max": 85.0,
-      "salary_currency": "USD",
-      "salary_period": "hourly",
-      "normalized_salary_min": 135200.0,
-      "normalized_salary_max": 176800.0,
-      "normalized_salary_mid": 156000.0,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-10T02:17:18.2013827+00:00",
-      "url": "https://jooble.org/jdp/-977187423839227042",
-      "canonical_url": "https://jooble.org/jdp/-977187423839227042",
-      "source": "Jooble (app.grapphen.com)",
-      "contract_type": "Temporary",
-      "category": null,
-      "extracted_skills": [
-        "Java",
-        "Microservices"
-      ],
-      "required_skills": [
-        "Java"
-      ],
-      "preferred_skills": [],
-      "relevance_score": 0.625
-    },
-    {
-      "posting_id": "jooble-3145267311921005716",
-      "external_id": "jooble-3145267311921005716",
-      "title": "Senior Machine Learning Engineer",
-      "normalized_title": "senior machine learning engineer",
-      "company": "CesiumAstro",
-      "normalized_company": "cesiumastro",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "...thinking individuals to join our team. We are looking for a Senior Machine Learning Engineer to contribute to the development and deployment of... ...is highly collaborative, working closely with product, backend, and systems engineering teams to design, integrate, and...",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "normalized_salary_min": null,
-      "normalized_salary_max": null,
-      "normalized_salary_mid": null,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-04T07:43:51.9615725+00:00",
-      "url": "https://jooble.org/jdp/3145267311921005716",
-      "canonical_url": "https://jooble.org/jdp/3145267311921005716",
-      "source": "Jooble (jobs.lever.co)",
-      "contract_type": "Full-time",
-      "category": null,
-      "extracted_skills": [
-        "Machine Learning"
-      ],
-      "required_skills": [
-        "Machine Learning"
-      ],
-      "preferred_skills": [],
-      "relevance_score": 0.325
-    },
-    {
       "posting_id": "jooble-578614047629865372",
       "external_id": "jooble-578614047629865372",
       "title": "Senior Full Stack Software Engineer",
@@ -1253,37 +929,6 @@
       "required_skills": [],
       "preferred_skills": [],
       "relevance_score": 1.0
-    },
-    {
-      "posting_id": "jooble--7734582481882339457",
-      "external_id": "jooble--7734582481882339457",
-      "title": "Senior Full-Stack AI Product Engineer",
-      "normalized_title": "senior full stack artificial intelligence product engineer",
-      "company": "Zipporin",
-      "normalized_company": "zipporin",
-      "location": "Austin, TX",
-      "normalized_location": "austin tx",
-      "description": "Zipporin is seeking an exceptional Senior Full-Stack AI Product Engineer based in Austin, TX to drive the design, development, and deployment of our next... ...leveraging modern web frameworks and robust backend services.Integrate state-of-the-art LLMs, agentic workflows...",
-      "salary_min": 79.0,
-      "salary_max": 106.0,
-      "salary_currency": "USD",
-      "salary_period": "hourly",
-      "normalized_salary_min": 164320.0,
-      "normalized_salary_max": 220480.0,
-      "normalized_salary_mid": 192400.0,
-      "salary_is_predicted": false,
-      "created_at": "2026-12-09T01:38:05.8525500+00:00",
-      "url": "https://jooble.org/jdp/-7734582481882339457",
-      "canonical_url": "https://jooble.org/jdp/-7734582481882339457",
-      "source": "Jooble (app.grapphen.com)",
-      "contract_type": "Temporary",
-      "category": null,
-      "extracted_skills": [
-        "LLMs"
-      ],
-      "required_skills": [],
-      "preferred_skills": [],
-      "relevance_score": 0.325
     }
   ]
 }

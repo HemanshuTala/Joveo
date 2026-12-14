@@ -51,6 +51,11 @@ def compute_relevance_score(
     title_bonus = 0.25 if title_hits > 0 else 0.0
     skill_bonus = min(0.35, 0.15 * skill_hits) if skill_tokens else 0.15
 
+    # Prevent completely unrelated titles (e.g. 'Manager, AI Ops' for 'Data Analyst')
+    # from passing solely because a generic word or skill appeared once in the description.
+    if role_tokens and title_hits == 0 and combined_hits < len(role_tokens):
+        return 0.15
+
     return round(min(1.0, (role_score * 0.65) + title_bonus + skill_bonus), 3)
 
 

@@ -1,110 +1,91 @@
 # Talent Market Brief: Data Analyst — Bangalore, India
 
-- **Generated At:** 2026-12-14T09:08:45.921724+00:00
+- **Generated At:** 2026-12-14T09:15:21.265489+00:00
 - **Experience Scope:** 2-4 years
 - **Work Mode:** Hybrid
-- **Data Source:** Jooble (arandatech.com), Jooble (ashbyhq.com), Jooble (boards.greenhouse.io), Jooble (careers-inc.nttdata.com), Jooble (ceipal.com), Jooble (dutechsystems.com), Jooble (myworkdayjobs.com), Jooble (paylocity.com)
-- **Postings Analysed:** 20 unique postings (47 fetched)
-- **Overall Confidence:** MEDIUM
+- **Data Source:** Jooble (arandatech.com), Jooble (boards.greenhouse.io)
+- **Postings Analysed:** 3 unique postings (63 fetched)
+- **Overall Confidence:** LOW
 
 ## Executive Summary
 
-The Bangalore market shows 20 Data Analyst postings from 14 distinct employers, with 16 posted in the last 30 days and a competitive hiring outlook. Compensation data is sparse—only 5% of listings disclose salary, yielding a single observed median of INR 155.08 L (low confidence). Azure skills appear in 15% of postings, while AWS and Kubernetes are required or preferred in 5‑10% of roles, indicating a cloud‑focused demand.
+In Bangalore, India, only three Data Analyst‑related postings were identified, each from a distinct employer (33.3% share per company). The hiring outlook is flagged as hard to fill, and confidence in the data is low across demand, compensation, and skills dimensions.
 
 ## Hiring Outlook
 
-**Competitive** (Confidence: HIGH)
+**Hard to fill** (Confidence: LOW)
 
-Moderate market activity (20 unique postings across 14 employers) requires competitive compensation alignment and clear core skill requirements.
+Only 3 relevant unique postings were found even after 2 broadening attempts; market supply/activity appears thin or niche, so targeted sourcing is advised.
 
 ## Hiring Demand & Volume
 
-- **Relevant Unique Postings:** 20
-- **Unique Hiring Employers:** 14
-- **Posted in Last 7 Days:** 2
-- **Posted in Last 30 Days:** 16
-- **Demand Confidence:** HIGH
+- **Relevant Unique Postings:** 3
+- **Unique Hiring Employers:** 3
+- **Posted in Last 7 Days:** 0
+- **Posted in Last 30 Days:** 3
+- **Demand Confidence:** LOW
 
 ### Top Hiring Companies
 
 | Company | Postings | Share |
 | --- | ---: | ---: |
-| Rocket Software Development India Pvt. Ltd. | 3 | 15.0% |
-| NTT DATA, Inc. | 2 | 10.0% |
-| Big Sky Global | 2 | 10.0% |
-| Netspend-Careers-Page | 2 | 10.0% |
-| Aranda Tech Solutions | 1 | 5.0% |
-| Modus Create | 1 | 5.0% |
-| Entrupy | 1 | 5.0% |
-| Inizio | 1 | 5.0% |
-| Anthropic | 1 | 5.0% |
-| The Economist Group | 1 | 5.0% |
+| Aranda Tech Solutions | 1 | 33.3% |
+| Modus Create | 1 | 33.3% |
+| Inizio | 1 | 33.3% |
 
 ## Compensation Benchmarks
 
 - **Currency / Period:** INR (annual)
-- **Salary Disclosure Rate:** 5.0% (1 of 20 postings)
-- **Minimum:** INR 155.08L (INR 15,508,475)
-- **25th Percentile:** INR 155.08L (INR 15,508,475)
-- **Median (50th):** INR 155.08L (INR 15,508,475)
-- **75th Percentile:** INR 155.08L (INR 15,508,475)
-- **Maximum:** INR 155.08L (INR 15,508,475)
-- **Middle 50% Range:** INR 155.08L – INR 155.08L
+- **Salary Disclosure Rate:** 0.0% (0 of 3 postings)
+- **Minimum:** Not disclosed
+- **25th Percentile:** Not disclosed
+- **Median (50th):** Not disclosed
+- **75th Percentile:** Not disclosed
+- **Maximum:** Not disclosed
+- **Middle 50% Range:** Insufficient data
 - **Compensation Confidence:** LOW
 
 ### Compensation Normalization Assumptions
 
-- Converted USD to INR using static reference FX rates (1 USD = 84.75 INR).
+- No postings in this sample disclosed valid compensation data; salary benchmarks are omitted rather than fabricated.
 
 ## Skills Intelligence
 
-- **Postings With Extracted Skills:** 8 / 20
-- **Skills Confidence:** MEDIUM
-
-| Skill | Postings | % of Postings | Classification |
-| --- | ---: | ---: | --- |
-| Azure | 3 | 15.0% | General |
-| Java | 2 | 10.0% | General |
-| Kubernetes | 2 | 10.0% | Preferred |
-| LLMs | 2 | 10.0% | General |
-| Microservices | 2 | 10.0% | General |
-| Apache Kafka | 1 | 5.0% | Preferred |
-| AWS | 1 | 5.0% | Required |
-| Linux | 1 | 5.0% | General |
-| Python | 1 | 5.0% | General |
+- **Postings With Extracted Skills:** 0 / 3
+- **Skills Confidence:** LOW
 
 ## Key Evidence-Backed Insights
 
-### Steady demand across diverse employers [HIGH]
-20 total postings and 14 unique employers signal a healthy but not saturated market; 16 postings (80%) were added in the past month, with 2 new postings in the last week.
+### Sparse market activity [LOW]
+Only three total postings were recorded in the last 30 days, indicating limited demand for Data Analyst roles in this region.
+*Caveat:* Low confidence due to small sample size.
 
-### Compensation data is limited and low confidence [LOW]
-Only 5% of listings disclose salary, resulting in a single sample (median INR 155.08 L) and a LOW confidence rating, so salary benchmarks should be treated cautiously.
-*Caveat:* Salary disclosure is 5% with sample size 1; platform confidence is LOW.
+### Highly fragmented employer base [LOW]
+Each posting originates from a different company (Aranda Tech Solutions, Modus Create, Inizio), each holding a 33.3% share of the market.
 
-### Cloud and container skills drive interest [MEDIUM]
-Azure appears in 15% of postings, AWS is required in 5%, and Kubernetes is preferred in 10%, highlighting a strong preference for cloud‑native expertise.
+### No salary transparency [LOW]
+Zero percent of the sampled postings disclosed compensation, so reliable salary benchmarks cannot be provided.
+*Caveat:* Salary disclosure percentage: 0.0%; sample_size: 0.
 
-### Posting activity is accelerating [HIGH]
-The recent spike—4 postings on 2026‑11‑16 and 3 on 2026‑12‑07—suggests growing hiring momentum in the last two weeks.
+### Undefined skill requirements [LOW]
+The dataset contains no extracted skill information, limiting insight into the technical competencies employers seek.
+*Caveat:* total_postings_with_skills: 0; unique_skills_detected: 0.
 
 ## Recruiting Recommendations
 
 - **Suggested Job Title:** Data Analyst
-- **Suggested Salary Band:** Observed median INR 155.08 L (single disclosed figure); insufficient data for a reliable band – recommend using market‑adjusted range based on comparable roles.
-- **Priority Skills to Highlight:** Azure, Java, Kubernetes, LLMs, Microservices, Apache Kafka
+- **Suggested Salary Band:** Salary data undisclosed; cannot recommend a band without market benchmarks.
+- **Priority Skills to Highlight:** N/A
 
 ### Job Description Improvements
-- Add explicit required/desired cloud skills: Azure (required), AWS (preferred), and Kubernetes (preferred).
-- Include language around modern data pipelines (e.g., microservices, Apache Kafka) to align with emerging skill demand.
-- Mention opportunities for working with LLMs and AI/ML projects, reflecting the 10% posting share for LLMs.
-- Provide a transparent salary range or a statement about competitive compensation, acknowledging limited market data.
+- Add a clear, detailed compensation range to improve candidate response rates, especially given the current lack of market salary data.
+- Specify core analytical tools and programming languages (e.g., SQL, Python, Tableau) to attract candidates with the right technical fit.
+- Highlight growth opportunities or project types (e.g., business intelligence, data engineering) to differentiate the role in a fragmented employer landscape.
 
 ### Hiring Strategy
-- Prioritize outreach to the top three employers (Rocket Software, NTT DATA, Big Sky Global) who together account for 35% of postings.
-- Emphasize cloud competency (Azure, AWS) and containerization (Kubernetes) in sourcing criteria to match the most frequent skill signals.
-- Leverage the recent posting surge by engaging passive candidates within 2‑3 weeks of the observed trend to capture early interest.
-- Given the competitive outlook, offer flexible compensation packages and highlight non‑salary benefits, as salary benchmarks are uncertain.
+- Broaden sourcing channels beyond traditional job boards (e.g., niche analytics communities, university alumni networks) to increase the limited candidate pool.
+- Engage with the three identified employers to understand their specific hiring challenges and potentially pool talent across them.
+- Consider offering sign‑on bonuses or flexible work arrangements to offset the hard‑to‑fill outlook.
 
 ## Methodology & Limitations
 
@@ -114,16 +95,18 @@ The recent spike—4 postings on 2026‑11‑16 and 3 on 2026‑12‑07—sugges
 - **Skills Extraction:** Canonical regex/synonym dictionary counting each skill at most once per unique posting and classifying Required vs Preferred via section cues.
 
 ### Limitations
-- Only 5.0% of postings disclosed salary figures (1/20).
+- Small sample size (3 unique postings); treat insights as directional.
+- Only 0.0% of postings disclosed salary figures (0/3).
 - Job board postings reflect advertised openings rather than passive candidate supply.
 
 ## Run Notes & Audit Trail
 
-- **Total Fetched:** 47
-- **Unique Relevant Postings:** 20
-- **Duplicates Removed:** 8
-- **Irrelevant Filtered:** 19
+- **Total Fetched:** 63
+- **Unique Relevant Postings:** 3
+- **Duplicates Removed:** 13
+- **Irrelevant Filtered:** 47
 
 ### Search Attempts
-- Attempt 0: queries=['Data Analyst'], location='Bangalore, India', fetched=12, unique_after_dedup=8 (Initial targeted search based on user criteria)
-- Attempt 1: queries=['Business Analyst', 'Data Engineer'], location='Bangalore, India', fetched=35, unique_after_dedup=20 (Sample below target (8 < 15); broadening job titles and recency window.)
+- Attempt 0: queries=['Data Analyst'], location='Bangalore, India', fetched=12, unique_after_dedup=3 (Initial targeted search based on user criteria)
+- Attempt 1: queries=['Business Analyst', 'Business Intelligence Analyst'], location='Bangalore, India', fetched=15, unique_after_dedup=3 (Sample below target (3 < 15); broadening job titles and recency window.)
+- Attempt 2: queries=['Data Analyst'], location='Bangalore, India, Hyderabad, Pune', fetched=36, unique_after_dedup=3 (Sample still below target (3 < 15); expanding to nearby hubs ['Hyderabad', 'Pune'].)
