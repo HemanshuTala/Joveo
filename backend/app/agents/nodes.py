@@ -1156,6 +1156,15 @@ def generate_market_brief(state: MarketScoutState) -> Dict[str, Any]:
         JobPostingNormalized(**p) for p in (state.get("deduplicated_postings") or [])
     ]
 
+    from app.services.adzuna_service import get_job_provider
+
+    active_source = get_job_provider().provider_name
+    evidence_sources = {
+        p.get("source") for p in (state.get("deduplicated_postings") or []) if p.get("source")
+    }
+    if evidence_sources:
+        active_source = ", ".join(sorted(evidence_sources))
+
     brief = MarketBrief(
         request_id=state.get("request_id") or "",
         thread_id=state.get("thread_id") or "",
@@ -1163,7 +1172,7 @@ def generate_market_brief(state: MarketScoutState) -> Dict[str, Any]:
         location=location,
         experience_summary=experience_summary,
         work_mode=state.get("work_mode"),
-        data_source="Adzuna Jobs API",
+        data_source=active_source,
         generated_at=datetime.now(timezone.utc).isoformat(),
         summary=narrative.summary,
         hiring_outlook=outlook,

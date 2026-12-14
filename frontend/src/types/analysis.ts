@@ -269,6 +269,8 @@ export interface HealthStatus {
   llm_provider: string;
   llm_model: string;
   adzuna_configured: boolean;
+  jobs_configured?: boolean;
+  jobs_provider?: string;
   cache_backend: string;
   checkpointer_backend: string;
 }

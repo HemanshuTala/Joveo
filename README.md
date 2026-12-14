@@ -10,7 +10,7 @@ Talent Market Scout helps recruiters, staffing agencies, and Customer Success Ma
 
 - **Explicit LangGraph `StateGraph` Workflow**: 15 clearly separated nodes with typed `MarketScoutState` and conditional routing (`route_after_clarity`, `route_after_plan`, `route_after_evaluation`).
 - **Human-in-the-Loop (`interrupt()` + `Command(resume=...)`)**: Automatically skips clarification for clear requests; pauses with 1–3 targeted questions when role or location is ambiguous, and resumes on the exact `thread_id`. Optional second pause lets users review and edit the search plan before fetching.
-- **Real Job Data via LangChain `@tool`**: Exposes `search_jobs` bound to the LLM via a replaceable `JobProvider` adapter interface (`AdzunaJobProvider`), supporting pagination, timeouts, rate limits (HTTP 429), auth error handling (HTTP 401/403), and Redis/in-memory caching.
+- **Real Job Data via LangChain `@tool`**: Exposes `search_jobs` bound to the LLM via a replaceable `JobProvider` adapter interface, supporting **zero-key free public APIs (`Jobicy + Remotive + Arbeitnow`)** out of the box and optional **Adzuna Jobs API**, with pagination, timeouts, rate limits (HTTP 429), and caching.
 - **4-Tier Deduplication & Relevance Filtering**: Deduplicates by external ID, canonicalized URL, normalized `(company, title, location)`, and description Jaccard similarity (`>= 0.80`) without collapsing genuinely different roles at the same employer.
 - **Intelligent Search Broadening (Max 2 Retries)**: Expands alternative job titles, date windows, and nearby tech hubs when unique postings fall below target, disclosing sample limitations honestly if results remain thin.
 - **Parallel Batch Analysis (`> 200` Postings)**: Uses LangGraph's `Send()` API to analyze 50-posting batches in parallel and merges results without double-counting any posting.
@@ -62,7 +62,7 @@ Defined in `backend/app/agents/state.py`:
 
 - **Backend**: Python, FastAPI, LangChain, LangGraph, Pydantic v2, SQLAlchemy 2.0, ReportLab
 - **AI**: Groq (`langchain-groq`), Google Gemini (`langchain-google-genai`), or OpenAI (`langchain-openai`), structured output & tool binding
-- **Job Data**: Adzuna Jobs API via replaceable `JobProvider` adapter
+- **Job Data**: Free public JSON APIs (`Jobicy + Remotive + Arbeitnow`, zero key required) by default, or Adzuna Jobs API via replaceable `JobProvider` adapter
 - **Persistence & Caching**: SQLite (zero-config local) or PostgreSQL, LangGraph `MemorySaver` (or `PostgresSaver`), `InMemoryStore`, optional Redis cache
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Recharts, TanStack Query, React Router, Axios, Lucide Icons
 
@@ -73,8 +73,8 @@ Defined in `backend/app/agents/state.py`:
 ### 1. Prerequisites
 - Python 3.11+ (tested on Python 3.13)
 - Node.js 20+ & npm
-- Free [Adzuna Developer API credentials](https://developer.adzuna.com/) (`ADZUNA_APP_ID`, `ADZUNA_APP_KEY`)
 - Groq API key (`GROQ_API_KEY`), Gemini API key (`GEMINI_API_KEY`), or OpenAI API key (`OPENAI_API_KEY`)
+- *(Optional)* [Adzuna Developer API credentials](https://developer.adzuna.com/) (`ADZUNA_APP_ID`, `ADZUNA_APP_KEY`) — not required; when unset, `JOB_PROVIDER=auto` uses free public APIs (`Jobicy + Remotive + Arbeitnow`) automatically.
 
 ### 2. Backend Setup
 
@@ -129,8 +129,9 @@ docker compose up --build
 | `LLM_MODEL` | Gemini model ID (when `LLM_PROVIDER=gemini`) | `gemini-3.5-flash-lite` |
 | `GEMINI_API_KEY` | Google Gemini API key | — |
 | `OPENAI_API_KEY` | OpenAI API key (if `LLM_PROVIDER=openai`) | — |
-| `ADZUNA_APP_ID` | Adzuna Jobs API App ID | — |
-| `ADZUNA_APP_KEY` | Adzuna Jobs API App Key | — |
+| `JOB_PROVIDER` | `auto`, `free`, or `adzuna` | `auto` |
+| `ADZUNA_APP_ID` | Optional Adzuna App ID | — |
+| `ADZUNA_APP_KEY` | Optional Adzuna App Key | — |
 | `ADZUNA_DEFAULT_COUNTRY` | Default 2-letter Adzuna country code | `in` |
 | `TARGET_MIN_POSTINGS` | Minimum unique postings before broadening | `15` |
 | `MAX_SEARCH_RETRIES` | Maximum broadening attempts | `2` |

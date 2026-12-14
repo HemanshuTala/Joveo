@@ -183,7 +183,9 @@ export function DashboardLayout({ children, currentTitle }: DashboardLayoutProps
                 {apiConnected
                   ? health?.adzuna_configured
                     ? "API & Adzuna Live"
-                    : "Backend Ready · Adzuna Key Needed"
+                    : health?.jobs_configured
+                      ? "API & Free Jobs Live"
+                      : "Backend Ready"
                   : "Backend Disconnected"}
               </Badge>
             </Link>

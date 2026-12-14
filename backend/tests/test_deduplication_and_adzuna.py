@@ -3,8 +3,9 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from app.services.adzuna_service import AdzunaJobProvider, normalize_adzuna_record
+from app.services.adzuna_service import AdzunaJobProvider, get_job_provider, normalize_adzuna_record
 from app.services.deduplication_service import deduplicate_and_filter_postings
+from app.services.free_jobs_service import FreePublicJobsProvider, parse_salary_string
 from app.services.job_provider import (
     JobProviderAuthError,
     JobProviderRateLimitError,
@@ -124,3 +125,90 @@ def test_deduplication_preserves_different_roles_at_same_company():
     assert stats["irrelevant_filtered"] == 1
     assert len(unique) == 2
     assert {u["posting_id"] for u in unique} == {"mock-1", "mock-4"}
+
+
+def test_free_public_jobs_provider_and_salary_parser(monkeypatch):
+    # Salary string parsing edge cases
+    assert parse_salary_string("$35,3k- $52k") == (35300.0, 52000.0, "USD", "annual")
+    assert parse_salary_string("€60k - €80k") == (60000.0, 80000.0, "EUR", "annual")
+    assert parse_salary_string("$50/hr") == (50.0, 50.0, "USD", "hourly")
+    assert parse_salary_string("") == (None, None, None, None)
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        url = str(request.url)
+        if "remotive.com" in url:
+            return httpx.Response(
+                200,
+                json={
+                    "jobs": [
+                        {
+                            "id": 10,
+                            "title": "Senior React Engineer",
+                            "company_name": "RemoteCo",
+                            "candidate_required_location": "Worldwide",
+                            "salary": "$120k - $150k",
+                            "tags": ["React", "TypeScript"],
+                            "publication_date": "2026-12-10T10:00:00",
+                            "url": "https://remotive.com/remote-jobs/10",
+                            "description": "<p>Build React apps</p>",
+                        }
+                    ]
+                },
+            )
+        if "jobicy.com" in url:
+            return httpx.Response(
+                200,
+                json={
+                    "jobs": [
+                        {
+                            "id": 20,
+                            "jobTitle": "Frontend React Developer",
+                            "companyName": "JobicyCo",
+                            "jobGeo": "Anywhere",
+                            "annualSalaryMin": 110000,
+                            "annualSalaryMax": 140000,
+                            "salaryCurrency": "USD",
+                            "pubDate": "2026-12-11T10:00:00+00:00",
+                            "url": "https://jobicy.com/jobs/20",
+                            "jobDescription": "<p>React and Next.js</p>",
+                        }
+                    ]
+                },
+            )
+        return httpx.Response(
+            200,
+            json={
+                "data": [
+                    {
+                        "slug": "react-dev-30",
+                        "title": "React Developer",
+                        "company_name": "ArbeitCo",
+                        "location": "Berlin",
+                        "remote": True,
+                        "tags": ["React", "Node.js"],
+                        "created_at": 1765400000,
+                        "url": "https://www.arbeitnow.com/jobs/30",
+                        "description": "<p>TypeScript and React</p>",
+                    }
+                ]
+            },
+        )
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    provider = FreePublicJobsProvider(http_client=client)
+    res = provider.search_jobs(query="React Developer", location="Remote")
+    assert len(res.postings) == 3
+    sources = {p["source"] for p in res.postings}
+    assert sources == {"Remotive", "Jobicy", "Arbeitnow"}
+
+    # Auto provider selects FreePublicJobsProvider when Adzuna keys are unset
+    from app.config import get_settings
+
+    monkeypatch.setenv("JOB_PROVIDER", "auto")
+    monkeypatch.setenv("ADZUNA_APP_ID", "")
+    monkeypatch.setenv("ADZUNA_APP_KEY", "")
+    get_settings.cache_clear()
+    try:
+        assert isinstance(get_job_provider(), FreePublicJobsProvider)
+    finally:
+        get_settings.cache_clear()

@@ -26,11 +26,11 @@ export function ApiStatusPage() {
           icon: Cpu,
         },
         {
-          name: "Adzuna Jobs API",
-          ok: data.adzuna_configured,
+          name: "Jobs Data Provider",
+          ok: Boolean(data.jobs_configured ?? data.adzuna_configured),
           detail: data.adzuna_configured
-            ? "Credentials configured in environment"
-            : "Missing ADZUNA_APP_ID / ADZUNA_APP_KEY in backend/.env",
+            ? "Adzuna Jobs API credentials configured"
+            : `Active: ${data.jobs_provider || "Free Public APIs (Jobicy + Remotive + Arbeitnow)"} — zero API key required`,
           icon: Globe,
         },
         {

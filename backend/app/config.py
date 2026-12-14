@@ -39,7 +39,11 @@ class Settings(BaseSettings):
     openai_api_key: Optional[str] = Field(default=None, validation_alias="OPENAI_API_KEY")
     openai_model: str = "gpt-4o-mini"
 
-    # Adzuna API
+    # Jobs API Provider ("auto", "free", or "adzuna")
+    # "auto" uses Adzuna if credentials are set, otherwise free public APIs (Jobicy + Remotive + Arbeitnow)
+    job_provider: str = "auto"
+
+    # Adzuna API (optional when using free public jobs APIs)
     adzuna_app_id: Optional[str] = Field(default=None, validation_alias="ADZUNA_APP_ID")
     adzuna_app_key: Optional[str] = Field(default=None, validation_alias="ADZUNA_APP_KEY")
     adzuna_default_country: str = "in"
@@ -76,6 +80,19 @@ class Settings(BaseSettings):
     @property
     def has_adzuna_credentials(self) -> bool:
         return bool(self.adzuna_app_id and self.adzuna_app_key)
+
+    @property
+    def active_jobs_provider_name(self) -> str:
+        mode = self.job_provider.lower()
+        if mode == "adzuna" or (mode == "auto" and self.has_adzuna_credentials):
+            return "Adzuna Jobs API"
+        return "Free Public APIs (Jobicy + Remotive + Arbeitnow)"
+
+    @property
+    def jobs_configured(self) -> bool:
+        if self.job_provider.lower() == "adzuna":
+            return self.has_adzuna_credentials
+        return True
 
 
 @lru_cache
