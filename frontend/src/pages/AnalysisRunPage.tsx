@@ -7,6 +7,7 @@ import {
   Bot,
   CheckCircle2,
   Clock,
+  GitBranch,
   HelpCircle,
   Loader2,
   Send,
@@ -501,6 +502,48 @@ export function AnalysisRunPage() {
                         </div>
                       );
                     })}
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardHeader className="flex items-center gap-2">
+                    <GitBranch className="h-4 w-4 text-indigo-600" />
+                    <h3 className="text-sm font-semibold text-slate-900">
+                      LangGraph Conditional Routing
+                    </h3>
+                  </CardHeader>
+                  <CardContent className="space-y-2 p-4 text-xs">
+                    {(() => {
+                      const notesText = statusData.progress_notes.join("\n").toLowerCase();
+                      const hitClarify =
+                        statusData.status === "waiting_for_clarification" ||
+                        notesText.includes("requires clarification") ||
+                        notesText.includes("clarification round");
+                      const hitBroaden = notesText.includes("broadening search");
+                      const hitBatch = notesText.includes("parallel analysis batches");
+                      return (
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between rounded-md bg-slate-50 px-2.5 py-1.5">
+                            <span className="text-slate-600">Clarity Decision</span>
+                            <Badge variant={hitClarify ? "amber" : "emerald"}>
+                              {hitClarify ? "interrupt() → clarify" : "Clear → plan_search"}
+                            </Badge>
+                          </div>
+                          <div className="flex items-center justify-between rounded-md bg-slate-50 px-2.5 py-1.5">
+                            <span className="text-slate-600">Broadening Loop</span>
+                            <Badge variant={hitBroaden ? "indigo" : "slate"}>
+                              {hitBroaden ? "broaden_search active" : "0 retries needed"}
+                            </Badge>
+                          </div>
+                          <div className="flex items-center justify-between rounded-md bg-slate-50 px-2.5 py-1.5">
+                            <span className="text-slate-600">Analysis Mode</span>
+                            <Badge variant={hitBatch ? "indigo" : "slate"}>
+                              {hitBatch ? "Send() Parallel Batches" : "Standard Single-Pass"}
+                            </Badge>
+                          </div>
+                        </div>
+                      );
+                    })()}
                   </CardContent>
                 </Card>
 

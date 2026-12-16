@@ -63,7 +63,7 @@ Defined in `backend/app/agents/state.py`:
 - **Backend**: Python, FastAPI, LangChain, LangGraph, Pydantic v2, SQLAlchemy 2.0, ReportLab
 - **AI**: Groq (`langchain-groq`), Google Gemini (`langchain-google-genai`), or OpenAI (`langchain-openai`), structured output & tool binding
 - **Job Data**: Jooble REST API (`JOOBLE_API_KEY`), zero-key free public JSON APIs (`Jobicy + Remotive + Arbeitnow`), or Adzuna Jobs API via replaceable `JobProvider` adapter
-- **Persistence & Caching**: SQLite (zero-config local) or PostgreSQL, LangGraph `MemorySaver` (or `PostgresSaver`), `InMemoryStore`, optional Redis cache
+- **Persistence & Caching**: SQLite (zero-config local) or PostgreSQL, durable LangGraph `SqliteSaver` default (`MemorySaver` / `PostgresSaver` configurable), `InMemoryStore`, optional Redis cache
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Recharts, TanStack Query, React Router, Axios, Lucide Icons
 
 ---
@@ -122,7 +122,7 @@ docker compose up --build
 | Variable | Description | Default |
 | --- | --- | --- |
 | `DATABASE_URL` | SQLAlchemy DB URI (SQLite or PostgreSQL) | `sqlite:///./talent_scout.db` |
-| `CHECKPOINTER_TYPE` | `memory` or `postgres` | `memory` |
+| `CHECKPOINTER_TYPE` | `sqlite` (durable local), `memory`, or `postgres` | `sqlite` |
 | `LLM_PROVIDER` | `groq`, `gemini`, or `openai` | `groq` |
 | `GROQ_API_KEY` | Groq API key (when `LLM_PROVIDER=groq`) | — |
 | `GROQ_MODEL` | Groq model ID | `openai/gpt-oss-120b` |
@@ -192,4 +192,4 @@ Two complete sample runs are included under `samples/`:
 
 - Live job posting retrieval requires valid `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` environment variables.
 - Cross-currency conversions use static reference FX rates (`backend/app/utils/salary.py`).
-- Default `MemorySaver` checkpointer does not survive process restarts for in-flight paused threads (configure `CHECKPOINTER_TYPE=postgres` for durable checkpointing).
+- Durable checkpointing defaults to `SqliteSaver` (`./talent_scout_checkpoints.db`) so paused HITL threads survive local restarts; configure `CHECKPOINTER_TYPE=postgres` for multi-instance production deployments.

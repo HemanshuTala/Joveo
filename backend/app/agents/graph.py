@@ -41,13 +41,15 @@ _compiled_graph: Optional[Any] = None
 
 
 def build_checkpointer() -> Any:
-    """Create the configured LangGraph checkpointer (MemorySaver default, optional Postgres)."""
+    """Create the configured LangGraph checkpointer (SqliteSaver durable default, MemorySaver, or Postgres)."""
     global _checkpointer_instance, _checkpointer_backend_name
     if _checkpointer_instance is not None:
         return _checkpointer_instance
 
     settings = get_settings()
-    if settings.checkpointer_type.lower() == "postgres" and settings.checkpointer_postgres_uri:
+    ctype = settings.checkpointer_type.lower()
+
+    if ctype == "postgres" and settings.checkpointer_postgres_uri:
         try:
             from langgraph.checkpoint.postgres import PostgresSaver  # type: ignore
 
@@ -58,7 +60,21 @@ def build_checkpointer() -> Any:
             _checkpointer_backend_name = "postgres"
             return _checkpointer_instance
         except Exception as exc:
-            logger.warning("PostgresSaver unavailable (%s); falling back to MemorySaver.", exc)
+            logger.warning("PostgresSaver unavailable (%s); falling back.", exc)
+
+    if ctype in {"sqlite", "postgres"}:
+        try:
+            import sqlite3
+            from langgraph.checkpoint.sqlite import SqliteSaver
+
+            conn = sqlite3.connect(settings.checkpointer_sqlite_path, check_same_thread=False)
+            saver = SqliteSaver(conn)
+            saver.setup()
+            _checkpointer_instance = saver
+            _checkpointer_backend_name = "sqlite"
+            return _checkpointer_instance
+        except Exception as exc:
+            logger.warning("SqliteSaver unavailable (%s); falling back to MemorySaver.", exc)
 
     _checkpointer_instance = MemorySaver()
     _checkpointer_backend_name = "memory"

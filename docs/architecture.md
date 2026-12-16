@@ -11,7 +11,7 @@ Talent Market Scout is orchestrated as an explicit **LangGraph `StateGraph`** (`
 
 ## 2. Human-in-the-Loop (HITL)
 
-Human-in-the-loop pauses are implemented natively with LangGraph's `interrupt()` and `Command(resume=...)` over a persistent checkpointer (`MemorySaver` for local development, `PostgresSaver` configurable for production):
+Human-in-the-loop pauses are implemented natively with LangGraph's `interrupt()` and `Command(resume=...)` over a durable checkpointer (`SqliteSaver` for local persistence across restarts, `MemorySaver` for in-memory tests, or `PostgresSaver` for multi-instance production):
 
 - **Where it pauses**: `clarify_request` calls `interrupt({"type": "clarification", "questions": ...})` with 1–3 targeted questions (role specialization, city vs. state/country scope, or seniority). An optional second pause exists at `approve_search_plan` when plan review is toggled on.
 - **How resuming works**: FastAPI persists each run under its `thread_id`. When `POST /api/analysis/{thread_id}/resume` receives the user's answers, `execution_service.py` verifies the checkpoint exists for that `thread_id` and invokes `graph.stream(Command(resume=...), config={"configurable": {"thread_id": thread_id}})`. Control returns into `clarify_request`, merges answers into state, and loops back to `check_request_clarity`—allowing graceful re-prompting if a user submits empty or vague answers like `"idk"` (capped at 2 clarification rounds).
@@ -21,7 +21,7 @@ Human-in-the-loop pauses are implemented natively with LangGraph's `interrupt()`
 - **Adzuna salary sparsity & predicted flags**: In many regions (especially India and US postings), fewer than 40% of job ads disclose pay, and some Adzuna records carry `salary_is_predicted="1"`. When disclosure is 0%, the brief leaves compensation fields `null` rather than guessing; when predicted figures exist, they are flagged in `assumptions`.
 - **Static FX & work-year assumptions**: Cross-currency normalization relies on static reference rates (`FX_TO_USD`) and standard multipliers (`2,080` hrs/yr, `260` days/yr, `12` mos/yr). Live FX volatility or country-specific bonus structures are not modeled.
 - **Regex/dictionary skill extraction**: Counting canonical skill patterns once per posting avoids double-counting and merges variants (`Postgres` + `PostgreSQL`), and section cues separate Required vs. Preferred skills. However, niche domain skills outside `SKILL_CANONICAL_PATTERNS` or subtle negations ("no Python required") can be missed or misclassified.
-- **In-memory checkpointer volatility**: With default `MemorySaver`, a server restart clears active in-flight pause checkpoints for uncompleted threads (completed reports remain in SQLAlchemy). Production deployments should enable `CHECKPOINTER_TYPE=postgres`.
+- **Checkpointer persistence across nodes**: Local single-node deployments default to `SqliteSaver` (`talent_scout_checkpoints.db`) so paused HITL threads survive server restarts; horizontal multi-replica deployments should configure `CHECKPOINTER_TYPE=postgres`.
 - **Active vs. passive market bias**: Job board postings measure *advertised hiring demand*, not total passive candidate supply.
 
 ## 4. What's Next (With More Time)

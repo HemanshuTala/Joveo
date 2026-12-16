@@ -18,8 +18,10 @@ import {
   Briefcase,
   Building2,
   Calendar,
+  Check,
   CheckCircle2,
   Coins,
+  Copy,
   Database,
   Download,
   ExternalLink,
@@ -55,7 +57,8 @@ export function AnalysisResultPage() {
   const { threadId = "" } = useParams<{ threadId: string }>();
   const queryClient = useQueryClient();
   const [evidenceFilter, setEvidenceFilter] = useState("");
-  const [activeTab, setActiveTab] = useState<"overview" | "evidence" | "run_notes">("overview");
+  const [copiedMd, setCopiedMd] = useState(false);
+  const [activeTab, setActiveTab] = useState<"overview" | "evidence" | "run_notes" | "markdown">("overview");
 
   const { data, isLoading, isError } = useQuery({
     queryKey: ["analysis-result", threadId],
@@ -210,6 +213,7 @@ export function AnalysisResultPage() {
             { id: "overview", label: "Market Brief & Analytics" },
             { id: "evidence", label: `Evidence Postings (${brief.evidence_count})` },
             { id: "run_notes", label: "Methodology & Run Notes" },
+            { id: "markdown", label: "Markdown Brief" },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -978,6 +982,38 @@ export function AnalysisResultPage() {
               </CardContent>
             </Card>
           </div>
+        )}
+
+        {activeTab === "markdown" && (
+          <Card>
+            <CardHeader className="flex items-center justify-between">
+              <div>
+                <h2 className="text-base font-semibold text-slate-900">
+                  Markdown Market Brief
+                </h2>
+                <p className="text-xs text-slate-500">
+                  Generated directly from the validated Pydantic MarketBrief schema (1:1 consistent with JSON)
+                </p>
+              </div>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => {
+                  navigator.clipboard.writeText(data?.markdown_report || "");
+                  setCopiedMd(true);
+                  setTimeout(() => setCopiedMd(false), 2000);
+                }}
+              >
+                {copiedMd ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
+                {copiedMd ? "Copied" : "Copy Markdown"}
+              </Button>
+            </CardHeader>
+            <CardContent>
+              <pre className="max-h-[640px] overflow-auto rounded-lg border border-slate-200 bg-slate-50 p-4 font-mono text-xs leading-relaxed text-slate-800 whitespace-pre-wrap">
+                {data?.markdown_report}
+              </pre>
+            </CardContent>
+          </Card>
         )}
       </div>
     </DashboardLayout>

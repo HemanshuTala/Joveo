@@ -67,6 +67,8 @@ def parse_salary_string(raw: Optional[str]) -> Tuple[Optional[float], Optional[f
         if re.search(rf"\b{code}\b", text, re.IGNORECASE):
             currency = code
             break
+    if re.search(r"\bLPA\b|\blakhs?\b|\blacs?\b", text, re.IGNORECASE):
+        currency = "INR"
 
     period = "annual"
     lowered = text.lower()
@@ -77,9 +79,10 @@ def parse_salary_string(raw: Optional[str]) -> Tuple[Optional[float], Optional[f
     elif any(tok in lowered for tok in ("/mo", "per month", "monthly")):
         period = "monthly"
 
-    # Extract numeric tokens with optional k / l suffix
-    matches = re.findall(r"(\d+(?:[.,]\d+)?)\s*([kKlL])?", text)
+    # Extract numeric tokens with optional k / l / lpa suffix
+    matches = re.findall(r"(\d+(?:[.,]\d+)?)\s*(lpa|lakhs?|lacs?|[kKlL])?", text, re.IGNORECASE)
     values: List[float] = []
+    has_global_lpa = bool(re.search(r"\b(lpa|lakhs?|lacs?)\b", text, re.IGNORECASE))
     for num_str, suffix in matches:
         # Handle European/Remotive comma decimals like "35,3k" -> 35.3k when followed by k and 1-2 digits after comma
         cleaned_num = num_str
@@ -97,9 +100,10 @@ def parse_salary_string(raw: Optional[str]) -> Tuple[Optional[float], Optional[f
         except ValueError:
             continue
 
-        if suffix and suffix.lower() == "k":
+        suf = (suffix or "").lower()
+        if suf == "k":
             val *= 1000.0
-        elif suffix and suffix.lower() == "l":
+        elif suf in {"l", "lpa", "lakh", "lakhs", "lac", "lacs"} or (has_global_lpa and val < 200):
             val *= 100000.0
         if val > 0:
             values.append(val)

@@ -374,3 +374,55 @@ def test_langgraph_store_remembers_currency_across_runs(monkeypatch):
         config={"configurable": {"thread_id": "thr_store_2"}},
     )
     assert res2["currency"] == "EUR"
+
+
+def test_sqlite_checkpointer_survives_graph_restart(monkeypatch, tmp_path):
+    import sqlite3
+    from langgraph.checkpoint.sqlite import SqliteSaver
+
+    mock_posts = make_mock_postings(16)
+    monkeypatch.setattr(
+        "app.agents.nodes.search_jobs",
+        type("T", (), {"invoke": staticmethod(lambda _args: {"postings": mock_posts, "total_available": 16})})(),
+    )
+
+    db_file = tmp_path / "checkpoints.db"
+    thread_id = "thr_sqlite_restart"
+    cfg = {"configurable": {"thread_id": thread_id}}
+
+    # First graph instance pauses at interrupt()
+    conn1 = sqlite3.connect(str(db_file), check_same_thread=False)
+    saver1 = SqliteSaver(conn1)
+    saver1.setup()
+    g1 = build_market_scout_graph(checkpointer=saver1)
+    g1.invoke(
+        {
+            "request_id": "req-sq1",
+            "thread_id": thread_id,
+            "raw_request": {"prompt": "Need a developer"},
+            "require_plan_approval": False,
+        },
+        config=cfg,
+    )
+    assert _is_interrupted(g1, cfg)
+    conn1.close()
+
+    # Simulated server restart: brand new SqliteSaver & compiled graph on same SQLite file
+    conn2 = sqlite3.connect(str(db_file), check_same_thread=False)
+    saver2 = SqliteSaver(conn2)
+    g2 = build_market_scout_graph(checkpointer=saver2)
+    final = g2.invoke(
+        Command(
+            resume={
+                "answers": {
+                    "q_role": "Senior React Developer",
+                    "q_location": "Bangalore, India",
+                    "q_experience": "3-5 years",
+                }
+            }
+        ),
+        config=cfg,
+    )
+    conn2.close()
+    assert final["execution_status"] == "completed"
+    assert final["total_postings"] == 16

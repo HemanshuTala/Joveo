@@ -3,7 +3,12 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from app.services.adzuna_service import AdzunaJobProvider, get_job_provider, normalize_adzuna_record
+from app.services.adzuna_service import (
+    AdzunaJobProvider,
+    SmartMultiJobsProvider,
+    get_job_provider,
+    normalize_adzuna_record,
+)
 from app.services.deduplication_service import deduplicate_and_filter_postings
 from app.services.free_jobs_service import FreePublicJobsProvider, parse_salary_string
 from app.services.jooble_service import JoobleJobProvider, normalize_jooble_record
@@ -133,6 +138,7 @@ def test_free_public_jobs_provider_and_salary_parser(monkeypatch):
     assert parse_salary_string("$35,3k- $52k") == (35300.0, 52000.0, "USD", "annual")
     assert parse_salary_string("€60k - €80k") == (60000.0, 80000.0, "EUR", "annual")
     assert parse_salary_string("$50/hr") == (50.0, 50.0, "USD", "hourly")
+    assert parse_salary_string("12 - 18 LPA") == (1200000.0, 1800000.0, "INR", "annual")
     assert parse_salary_string("") == (None, None, None, None)
 
     def handler(request: httpx.Request) -> httpx.Response:
@@ -253,7 +259,7 @@ def test_jooble_provider_normalization_and_selection(monkeypatch):
     with pytest.raises(JobProviderAuthError):
         jp_bad.search_jobs(query="UniqueJoobleAuthQuery", location="India")
 
-    # Auto selection chooses Jooble when JOOBLE_API_KEY is set and Adzuna is unset
+    # Auto selection chooses SmartMultiJobsProvider when JOOBLE_API_KEY is set and Adzuna is unset
     from app.config import get_settings
 
     monkeypatch.setenv("JOB_PROVIDER", "auto")
@@ -262,6 +268,9 @@ def test_jooble_provider_normalization_and_selection(monkeypatch):
     monkeypatch.setenv("ADZUNA_APP_KEY", "")
     get_settings.cache_clear()
     try:
+        assert isinstance(get_job_provider(), SmartMultiJobsProvider)
+        monkeypatch.setenv("JOB_PROVIDER", "jooble")
+        get_settings.cache_clear()
         assert isinstance(get_job_provider(), JoobleJobProvider)
     finally:
         get_settings.cache_clear()

@@ -24,8 +24,9 @@ class Settings(BaseSettings):
     # Database
     database_url: str = "sqlite:///./talent_scout.db"
 
-    # LangGraph Checkpointer: "memory", "sqlite", or "postgres"
-    checkpointer_type: str = "memory"
+    # LangGraph Checkpointer: "sqlite" (durable local), "memory", or "postgres"
+    checkpointer_type: str = "sqlite"
+    checkpointer_sqlite_path: str = "./talent_scout_checkpoints.db"
     checkpointer_postgres_uri: Optional[str] = None
 
     # LLM Provider ("gemini", "groq", or "openai")
@@ -93,8 +94,10 @@ class Settings(BaseSettings):
         mode = self.job_provider.lower()
         if mode == "adzuna" or (mode == "auto" and self.has_adzuna_credentials):
             return "Adzuna Jobs API"
-        if mode == "jooble" or (mode == "auto" and self.has_jooble_credentials):
+        if mode == "jooble":
             return "Jooble Jobs API"
+        if mode == "auto" and self.has_jooble_credentials:
+            return "Jooble + Free Public APIs (Jobicy + Remotive + Arbeitnow)"
         return "Free Public APIs (Jobicy + Remotive + Arbeitnow)"
 
     @property

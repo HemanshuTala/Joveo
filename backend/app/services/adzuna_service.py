@@ -353,16 +353,93 @@ class AdzunaJobProvider(JobProvider):
         return result
 
 
+class SmartMultiJobsProvider(JobProvider):
+    """
+    Combines Jooble REST API (local city/country coverage) with FreePublicJobsProvider
+    (Jobicy + Remotive + Arbeitnow) when location is remote/global or Jooble returns <15 results.
+    """
+
+    provider_name = "Jooble + Free Public APIs (Jobicy + Remotive + Arbeitnow)"
+
+    def __init__(self, jooble: JobProvider, free_pub: JobProvider) -> None:
+        self._jooble = jooble
+        self._free = free_pub
+
+    def search_jobs(
+        self,
+        query: str,
+        location: Optional[str] = None,
+        page: int = 1,
+        results_per_page: int = 25,
+        date_from: Optional[str] = None,
+        date_to: Optional[str] = None,
+        country: Optional[str] = None,
+    ) -> JobSearchResult:
+        postings: List[Dict[str, Any]] = []
+        total_avail = 0
+        errors: List[str] = []
+
+        try:
+            j_res = self._jooble.search_jobs(
+                query=query,
+                location=location,
+                page=page,
+                results_per_page=results_per_page,
+                date_from=date_from,
+                date_to=date_to,
+                country=country,
+            )
+            postings.extend(j_res.postings)
+            total_avail += j_res.total_available
+        except JobProviderError as exc:
+            errors.append(str(exc))
+
+        is_remote = bool(location and any(w in location.lower() for w in ("remote", "worldwide", "anywhere")))
+        if page == 1 and (is_remote or len(postings) < 15):
+            try:
+                f_res = self._free.search_jobs(
+                    query=query,
+                    location=location,
+                    page=1,
+                    results_per_page=results_per_page,
+                    date_from=date_from,
+                    date_to=date_to,
+                    country=country,
+                )
+                postings.extend(f_res.postings)
+                total_avail += f_res.total_available
+            except JobProviderError as exc:
+                errors.append(str(exc))
+
+        if not postings and errors:
+            raise JobProviderError("; ".join(errors))
+
+        return JobSearchResult(
+            provider=self.provider_name,
+            total_available=total_avail,
+            postings=postings,
+            page=page,
+            results_per_page=results_per_page,
+            country=country or "global",
+            cached=False,
+        )
+
+
 def get_job_provider() -> JobProvider:
-    """Factory returning the active JobProvider adapter (Adzuna, Jooble, or free public APIs)."""
+    """Factory returning the active JobProvider adapter (Adzuna, Jooble+Free, Jooble, or Free)."""
     settings = get_settings()
     mode = settings.job_provider.lower()
     if mode == "adzuna" or (mode == "auto" and settings.has_adzuna_credentials):
         return AdzunaJobProvider()
-    if mode == "jooble" or (mode == "auto" and settings.has_jooble_credentials):
+    if mode == "jooble":
         from app.services.jooble_service import JoobleJobProvider
 
         return JoobleJobProvider()
+    if mode == "auto" and settings.has_jooble_credentials:
+        from app.services.free_jobs_service import FreePublicJobsProvider
+        from app.services.jooble_service import JoobleJobProvider
+
+        return SmartMultiJobsProvider(JoobleJobProvider(), FreePublicJobsProvider())
     from app.services.free_jobs_service import FreePublicJobsProvider
 
     return FreePublicJobsProvider()

@@ -14,6 +14,7 @@ if str(BACKEND_ROOT) not in sys.path:
 
 # Use isolated test SQLite DB and disable live external LLM calls during deterministic unit/graph tests
 os.environ["DATABASE_URL"] = "sqlite:///./test_talent_scout.db"
+os.environ["CHECKPOINTER_TYPE"] = "memory"
 os.environ["LLM_PROVIDER"] = "gemini"
 os.environ["JOB_PROVIDER"] = "free"
 os.environ["JOOBLE_API_KEY"] = ""
